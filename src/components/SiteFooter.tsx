@@ -49,6 +49,7 @@ const SiteFooter = () => (
         <ul className="space-y-1 font-serif">
           <li><Link to="/unternehmen" className="hover:text-primary">Über uns</Link></li>
           <li><Link to="/referenzen" className="hover:text-primary">Referenzen</Link></li>
+          <li><Link to="/ratgeber" className="hover:text-primary">Ratgeber</Link></li>
           <li><Link to="/faq" className="hover:text-primary">FAQ</Link></li>
           <li><Link to="/kontakt" className="hover:text-primary">Kontakt</Link></li>
         </ul>

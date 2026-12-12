@@ -24,6 +24,15 @@ const KuechenstudioBruehl = lazy(() => import("./pages/KuechenstudioBruehl.tsx")
 const TeekcueheBuero = lazy(() => import("./pages/TeekcueheBuero.tsx"));
 const PraxiseinrichtungKoelnBonn = lazy(() => import("./pages/PraxiseinrichtungKoelnBonn.tsx"));
 const BueroeinrichtungRheinErftKreis = lazy(() => import("./pages/BueroeinrichtungRheinErftKreis.tsx"));
+const Ratgeber = lazy(() => import("./pages/Ratgeber.tsx"));
+const HeisswasserhahnOderWasserkocher = lazy(
+  () => import("./pages/ratgeber/HeisswasserhahnOderWasserkocher.tsx")
+);
+const ArbeitsplattenVergleich = lazy(() => import("./pages/ratgeber/ArbeitsplattenVergleich.tsx"));
+const PraxiseinrichtungMassOderSystem = lazy(
+  () => import("./pages/ratgeber/PraxiseinrichtungMassOderSystem.tsx")
+);
+const TeekuechePantryOderEinbau = lazy(() => import("./pages/ratgeber/TeekuechePantryOderEinbau.tsx"));
 
 const queryClient = new QueryClient();
 
@@ -58,6 +67,20 @@ const App = () => (
             <Route path="/teekueche-buero" element={<TeekcueheBuero />} />
             <Route path="/praxiseinrichtung-koeln-bonn" element={<PraxiseinrichtungKoelnBonn />} />
             <Route path="/bueroeinrichtung-rhein-erft-kreis" element={<BueroeinrichtungRheinErftKreis />} />
+            <Route path="/ratgeber" element={<Ratgeber />} />
+            <Route
+              path="/ratgeber/heisswasserhahn-oder-wasserkocher-buero"
+              element={<HeisswasserhahnOderWasserkocher />}
+            />
+            <Route
+              path="/ratgeber/arbeitsplatten-vergleich-praxis-teekueche"
+              element={<ArbeitsplattenVergleich />}
+            />
+            <Route
+              path="/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel"
+              element={<PraxiseinrichtungMassOderSystem />}
+            />
+            <Route path="/ratgeber/teekueche-pantry-oder-einbau" element={<TeekuechePantryOderEinbau />} />
             <Route path="/impressum" element={<Impressum />} />
             <Route path="/datenschutz" element={<Datenschutz />} />
             <Route path="/datenschutzerklärung" element={<Datenschutz />} />

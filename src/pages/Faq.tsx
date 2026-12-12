@@ -54,6 +54,10 @@ const faqRegionMontage: FaqItem[] = [
     q: "Wie lange dauert die Montage vor Ort?", 
     a: "Eine durchschnittliche Einbauküche montieren wir in 2–4 Tagen — abhängig von Größe und Umfang. Größere Objekte (Praxen, Büros, Coworking-Areas) oder komplexe Küchen können länger dauern." 
   },
+  {
+    q: "Wie läuft eine Küchenmontage bei Ihnen ab?",
+    a: "Nach Lieferung montieren wir Korpusse und Fronten, justieren Geräte, schließen Elektro und Sanitär an und übergeben die Küche betriebsbereit. Den genauen Ablauf und das Zeitfenster stimmen wir vorab mit Ihnen ab — auf Wunsch auch außerhalb der üblichen Zeiten."
+  },
   { 
     q: "Übernehmen Sie auch Elektro- und Sanitäranschlüsse?", 
     a: "Ja. Alle Elektro- und Sanitäranschlüsse rund um Küche, Praxis oder Büro werden von unserem Team ausgeführt, sodass Sie Ihre Einrichtung direkt in Betrieb nehmen können." 
@@ -86,11 +90,23 @@ const faqKuechenMarken: FaqItem[] = [
 const faqPraxisBueroObjekt: FaqItem[] = [
   { 
     q: "Planen Sie auch einzelne Teeküchen fürs Büro?", 
-    a: "Ja, wir planen und montieren einzelne Teeküchen und Büroküchen — vom kleinen Pantry für zehn Mitarbeitende bis zur großen Coworking-Küche für 100+ Personen. Weitere Infos finden Sie auf unserer <a href='/teekueche-buero'>Teeküchen-Seite</a>." 
+    a: "Ja, wir planen und montieren einzelne Teeküchen und Büroküchen — vom kleinen Pantry für zehn Mitarbeitende bis zur großen Coworking-Küche für 100+ Personen. Weitere Infos finden Sie auf unserer <a href='/teekueche-buero'>Teeküchen-Seite</a> und im Vergleich <a href='/ratgeber/teekueche-pantry-oder-einbau'>Pantry oder Einbau-Teeküche</a>." 
+  },
+  {
+    q: "Braucht eine Teeküche im Büro einen Herd — und welche Ausstattung ist üblich?",
+    a: "Oft reicht Kühlschrank, Spüle, Geschirrspüler und Kaffee-/Heißwasserlösung ohne Kochfeld. Die passende Größe hängt von Team und Stoßzeiten ab — siehe <a href='/ratgeber/teekueche-pantry-oder-einbau'>Ratgeber Teeküche</a>."
+  },
+  {
+    q: "Richten Sie Physiotherapie-, Ergotherapie- und Psychotherapie-Praxen ein?",
+    a: "Ja. Neben Arzt- und Zahnarztpraxen planen wir Empfang, Wartezone und funktionsgerechte Arbeitsbereiche auch für Physiotherapie, Ergotherapie und Psychotherapie. Mehr unter <a href='/praxiseinrichtung'>Praxiseinrichtung</a> bzw. dem Vergleich <a href='/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel'>Maßanfertigung oder Systemmöbel</a>."
   },
   { 
     q: "Welche Materialien eignen sich für Praxismöbel?", 
-    a: "Für Praxen wählen wir fugenlose, desinfektionsmittelbeständige Oberflächen — z. B. Quarzkomposit für Arbeitsplatten, robuste Kunststoff- oder Edelstahlfronten, die den täglichen Reinigungsanforderungen standhalten. Mehr dazu auf unserer <a href='/praxiseinrichtung'>Praxiseinrichtungs-Seite</a>." 
+    a: "Für Praxen wählen wir fugenlose, desinfektionsmittelbeständige Oberflächen — z. B. Quarzkomposit für Arbeitsplatten, robuste Kunststoff- oder Edelstahlfronten, die den täglichen Reinigungsanforderungen standhalten. Materialvergleich: <a href='/ratgeber/arbeitsplatten-vergleich-praxis-teekueche'>Arbeitsplatten für Praxis &amp; Teeküche</a>." 
+  },
+  {
+    q: "Heißwasserhahn oder Wasserkocher in der Büro-Teeküche?",
+    a: "Wasserkocher sind günstiger und flexibel; Heißwasserhähne (z. B. Quooker) liefern sofort kochendes Wasser, brauchen aber Unterschrank-Anschluss. Neutraler Vergleich: <a href='/ratgeber/heisswasserhahn-oder-wasserkocher-buero'>Heißwasserhahn oder Wasserkocher?</a>"
   },
   { 
     q: "Können Sie Micro-Apartments und Co-Living-Projekte umsetzen?", 
@@ -158,7 +174,7 @@ const Faq = () => {
             <h2 className="font-display text-2xl md:text-3xl text-foreground mb-6">Leistungsspektrum — Mehr als nur Küchen</h2>
             <FaqAccordion items={faqServiceRange} />
             <p className="font-serif text-sm text-muted-foreground mt-4">
-              → Weitere Infos: <Link to="/kuechenstudio-erftstadt" className="text-primary hover:underline">Küchen</Link>, <Link to="/praxiseinrichtung" className="text-primary hover:underline">Praxiseinrichtung</Link>, <Link to="/bueroeinrichtung" className="text-primary hover:underline">Büroeinrichtung</Link>, <Link to="/objektmoebel" className="text-primary hover:underline">Objektmöbel</Link>, <Link to="/stahlkuechen" className="text-primary hover:underline">Stahlküchen</Link>, <Link to="/projektbegleitung" className="text-primary hover:underline">Projektbegleitung</Link>
+              → Weitere Infos: <Link to="/kuechenstudio-erftstadt" className="text-primary hover:underline">Küchen</Link>, <Link to="/praxiseinrichtung" className="text-primary hover:underline">Praxiseinrichtung</Link>, <Link to="/bueroeinrichtung" className="text-primary hover:underline">Büroeinrichtung</Link>, <Link to="/objektmoebel" className="text-primary hover:underline">Objektmöbel</Link>, <Link to="/stahlkuechen" className="text-primary hover:underline">Stahlküchen</Link>, <Link to="/projektbegleitung" className="text-primary hover:underline">Projektbegleitung</Link>, <Link to="/ratgeber" className="text-primary hover:underline">Ratgeber</Link>
             </p>
           </div>
 

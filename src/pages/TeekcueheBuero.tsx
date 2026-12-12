@@ -8,8 +8,12 @@ import { Link } from "react-router-dom";
 
 const faqs: FaqItem[] = [
   { q: "Plant ihr auch einzelne Teeküchen fürs Büro?", a: "Ja, wir planen und montieren einzelne Teeküchen — vom kleinen Pantry für zehn Mitarbeitende bis zur großen Coworking-Küche für 100+ Personen." },
+  { q: "Pantry-Modul oder individuelle Einbau-Teeküche — was passt?", a: "Pantry-Module eignen sich für kleine Teams und enge Nischen; Einbau-Teeküchen für höhere Frequenz und mehr Stauraum. Neutraler Vergleich: <a href='/ratgeber/teekueche-pantry-oder-einbau'>Pantry oder Einbau-Teeküche?</a>" },
+  { q: "Braucht eine Teeküche im Büro einen Herd?", a: "Häufig nicht. Viele Büros kommen mit Kühlschrank, Spüle, Geschirrspüler, Mikrowelle und Kaffee-/Heißwasserlösung aus. Ein Kochfeld ist optional, wenn regelmäßig warm gekocht werden soll." },
+  { q: "Gibt es Vorschriften für Teeküchen im Büro?", a: "Je nach Nutzung und Gebäude können Arbeitsstättenrecht, Brandschutz und Hygiene eine Rolle spielen. Das ist keine Rechtsberatung — stimmen Sie Details mit Fachplaner oder Arbeitsschutz ab. Wir planen praxisnah." },
   { q: "Wie unterscheidet sich eine Büroküche von einer Privatküche?", a: "Büroküchen müssen höhere Nutzungsintensität aushalten, leicht zu reinigen sein und oft mehr als eine Person gleichzeitig bedienen können. Wir wählen robustere Materialien, langlebigere Beschläge und funktionale Grundrisse." },
-  { q: "Welche Geräte sind für eine Teeküche sinnvoll?", a: "Typischerweise: Kühlschrank, Spülmaschine, Mikrowelle, Kaffeemaschine oder Vollautomat, Quooker (Heißwasserhahn) für Tee. Herdfelder sind oft nicht nötig — außer bei größeren Kantinen." },
+  { q: "Welche Geräte sind für eine Teeküche sinnvoll?", a: "Typischerweise: Kühlschrank, Spülmaschine, Mikrowelle, Kaffeemaschine oder Vollautomat, oft Heißwasserhahn (z. B. Quooker) oder Wasserkocher für Tee. Herdfelder sind oft nicht nötig — außer bei größeren Kantinen. Vergleich: <a href='/ratgeber/heisswasserhahn-oder-wasserkocher-buero'>Heißwasserhahn oder Wasserkocher?</a>" },
+  { q: "Heißwasserhahn oder Wasserkocher — was passt besser?", a: "Das hängt von Teamgröße, Stoßzeiten und Anschlüssen ab. Neutraler Überblick ohne Euro-Preise: <a href='/ratgeber/heisswasserhahn-oder-wasserkocher-buero'>Heißwasserhahn oder Wasserkocher in der Büro-Teeküche?</a>" },
   { q: "Wie lange dauert die Montage einer Büroküche?", a: "Eine kleine Teeküche montieren wir typischerweise in 1–2 Tagen. Größere Coworking-Küchen können 3–5 Tage dauern — abhängig von Umfang und Gewerke-Koordination." },
   { q: "Bleibt das Büro während der Montage geöffnet?", a: "In vielen Fällen ja — wir stimmen die Montage so ab, dass andere Bereiche des Büros weiterarbeiten können. Bei Bedarf arbeiten wir auch am Wochenende oder nach Feierabend." },
   { q: "Plant ihr auch für Coworking-Spaces?", a: "Ja, wir haben Erfahrung mit Coworking-Küchen — zum Beispiel für den Regus Business Club. Wir planen robust, funktional und so, dass viele Personen gleichzeitig entspannt die Küche nutzen können." },
@@ -86,6 +90,33 @@ const TeekcueheBuero = () => {
           </ul>
 
           <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            Mini-Pantry oder Einbau-Teeküche?
+          </h2>
+          <p className="font-serif text-muted-foreground leading-relaxed mb-6">
+            Manche Büros brauchen nur eine kompakte Miniküche mit Kühlschrank und Spüle — oft ohne Herd.
+            Andere brauchen eine fest eingebaute Teeküche, in der viele Personen gleichzeitig Kaffee holen und
+            Geschirr spülen. Wann welches Format passt, fassen wir neutral im{" "}
+            <Link to="/ratgeber/teekueche-pantry-oder-einbau" className="text-primary hover:underline">
+              Ratgeber-Vergleich Pantry oder Einbau
+            </Link>{" "}
+            zusammen; zu Heißwasser siehe{" "}
+            <Link
+              to="/ratgeber/heisswasserhahn-oder-wasserkocher-buero"
+              className="text-primary hover:underline"
+            >
+              Heißwasserhahn oder Wasserkocher
+            </Link>
+            ; zu Arbeitsplatten den{" "}
+            <Link
+              to="/ratgeber/arbeitsplatten-vergleich-praxis-teekueche"
+              className="text-primary hover:underline"
+            >
+              Arbeitsplatten-Vergleich
+            </Link>
+            .
+          </p>
+
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
             Unsere Leistungen für Büroküchen
           </h2>
           <ul className="font-serif text-muted-foreground leading-relaxed space-y-3 mb-10 list-disc list-inside">
@@ -155,6 +186,17 @@ const TeekcueheBuero = () => {
               <Link to="/praxiseinrichtung" className="text-primary hover:underline">Praxiseinrichtung</Link>
               {" · "}
               <Link to="/stahlkuechen" className="text-primary hover:underline">Stahlküchen</Link>
+              {" · "}
+              <Link to="/ratgeber/teekueche-pantry-oder-einbau" className="text-primary hover:underline">
+                Ratgeber Teeküche
+              </Link>
+              {" · "}
+              <Link
+                to="/ratgeber/heisswasserhahn-oder-wasserkocher-buero"
+                className="text-primary hover:underline"
+              >
+                Heißwasserhahn vs. Wasserkocher
+              </Link>
             </p>
           </div>
         </section>
