@@ -24,7 +24,7 @@ const webPageJsonLd = {
   "@type": "WebPage",
   name: "Ratgeber — Vergleiche & Entscheidungshilfen",
   description:
-    "Neutrale Vergleiche zu Stahlküche, Arbeitsplatten, Praxiseinrichtung und Teeküchen — für Planung in Praxis, Büro und Objekt.",
+    "Neutrale Vergleiche zu Teeküchen-Ausstattung, Arbeitsplatten, Praxiseinrichtung und Pantry vs. Einbau — für Planung in Praxis, Büro und Objekt.",
   url: "https://vollmer-objektmoebel.com/ratgeber",
   isPartOf: { "@type": "WebSite", name: "Vollmer Objektmöbel", url: "https://vollmer-objektmoebel.com/" },
 };
@@ -38,7 +38,7 @@ const Ratgeber = () => {
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title="Ratgeber — Vergleiche für Praxis, Büro & Küche | Vollmer"
-        description="Neutrale Vergleichsseiten zu Stahlküche vs. Holzküche, Arbeitsplatten, Praxismöbeln und Teeküchen — Orientierung ohne Verkaufston."
+        description="Neutrale Vergleichsseiten zu Teeküchen-Ausstattung, Arbeitsplatten, Praxismöbeln und Pantry vs. Einbau — Orientierung ohne Verkaufston."
         path="/ratgeber"
         jsonLd={[webPageJsonLd, breadcrumbJsonLd]}
       />

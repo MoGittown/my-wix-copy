@@ -35,7 +35,7 @@ const routes = [
   { path: '/praxiseinrichtung-koeln-bonn', output: 'praxiseinrichtung-koeln-bonn.html' },
   { path: '/bueroeinrichtung-rhein-erft-kreis', output: 'bueroeinrichtung-rhein-erft-kreis.html' },
   { path: '/ratgeber', output: 'ratgeber.html' },
-  { path: '/ratgeber/stahlkueche-oder-holzkueche-gewerbe', output: 'ratgeber/stahlkueche-oder-holzkueche-gewerbe.html' },
+  { path: '/ratgeber/heisswasserhahn-oder-wasserkocher-buero', output: 'ratgeber/heisswasserhahn-oder-wasserkocher-buero.html' },
   { path: '/ratgeber/arbeitsplatten-vergleich-praxis-teekueche', output: 'ratgeber/arbeitsplatten-vergleich-praxis-teekueche.html' },
   { path: '/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel', output: 'ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel.html' },
   { path: '/ratgeber/teekueche-pantry-oder-einbau', output: 'ratgeber/teekueche-pantry-oder-einbau.html' },

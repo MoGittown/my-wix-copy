@@ -192,7 +192,7 @@ export const services: Service[] = [
       { file: "81b6c4_92e92c169bba4c9bb0086c284f135594~mv2_d_4000_3000_s_4_2.jpg", alt: "Küche mit Edelstahl-Fronten und Naturstein-Arbeitsplatte" },
     ],
     faqs: [
-      { q: "Stahlküche oder Holzküche im Gewerbe — was ist besser?", a: "Für hohe Frequenz und Hygiene oft Edelstahl; für typische Büro-Teeküchen reichen häufig Holzwerkstoff-Küchen. Neutraler Vergleich: <a href='/ratgeber/stahlkueche-oder-holzkueche-gewerbe'>Stahlküche oder Holzküche im Gewerbe?</a>" },
+      { q: "Wann eignet sich eine Stahlküche im Gewerbe?", a: "Vor allem bei hoher Nutzungsfrequenz und klaren Hygieneanforderungen — etwa in Kantinen, großen Objektküchen oder stark beanspruchten Nasszonen. Für leichte Büro-Teeküchen reichen oft Holzwerkstoff-Küchen mit robuster Arbeitsplatte." },
       { q: "Wie reinigt man eine Stahlküche?", a: "In der Regel mit geeigneten Edelstahl- oder Neutralreinigern in Faserrichtung abwischen und trocknen. Aggressive Scheuermittel und chlorhaltige Mittel können die Oberfläche angreifen — Herstellerhinweise beachten." },
       { q: "Ist eine Stahlküche laut?", a: "Moderne Stahlküchen sind rückseitig gedämmt — Sie hören keinen Unterschied zu einer klassischen Einbauküche." },
       { q: "Wird der Edelstahl matt oder bleibt er glänzend?", a: "Beides ist möglich. Gebürsteter Edelstahl wirkt matt und zeigt Fingerabdrücke kaum; polierter Edelstahl bleibt hochglänzend." },

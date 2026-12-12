@@ -25,7 +25,9 @@ const TeekcueheBuero = lazy(() => import("./pages/TeekcueheBuero.tsx"));
 const PraxiseinrichtungKoelnBonn = lazy(() => import("./pages/PraxiseinrichtungKoelnBonn.tsx"));
 const BueroeinrichtungRheinErftKreis = lazy(() => import("./pages/BueroeinrichtungRheinErftKreis.tsx"));
 const Ratgeber = lazy(() => import("./pages/Ratgeber.tsx"));
-const StahlkuecheOderHolzkueche = lazy(() => import("./pages/ratgeber/StahlkuecheOderHolzkueche.tsx"));
+const HeisswasserhahnOderWasserkocher = lazy(
+  () => import("./pages/ratgeber/HeisswasserhahnOderWasserkocher.tsx")
+);
 const ArbeitsplattenVergleich = lazy(() => import("./pages/ratgeber/ArbeitsplattenVergleich.tsx"));
 const PraxiseinrichtungMassOderSystem = lazy(
   () => import("./pages/ratgeber/PraxiseinrichtungMassOderSystem.tsx")
@@ -67,8 +69,8 @@ const App = () => (
             <Route path="/bueroeinrichtung-rhein-erft-kreis" element={<BueroeinrichtungRheinErftKreis />} />
             <Route path="/ratgeber" element={<Ratgeber />} />
             <Route
-              path="/ratgeber/stahlkueche-oder-holzkueche-gewerbe"
-              element={<StahlkuecheOderHolzkueche />}
+              path="/ratgeber/heisswasserhahn-oder-wasserkocher-buero"
+              element={<HeisswasserhahnOderWasserkocher />}
             />
             <Route
               path="/ratgeber/arbeitsplatten-vergleich-praxis-teekueche"

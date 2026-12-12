@@ -12,7 +12,8 @@ const faqs: FaqItem[] = [
   { q: "Braucht eine Teeküche im Büro einen Herd?", a: "Häufig nicht. Viele Büros kommen mit Kühlschrank, Spüle, Geschirrspüler, Mikrowelle und Kaffee-/Heißwasserlösung aus. Ein Kochfeld ist optional, wenn regelmäßig warm gekocht werden soll." },
   { q: "Gibt es Vorschriften für Teeküchen im Büro?", a: "Je nach Nutzung und Gebäude können Arbeitsstättenrecht, Brandschutz und Hygiene eine Rolle spielen. Das ist keine Rechtsberatung — stimmen Sie Details mit Fachplaner oder Arbeitsschutz ab. Wir planen praxisnah." },
   { q: "Wie unterscheidet sich eine Büroküche von einer Privatküche?", a: "Büroküchen müssen höhere Nutzungsintensität aushalten, leicht zu reinigen sein und oft mehr als eine Person gleichzeitig bedienen können. Wir wählen robustere Materialien, langlebigere Beschläge und funktionale Grundrisse." },
-  { q: "Welche Geräte sind für eine Teeküche sinnvoll?", a: "Typischerweise: Kühlschrank, Spülmaschine, Mikrowelle, Kaffeemaschine oder Vollautomat, Quooker (Heißwasserhahn) für Tee. Herdfelder sind oft nicht nötig — außer bei größeren Kantinen." },
+  { q: "Welche Geräte sind für eine Teeküche sinnvoll?", a: "Typischerweise: Kühlschrank, Spülmaschine, Mikrowelle, Kaffeemaschine oder Vollautomat, oft Heißwasserhahn (z. B. Quooker) oder Wasserkocher für Tee. Herdfelder sind oft nicht nötig — außer bei größeren Kantinen. Vergleich: <a href='/ratgeber/heisswasserhahn-oder-wasserkocher-buero'>Heißwasserhahn oder Wasserkocher?</a>" },
+  { q: "Heißwasserhahn oder Wasserkocher — was passt besser?", a: "Das hängt von Teamgröße, Stoßzeiten und Anschlüssen ab. Neutraler Überblick ohne Euro-Preise: <a href='/ratgeber/heisswasserhahn-oder-wasserkocher-buero'>Heißwasserhahn oder Wasserkocher in der Büro-Teeküche?</a>" },
   { q: "Wie lange dauert die Montage einer Büroküche?", a: "Eine kleine Teeküche montieren wir typischerweise in 1–2 Tagen. Größere Coworking-Küchen können 3–5 Tage dauern — abhängig von Umfang und Gewerke-Koordination." },
   { q: "Bleibt das Büro während der Montage geöffnet?", a: "In vielen Fällen ja — wir stimmen die Montage so ab, dass andere Bereiche des Büros weiterarbeiten können. Bei Bedarf arbeiten wir auch am Wochenende oder nach Feierabend." },
   { q: "Plant ihr auch für Coworking-Spaces?", a: "Ja, wir haben Erfahrung mit Coworking-Küchen — zum Beispiel für den Regus Business Club. Wir planen robust, funktional und so, dass viele Personen gleichzeitig entspannt die Küche nutzen können." },
@@ -98,7 +99,14 @@ const TeekcueheBuero = () => {
             <Link to="/ratgeber/teekueche-pantry-oder-einbau" className="text-primary hover:underline">
               Ratgeber-Vergleich Pantry oder Einbau
             </Link>{" "}
-            zusammen; zu Arbeitsplatten siehe den{" "}
+            zusammen; zu Heißwasser siehe{" "}
+            <Link
+              to="/ratgeber/heisswasserhahn-oder-wasserkocher-buero"
+              className="text-primary hover:underline"
+            >
+              Heißwasserhahn oder Wasserkocher
+            </Link>
+            ; zu Arbeitsplatten den{" "}
             <Link
               to="/ratgeber/arbeitsplatten-vergleich-praxis-teekueche"
               className="text-primary hover:underline"
@@ -181,6 +189,13 @@ const TeekcueheBuero = () => {
               {" · "}
               <Link to="/ratgeber/teekueche-pantry-oder-einbau" className="text-primary hover:underline">
                 Ratgeber Teeküche
+              </Link>
+              {" · "}
+              <Link
+                to="/ratgeber/heisswasserhahn-oder-wasserkocher-buero"
+                className="text-primary hover:underline"
+              >
+                Heißwasserhahn vs. Wasserkocher
               </Link>
             </p>
           </div>

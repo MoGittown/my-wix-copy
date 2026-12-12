@@ -74,10 +74,12 @@ Ausgeschlossen (für uns nicht umsetzbar oder fachfremd): Abschreibung/AfA/Buchh
 
 ## Vergleichsseiten (aus Daten abgeleitet)
 
-1. **Stahlküche oder Holzküche im Gewerbe?** — Intent Stahl/Edelstahl Gewerbe + Hygiene  
+1. **Heißwasserhahn oder Wasserkocher in der Büro-Teeküche?** — Ausstattungs-Intent Teeküche/Quooker  
 2. **Arbeitsplatten: HPL, Mineralwerkstoff, Quarzkomposit, Edelstahl** — Praxis-/Teeküchen-Intent (Arbeitsplatte, Hygiene)  
 3. **Praxiseinrichtung: Maßanfertigung oder Systemmöbel?** — Möbel-/Fachrichtungs-Intent  
 4. **Teeküche: Pantry-Modul oder individuelle Einbau-Teeküche?** — mini/klein/ohne Herd/Ausstattung  
+
+*(Hinweis: Ein früher geplanter Stahl-vs.-Holz-Vergleich wurde auf Wunsch des Owners entfernt und durch den Heißwasserhahn-Vergleich ersetzt.)*
 
 Hub: `/ratgeber`
 

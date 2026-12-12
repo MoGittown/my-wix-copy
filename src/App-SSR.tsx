@@ -22,7 +22,7 @@ import TeekcueheBuero from "./pages/TeekcueheBuero";
 import PraxiseinrichtungKoelnBonn from "./pages/PraxiseinrichtungKoelnBonn";
 import BueroeinrichtungRheinErftKreis from "./pages/BueroeinrichtungRheinErftKreis";
 import Ratgeber from "./pages/Ratgeber";
-import StahlkuecheOderHolzkueche from "./pages/ratgeber/StahlkuecheOderHolzkueche";
+import HeisswasserhahnOderWasserkocher from "./pages/ratgeber/HeisswasserhahnOderWasserkocher";
 import ArbeitsplattenVergleich from "./pages/ratgeber/ArbeitsplattenVergleich";
 import PraxiseinrichtungMassOderSystem from "./pages/ratgeber/PraxiseinrichtungMassOderSystem";
 import TeekuechePantryOderEinbau from "./pages/ratgeber/TeekuechePantryOderEinbau";
@@ -52,7 +52,10 @@ const App = () => (
       <Route path="/praxiseinrichtung-koeln-bonn" element={<PraxiseinrichtungKoelnBonn />} />
       <Route path="/bueroeinrichtung-rhein-erft-kreis" element={<BueroeinrichtungRheinErftKreis />} />
       <Route path="/ratgeber" element={<Ratgeber />} />
-      <Route path="/ratgeber/stahlkueche-oder-holzkueche-gewerbe" element={<StahlkuecheOderHolzkueche />} />
+      <Route
+        path="/ratgeber/heisswasserhahn-oder-wasserkocher-buero"
+        element={<HeisswasserhahnOderWasserkocher />}
+      />
       <Route path="/ratgeber/arbeitsplatten-vergleich-praxis-teekueche" element={<ArbeitsplattenVergleich />} />
       <Route
         path="/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel"

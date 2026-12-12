@@ -23,7 +23,7 @@ const entries = [
   { path: "/praxiseinrichtung-koeln-bonn", changefreq: "monthly", priority: "0.9" },
   { path: "/bueroeinrichtung-rhein-erft-kreis", changefreq: "monthly", priority: "0.9" },
   { path: "/ratgeber", changefreq: "monthly", priority: "0.8" },
-  { path: "/ratgeber/stahlkueche-oder-holzkueche-gewerbe", changefreq: "monthly", priority: "0.7" },
+  { path: "/ratgeber/heisswasserhahn-oder-wasserkocher-buero", changefreq: "monthly", priority: "0.7" },
   { path: "/ratgeber/arbeitsplatten-vergleich-praxis-teekueche", changefreq: "monthly", priority: "0.7" },
   { path: "/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel", changefreq: "monthly", priority: "0.7" },
   { path: "/ratgeber/teekueche-pantry-oder-einbau", changefreq: "monthly", priority: "0.7" },

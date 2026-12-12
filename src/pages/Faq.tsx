@@ -105,8 +105,8 @@ const faqPraxisBueroObjekt: FaqItem[] = [
     a: "Für Praxen wählen wir fugenlose, desinfektionsmittelbeständige Oberflächen — z. B. Quarzkomposit für Arbeitsplatten, robuste Kunststoff- oder Edelstahlfronten, die den täglichen Reinigungsanforderungen standhalten. Materialvergleich: <a href='/ratgeber/arbeitsplatten-vergleich-praxis-teekueche'>Arbeitsplatten für Praxis &amp; Teeküche</a>." 
   },
   {
-    q: "Stahlküche oder Holzküche im Gewerbe — was ist sinnvoll?",
-    a: "Bei hoher Frequenz und Hygieneanforderungen oft Edelstahl; bei typischer Büro-Teeküche häufig Holzwerkstoff. Neutraler Überblick: <a href='/ratgeber/stahlkueche-oder-holzkueche-gewerbe'>Stahlküche oder Holzküche im Gewerbe?</a>"
+    q: "Heißwasserhahn oder Wasserkocher in der Büro-Teeküche?",
+    a: "Wasserkocher sind günstiger und flexibel; Heißwasserhähne (z. B. Quooker) liefern sofort kochendes Wasser, brauchen aber Unterschrank-Anschluss. Neutraler Vergleich: <a href='/ratgeber/heisswasserhahn-oder-wasserkocher-buero'>Heißwasserhahn oder Wasserkocher?</a>"
   },
   { 
     q: "Können Sie Micro-Apartments und Co-Living-Projekte umsetzen?", 

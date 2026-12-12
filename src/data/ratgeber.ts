@@ -10,15 +10,15 @@ export interface RatgeberArticle {
 
 export const ratgeberArticles: RatgeberArticle[] = [
   {
-    slug: "stahlkueche-oder-holzkueche-gewerbe",
-    path: "/ratgeber/stahlkueche-oder-holzkueche-gewerbe",
-    title: "Stahlküche oder Holzküche im Gewerbe? Vergleich | Vollmer",
-    h1: "Stahlküche oder Holzküche im Gewerbe?",
+    slug: "heisswasserhahn-oder-wasserkocher-buero",
+    path: "/ratgeber/heisswasserhahn-oder-wasserkocher-buero",
+    title: "Heißwasserhahn oder Wasserkocher in der Büro-Teeküche? | Vergleich",
+    h1: "Teeküche im Büro: Heißwasserhahn (z. B. Quooker) oder Wasserkocher?",
     description:
-      "Neutraler Vergleich: Stahl-/Edelstahlküche vs. Holzküche (Holzwerkstoff) im Gewerbe — Hygiene, Haltbarkeit, Optik, Flexibilität und für wen was passt.",
+      "Neutraler Vergleich: Heißwasserhahn (z. B. Quooker) vs. Wasserkocher in der Büro-Teeküche — Kostenlage, Komfort, Sicherheit, Platz, Installation und Teamgröße.",
     teaser:
-      "Wann Edelstahl im Objekt sinnvoll ist — und wann eine klassische Holzküche (Holzwerkstoff-Fronten) ausreicht.",
-    relatedService: { label: "Stahlküchen", to: "/stahlkuechen" },
+      "Sofort kochendes Wasser am Hahn — oder flexibler Wasserkocher? Entscheidungshilfe ohne Euro-Preise.",
+    relatedService: { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
   },
   {
     slug: "arbeitsplatten-vergleich-praxis-teekueche",
