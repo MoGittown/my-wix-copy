@@ -2,6 +2,8 @@ import { useEffect } from "react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SEO from "@/components/SEO";
+import LastUpdated from "@/components/LastUpdated";
+import { withFreshness } from "@/lib/pageFreshness";
 import CtaBox from "@/components/CtaBox";
 import FaqAccordion, { faqJsonLd, type FaqItem } from "@/components/FaqAccordion";
 import { Link } from "react-router-dom";
@@ -14,7 +16,7 @@ const faqs: FaqItem[] = [
   { q: "Mit welchen Küchenmarken arbeitet ihr?", a: "Wir planen Küchen von Nobilia, Häcker und Next125. Bei den Einbaugeräten setzen wir auf Siemens, Miele, NEFF und BORA." },
 ];
 
-const serviceJsonLd = {
+const serviceJsonLd = withFreshness("/kuechenstudio-bruehl", {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Küche Brühl — Küchenplanung & Montage",
@@ -35,7 +37,7 @@ const serviceJsonLd = {
   },
   "serviceType": "Küchenplanung, Küchenmontage, 3D-Visualisierung",
   "description": "Küchenstudio für Brühl: Küchenplanung, Vor-Ort-Aufmaß, 3D-Visualisierung und schlüsselfertige Montage — aus dem benachbarten Erftstadt."
-};
+});
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -63,6 +65,7 @@ const KuechenstudioBruehl = () => {
           <h1 className="font-display text-4xl md:text-5xl text-foreground mb-4">
             Küche Brühl
           </h1>
+          <LastUpdated path="/kuechenstudio-bruehl" className="mb-6" />
           <p className="font-serif text-xl text-muted-foreground mb-10">
             Küchenplanung, 3D-Visualisierung und schlüsselfertige Montage — aus dem benachbarten Erftstadt
           </p>
@@ -148,7 +151,18 @@ const KuechenstudioBruehl = () => {
               <Link to="/kuechen-rhein-erft-kreis" className="text-primary hover:underline">Küchen Rhein-Erft-Kreis</Link>
             </p>
           </div>
-        </section>
+        
+          <div className="mt-8 p-6 bg-muted/30 border border-border">
+            <p className="font-serif text-sm text-muted-foreground mb-2">
+              <strong className="text-foreground">Weiterführende Seiten:</strong>
+            </p>
+            <ul className="font-serif text-sm text-muted-foreground space-y-1 list-disc pl-5">
+              <li><Link to="/kontakt" className="text-primary hover:underline">Beratungstermin in Erftstadt, Köln &amp; Bonn anfragen</Link></li>
+              <li><Link to="/ratgeber" className="text-primary hover:underline">Ratgeber zu Teeküche, Praxis &amp; Arbeitsplatten</Link></li>
+              <li><Link to="/unternehmen" className="text-primary hover:underline">Über Vollmer Objektmöbel</Link></li>
+            </ul>
+          </div>
+</section>
       </main>
       <SiteFooter />
     </div>

@@ -2,6 +2,8 @@ import { useEffect } from "react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SEO from "@/components/SEO";
+import LastUpdated from "@/components/LastUpdated";
+import { withFreshness } from "@/lib/pageFreshness";
 import CtaBox from "@/components/CtaBox";
 import FaqAccordion, { faqJsonLd, type FaqItem } from "@/components/FaqAccordion";
 import { Link } from "react-router-dom";
@@ -19,7 +21,7 @@ const faqs: FaqItem[] = [
   { q: "Plant ihr auch für Coworking-Spaces?", a: "Ja, wir haben Erfahrung mit Coworking-Küchen — zum Beispiel für den Regus Business Club. Wir planen robust, funktional und so, dass viele Personen gleichzeitig entspannt die Küche nutzen können." },
 ];
 
-const serviceJsonLd = {
+const serviceJsonLd = withFreshness("/teekueche-buero", {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Teeküche & Büroküche für Büros & Coworking",
@@ -36,7 +38,7 @@ const serviceJsonLd = {
   ],
   "serviceType": "Teeküche, Büroküche, Objektküche, Coworking-Küche",
   "description": "Teeküchen und Büroküchen für Büros, Coworking-Spaces und Unternehmen — langlebig, funktional, schlüsselfertig montiert."
-};
+});
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -64,6 +66,7 @@ const TeekcueheBuero = () => {
           <h1 className="font-display text-4xl md:text-5xl text-foreground mb-4">
             Teeküche & Büroküche
           </h1>
+          <LastUpdated path="/teekueche-buero" className="mb-6" />
           <p className="font-serif text-xl text-muted-foreground mb-10">
             Für Büros, Coworking-Spaces und Unternehmen in Köln, Bonn, Erftstadt & Rhein-Erft-Kreis
           </p>
@@ -199,7 +202,18 @@ const TeekcueheBuero = () => {
               </Link>
             </p>
           </div>
-        </section>
+        
+          <div className="mt-8 p-6 bg-muted/30 border border-border">
+            <p className="font-serif text-sm text-muted-foreground mb-2">
+              <strong className="text-foreground">Weiterführende Seiten:</strong>
+            </p>
+            <ul className="font-serif text-sm text-muted-foreground space-y-1 list-disc pl-5">
+              <li><Link to="/kontakt" className="text-primary hover:underline">Beratungstermin in Erftstadt, Köln &amp; Bonn anfragen</Link></li>
+              <li><Link to="/ratgeber" className="text-primary hover:underline">Ratgeber zu Teeküche, Praxis &amp; Arbeitsplatten</Link></li>
+              <li><Link to="/unternehmen" className="text-primary hover:underline">Über Vollmer Objektmöbel</Link></li>
+            </ul>
+          </div>
+</section>
       </main>
       <SiteFooter />
     </div>

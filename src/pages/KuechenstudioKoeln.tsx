@@ -2,6 +2,8 @@ import { useEffect } from "react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SEO from "@/components/SEO";
+import LastUpdated from "@/components/LastUpdated";
+import { withFreshness } from "@/lib/pageFreshness";
 import CtaBox from "@/components/CtaBox";
 import FaqAccordion, { faqJsonLd, type FaqItem } from "@/components/FaqAccordion";
 import { Link } from "react-router-dom";
@@ -14,7 +16,7 @@ const faqs: FaqItem[] = [
   { q: "Was kostet eine Küche in Köln?", a: "Das hängt stark von Größe, Ausstattung und Marken ab. Nach dem Vor-Ort-Termin erhalten Sie ein transparentes Festpreisangebot ohne versteckte Kosten." },
 ];
 
-const serviceJsonLd = {
+const serviceJsonLd = withFreshness("/kuechenstudio-koeln", {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Küchenstudio Köln — 3D-Planung & Montage",
@@ -34,7 +36,7 @@ const serviceJsonLd = {
   },
   "serviceType": "Küchenplanung, Küchenmontage, 3D-Visualisierung, Objektküchen",
   "description": "Küchenstudio für Köln: Persönliche Vor-Ort-Beratung, 3D-Küchenplanung, Markenküchen und schlüsselfertige Montage aus Erftstadt."
-};
+});
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -62,6 +64,7 @@ const KuechenstudioKoeln = () => {
           <h1 className="font-display text-4xl md:text-5xl text-foreground mb-4">
             Küchenstudio Köln
           </h1>
+          <LastUpdated path="/kuechenstudio-koeln" className="mb-6" />
           <p className="font-serif text-xl text-muted-foreground mb-10">
             3D-Küchenplanung, Vor-Ort-Aufmaß und schlüsselfertige Montage — aus Erftstadt für Köln
           </p>
@@ -147,7 +150,18 @@ const KuechenstudioKoeln = () => {
               <Link to="/kuechen-rhein-erft-kreis" className="text-primary hover:underline">Küchen Rhein-Erft-Kreis</Link>
             </p>
           </div>
-        </section>
+        
+          <div className="mt-8 p-6 bg-muted/30 border border-border">
+            <p className="font-serif text-sm text-muted-foreground mb-2">
+              <strong className="text-foreground">Weiterführende Seiten:</strong>
+            </p>
+            <ul className="font-serif text-sm text-muted-foreground space-y-1 list-disc pl-5">
+              <li><Link to="/kontakt" className="text-primary hover:underline">Beratungstermin in Erftstadt, Köln &amp; Bonn anfragen</Link></li>
+              <li><Link to="/ratgeber" className="text-primary hover:underline">Ratgeber zu Teeküche, Praxis &amp; Arbeitsplatten</Link></li>
+              <li><Link to="/unternehmen" className="text-primary hover:underline">Über Vollmer Objektmöbel</Link></li>
+            </ul>
+          </div>
+</section>
       </main>
       <SiteFooter />
     </div>

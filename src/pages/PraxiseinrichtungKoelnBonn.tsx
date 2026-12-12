@@ -2,6 +2,8 @@ import { useEffect } from "react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SEO from "@/components/SEO";
+import LastUpdated from "@/components/LastUpdated";
+import { withFreshness } from "@/lib/pageFreshness";
 import CtaBox from "@/components/CtaBox";
 import FaqAccordion, { faqJsonLd, type FaqItem } from "@/components/FaqAccordion";
 import { Link } from "react-router-dom";
@@ -29,7 +31,7 @@ const faqs: FaqItem[] = [
   },
 ];
 
-const serviceJsonLd = {
+const serviceJsonLd = withFreshness("/praxiseinrichtung-koeln-bonn", {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Praxiseinrichtung Köln, Bonn & Erftstadt",
@@ -49,7 +51,7 @@ const serviceJsonLd = {
     "Praxiseinrichtung, Empfangstresen, Wartezonenmöbel, Behandlungsraum-Einrichtung, Schwesternküche",
   description:
     "Praxiseinrichtung für Arzt-, Zahnarzt- und Therapiepraxen in Köln, Bonn, Brühl und Erftstadt: Empfang, Wartezone, Behandlungsräume, desinfektionsmittelbeständige Oberflächen, 3D-Planung und Gewerke-Koordination.",
-};
+});
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -90,6 +92,7 @@ const PraxiseinrichtungKoelnBonn = () => {
           <h1 className="font-display text-4xl md:text-5xl text-foreground mb-4">
             Praxiseinrichtung Köln, Bonn & Erftstadt
           </h1>
+          <LastUpdated path="/praxiseinrichtung-koeln-bonn" className="mb-6" />
           <p className="font-serif text-xl text-muted-foreground mb-10">
             Empfang, Wartezone und Behandlungsräume — geplant und montiert für Praxen in Köln, Bonn, Brühl und dem Rhein-Erft-Kreis
           </p>
@@ -209,7 +212,18 @@ const PraxiseinrichtungKoelnBonn = () => {
               </Link>
             </p>
           </div>
-        </section>
+        
+          <div className="mt-8 p-6 bg-muted/30 border border-border">
+            <p className="font-serif text-sm text-muted-foreground mb-2">
+              <strong className="text-foreground">Weiterführende Seiten:</strong>
+            </p>
+            <ul className="font-serif text-sm text-muted-foreground space-y-1 list-disc pl-5">
+              <li><Link to="/kontakt" className="text-primary hover:underline">Beratungstermin in Erftstadt, Köln &amp; Bonn anfragen</Link></li>
+              <li><Link to="/ratgeber" className="text-primary hover:underline">Ratgeber zu Teeküche, Praxis &amp; Arbeitsplatten</Link></li>
+              <li><Link to="/unternehmen" className="text-primary hover:underline">Über Vollmer Objektmöbel</Link></li>
+            </ul>
+          </div>
+</section>
       </main>
       <SiteFooter />
     </div>

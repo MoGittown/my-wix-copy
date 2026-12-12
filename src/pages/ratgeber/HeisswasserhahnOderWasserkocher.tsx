@@ -6,7 +6,9 @@ import SEO from "@/components/SEO";
 import FaqAccordion, { faqJsonLd, type FaqItem } from "@/components/FaqAccordion";
 import ComparisonTable from "@/components/ComparisonTable";
 import RatgeberLocalNote from "@/components/RatgeberLocalNote";
+import LastUpdated from "@/components/LastUpdated";
 import { getRatgeberArticle } from "@/data/ratgeber";
+import { withFreshness } from "@/lib/pageFreshness";
 
 const article = getRatgeberArticle("heisswasserhahn-oder-wasserkocher-buero")!;
 
@@ -29,14 +31,14 @@ const faqs: FaqItem[] = [
   },
 ];
 
-const webPageJsonLd = {
+const webPageJsonLd = withFreshness(article.path, {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: article.h1,
   description: article.description,
   url: `https://vollmer-objektmoebel.com${article.path}`,
   isPartOf: { "@type": "WebSite", name: "Vollmer Objektmöbel", url: "https://vollmer-objektmoebel.com/" },
-};
+});
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -84,6 +86,7 @@ const HeisswasserhahnOderWasserkocher = () => {
           <h1 className="font-display text-3xl md:text-4xl lg:text-5xl text-foreground mb-4">
             {article.h1}
           </h1>
+          <LastUpdated path={article.path} className="mb-6" />
           <p className="font-serif text-lg md:text-xl text-foreground leading-relaxed mb-10 border-l-4 border-primary pl-4">
             Kurz: Ein Wasserkocher ist günstiger und flexibel aufstellbar — für kleine Teams oft ausreichend. Ein
             Heißwasserhahn (z. B. Quooker und vergleichbare Systeme) liefert sofort kochendes Wasser ohne
@@ -96,8 +99,8 @@ const HeisswasserhahnOderWasserkocher = () => {
             headers={["Heißwasserhahn (z. B. Quooker)", "Wasserkocher"]}
             rows={[
               {
-                criterion: "Anschaffungskosten-Niveau",
-                cells: ["€€€ (eher hoch inkl. Installation)", "€–€€ (gerätabhängig, ohne Einbau)"],
+                criterion: "Investition (relativ)",
+                cells: ["Eher höher inkl. Installation", "Eher niedriger, geräteabhängig, ohne Einbau"],
               },
               {
                 criterion: "Komfort / Zeit",
@@ -151,7 +154,7 @@ const HeisswasserhahnOderWasserkocher = () => {
               {
                 criterion: "Nachteile",
                 cells: [
-                  "Höheres Kostenniveau, Einbauaufwand, Abhängigkeit von Anschlüssen",
+                  "Höhere Investition, Einbauaufwand, Abhängigkeit von Anschlüssen",
                   "Wartezeit, Stellfläche, unruhiger Ablauf bei Stoßzeiten",
                 ],
               },
@@ -191,10 +194,35 @@ const HeisswasserhahnOderWasserkocher = () => {
             behindern oder die Platte dauerhaft vollgestellt sein soll.
           </p>
 
+
+          <h2 className="font-display text-2xl md:text-3xl text-foreground mt-12 mb-4">
+            Weiterführende Informationen
+          </h2>
+          <p className="font-serif text-muted-foreground leading-relaxed mb-6">
+            Zur Funktionsweise von Heißwasserhähnen finden Sie herstellerneutrale Produktinformationen z. B. auf der{" "}
+            <a
+              href="https://www.quooker.de/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline"
+            >
+              Quooker-Website (Deutschland)
+            </a>
+            . Vergleichen Sie technische Daten und Installationshinweise immer mit dem konkreten System, das Sie
+            planen.
+          </p>
+
           <h2 className="font-display text-2xl md:text-3xl text-foreground mt-12 mb-6">Häufige Fragen</h2>
           <FaqAccordion items={faqs} />
 
-          <RatgeberLocalNote serviceLabel="Teeküche & Büroküche" serviceTo="/teekueche-buero" />
+          <RatgeberLocalNote
+            serviceLabel="Teeküche & Büroküche"
+            serviceTo="/teekueche-buero"
+            extraLinks={[
+              { label: "Büroeinrichtung", to: "/bueroeinrichtung" },
+              { label: "Pantry oder Einbau-Teeküche", to: "/ratgeber/teekueche-pantry-oder-einbau" },
+            ]}
+          />
 
           <p className="font-serif text-sm text-muted-foreground mt-6">
             Siehe auch:{" "}

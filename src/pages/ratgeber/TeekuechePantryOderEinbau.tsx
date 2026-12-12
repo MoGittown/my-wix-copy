@@ -6,7 +6,9 @@ import SEO from "@/components/SEO";
 import FaqAccordion, { faqJsonLd, type FaqItem } from "@/components/FaqAccordion";
 import ComparisonTable from "@/components/ComparisonTable";
 import RatgeberLocalNote from "@/components/RatgeberLocalNote";
+import LastUpdated from "@/components/LastUpdated";
 import { getRatgeberArticle } from "@/data/ratgeber";
+import { withFreshness } from "@/lib/pageFreshness";
 
 const article = getRatgeberArticle("teekueche-pantry-oder-einbau")!;
 
@@ -29,14 +31,14 @@ const faqs: FaqItem[] = [
   },
 ];
 
-const webPageJsonLd = {
+const webPageJsonLd = withFreshness(article.path, {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: article.h1,
   description: article.description,
   url: `https://vollmer-objektmoebel.com${article.path}`,
   isPartOf: { "@type": "WebSite", name: "Vollmer Objektmöbel", url: "https://vollmer-objektmoebel.com/" },
-};
+});
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -83,6 +85,7 @@ const TeekuechePantryOderEinbau = () => {
           <h1 className="font-display text-3xl md:text-4xl lg:text-5xl text-foreground mb-4">
             {article.h1}
           </h1>
+          <LastUpdated path={article.path} className="mb-6" />
           <p className="font-serif text-lg md:text-xl text-foreground leading-relaxed mb-10 border-l-4 border-primary pl-4">
             Kurz: Ein Pantry- oder Miniküchen-Modul eignet sich für kleine Teams, enge Nischen und schnelle
             Ausstattung. Eine individuelle Einbau-Teeküche lohnt sich, wenn viele Personen parallel nutzen,
@@ -94,8 +97,8 @@ const TeekuechePantryOderEinbau = () => {
             headers={["Miniküche / Pantry-Modul", "Individuelle Einbau-Teeküche"]}
             rows={[
               {
-                criterion: "Kostenniveau",
-                cells: ["€–€€", "€€–€€€"],
+                criterion: "Investition (relativ)",
+                cells: ["Eher niedriger bis mittel", "Eher mittel bis höher"],
               },
               {
                 criterion: "Haltbarkeit",
@@ -140,7 +143,7 @@ const TeekuechePantryOderEinbau = () => {
                 criterion: "Nachteile",
                 cells: [
                   "Eng bei Stoßzeiten; wenig Stauraum",
-                  "Höheres Kostenniveau, Planung und Montage brauchen Vorlauf",
+                  "Höhere Investition; Planung und Montage brauchen Vorlauf",
                 ],
               },
             ]}
@@ -170,10 +173,35 @@ const TeekuechePantryOderEinbau = () => {
             anderweitig fehlt.
           </p>
 
+
+          <h2 className="font-display text-2xl md:text-3xl text-foreground mt-12 mb-4">
+            Weiterführende Informationen
+          </h2>
+          <p className="font-serif text-muted-foreground leading-relaxed mb-6">
+            Für den Wasseranschluss und die Trinkwasserinstallation gelten die allgemein anerkannten Regeln der Technik;
+            Orientierung bietet u. a. das{" "}
+            <a
+              href="https://www.umweltbundesamt.de/themen/wasser/trinkwasser"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline"
+            >
+              Umweltbundesamt zum Thema Trinkwasser
+            </a>
+            . Konkrete Anschlussdetails plant die Fachfirma vor Ort.
+          </p>
+
           <h2 className="font-display text-2xl md:text-3xl text-foreground mt-12 mb-6">Häufige Fragen</h2>
           <FaqAccordion items={faqs} />
 
-          <RatgeberLocalNote serviceLabel="Teeküche & Büroküche" serviceTo="/teekueche-buero" />
+          <RatgeberLocalNote
+            serviceLabel="Teeküche & Büroküche"
+            serviceTo="/teekueche-buero"
+            extraLinks={[
+              { label: "Büroeinrichtung Rhein-Erft-Kreis", to: "/bueroeinrichtung-rhein-erft-kreis" },
+              { label: "Heißwasserhahn oder Wasserkocher", to: "/ratgeber/heisswasserhahn-oder-wasserkocher-buero" },
+            ]}
+          />
 
           <p className="font-serif text-sm text-muted-foreground mt-6">
             Siehe auch:{" "}
