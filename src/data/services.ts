@@ -1,4 +1,5 @@
 import type { FaqItem } from "@/components/FaqAccordion";
+import { localImageUrl } from "@/data/localImages";
 
 export interface Service {
   slug: string;
@@ -12,10 +13,8 @@ export interface Service {
   images: { file: string; alt: string }[];
   faqs: FaqItem[];
   regionalLinks?: { label: string; to: string }[];
+  relatedLinks?: { label: string; to: string }[];
 }
-
-const wix = (file: string) =>
-  `https://static.wixstatic.com/media/${file}/v1/fill/w_1200,h_800,q_85,enc_auto/${file}`;
 
 export const services: Service[] = [
   {
@@ -53,6 +52,20 @@ export const services: Service[] = [
       { q: "Übernehmen Sie auch Elektro- und Wasseranschlüsse?", a: "Ja. Wir schließen alle Geräte an, sodass Sie Ihre Küche direkt nach der Montage nutzen können. Auf Wunsch koordinieren wir auch Maler oder Fliesenleger aus unserem Netzwerk." },
       { q: "Was kostet eine geplante Küche?", a: "Das hängt stark von Größe, Ausstattung und Marken ab. Nach dem Vor-Ort-Termin erhalten Sie ein transparentes Festpreisangebot ohne versteckte Kosten." },
     ],
+    regionalLinks: [
+      { label: "Küchenstudio Köln", to: "/kuechenstudio-koeln" },
+      { label: "Küchenstudio Bonn", to: "/kuechenstudio-bonn" },
+      { label: "Küchenstudio Brühl", to: "/kuechenstudio-bruehl" },
+      { label: "Küchen Rhein-Erft-Kreis", to: "/kuechen-rhein-erft-kreis" },
+    ],
+    relatedLinks: [
+      { label: "Küchenstudio Köln — Vor-Ort-Planung", to: "/kuechenstudio-koeln" },
+      { label: "Küchenstudio Bonn", to: "/kuechenstudio-bonn" },
+      { label: "Küchenplanung Rhein-Erft-Kreis", to: "/kuechen-rhein-erft-kreis" },
+      { label: "Stahlküchen für Objekt und Privat", to: "/stahlkuechen" },
+      { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
+      { label: "Küchenberatung anfragen", to: "/kontakt" },
+    ],
   },
   {
     slug: "praxiseinrichtung",
@@ -89,7 +102,13 @@ export const services: Service[] = [
     ],
     regionalLinks: [
       { label: "Praxiseinrichtung Köln, Bonn & Erftstadt", to: "/praxiseinrichtung-koeln-bonn" },
-      { label: "Ratgeber: Maß oder System", to: "/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel" },
+    ],
+    relatedLinks: [
+      { label: "Ratgeber: Maßanfertigung oder Systemmöbel", to: "/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel" },
+      { label: "Arbeitsplatten für Praxis & Teeküche im Vergleich", to: "/ratgeber/arbeitsplatten-vergleich-praxis-teekueche" },
+      { label: "Büroeinrichtung & Coworking", to: "/bueroeinrichtung" },
+      { label: "Projektbegleitung & Bauleitung", to: "/projektbegleitung" },
+      { label: "Beratungstermin in Erftstadt, Köln & Bonn", to: "/kontakt" },
     ],
   },
   {
@@ -127,8 +146,14 @@ export const services: Service[] = [
     ],
     regionalLinks: [
       { label: "Büroeinrichtung Rhein-Erft-Kreis, Köln & Bonn", to: "/bueroeinrichtung-rhein-erft-kreis" },
-      { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
-      { label: "Ratgeber: Pantry oder Einbau-Teeküche", to: "/ratgeber/teekueche-pantry-oder-einbau" },
+      { label: "Teeküche & Büroküche planen", to: "/teekueche-buero" },
+    ],
+    relatedLinks: [
+      { label: "Ratgeber: Pantry-Modul oder Einbau-Teeküche", to: "/ratgeber/teekueche-pantry-oder-einbau" },
+      { label: "Heißwasserhahn oder Wasserkocher im Büro", to: "/ratgeber/heisswasserhahn-oder-wasserkocher-buero" },
+      { label: "Objektmöbel für Coworking & Co-Living", to: "/objektmoebel" },
+      { label: "Regus-Referenz: Business Club Coworking", to: "/referenzen/business-club-coworking" },
+      { label: "Unverbindlich Kontakt aufnehmen", to: "/kontakt" },
     ],
   },
   {
@@ -165,6 +190,13 @@ export const services: Service[] = [
       { label: "Büroeinrichtung Rhein-Erft-Kreis, Köln & Bonn", to: "/bueroeinrichtung-rhein-erft-kreis" },
       { label: "Praxiseinrichtung Köln, Bonn & Erftstadt", to: "/praxiseinrichtung-koeln-bonn" },
     ],
+    relatedLinks: [
+      { label: "Büroeinrichtung & Coworking-Ausstattung", to: "/bueroeinrichtung" },
+      { label: "Teeküche & Büroküche für Büros", to: "/teekueche-buero" },
+      { label: "Referenz Regus Business Club", to: "/referenzen/business-club-coworking" },
+      { label: "Projektbegleitung für Objektprojekte", to: "/projektbegleitung" },
+      { label: "Projekt anfragen", to: "/kontakt" },
+    ],
   },
   {
     slug: "stahlkuechen",
@@ -198,6 +230,13 @@ export const services: Service[] = [
       { q: "Wird der Edelstahl matt oder bleibt er glänzend?", a: "Beides ist möglich. Gebürsteter Edelstahl wirkt matt und zeigt Fingerabdrücke kaum; polierter Edelstahl bleibt hochglänzend." },
       { q: "Ist eine Stahlküche teurer als eine normale Einbauküche?", a: "Das Kostenniveau liegt typischerweise über einer klassischen Küche mit Kunststoff-Fronten — dafür ist die Beanspruchbarkeit im Objekt meist höher. Konkrete Angebote erstellen wir nach Aufmaß als Festpreis." },
     ],
+    relatedLinks: [
+      { label: "Küchenstudio Erftstadt — Planung & Montage", to: "/kuechenstudio-erftstadt" },
+      { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
+      { label: "Arbeitsplatten im Vergleich", to: "/ratgeber/arbeitsplatten-vergleich-praxis-teekueche" },
+      { label: "Küchenstudio Köln", to: "/kuechenstudio-koeln" },
+      { label: "Beratung zur Stahlküche anfragen", to: "/kontakt" },
+    ],
   },
   {
     slug: "projektbegleitung",
@@ -229,9 +268,16 @@ export const services: Service[] = [
       { q: "Berechnen Sie Projektbegleitung separat?", a: "Ja, wir kalkulieren die Projektbegleitung transparent nach Aufwand — Sie erhalten vorab ein Festpreisangebot." },
       { q: "Können Sie auch Ausschreibungen begleiten?", a: "Ja, bei größeren Objektprojekten unterstützen wir Sie bei Ausschreibung, Vergabe und Abnahme." },
     ],
+    relatedLinks: [
+      { label: "Praxiseinrichtung von der Planung bis zur Montage", to: "/praxiseinrichtung" },
+      { label: "Büroeinrichtung & Coworking", to: "/bueroeinrichtung" },
+      { label: "Objektmöbel für Co-Living & Micro-Apartments", to: "/objektmoebel" },
+      { label: "Küchenplanung im Rhein-Erft-Kreis", to: "/kuechen-rhein-erft-kreis" },
+      { label: "Projektbesprechung vereinbaren", to: "/kontakt" },
+    ],
   },
 ];
 
 export const getService = (slug: string) => services.find((s) => s.slug === slug);
 
-export const withImageUrl = (file: string) => wix(file);
+export const withImageUrl = (file: string) => localImageUrl(file);

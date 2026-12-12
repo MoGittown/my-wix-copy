@@ -3,7 +3,9 @@ import { Link } from "react-router-dom";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SEO from "@/components/SEO";
+import LastUpdated from "@/components/LastUpdated";
 import { ratgeberArticles } from "@/data/ratgeber";
+import { withFreshness } from "@/lib/pageFreshness";
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -19,7 +21,7 @@ const breadcrumbJsonLd = {
   ],
 };
 
-const webPageJsonLd = {
+const webPageJsonLd = withFreshness("/ratgeber", {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Ratgeber — Vergleiche & Entscheidungshilfen",
@@ -27,7 +29,7 @@ const webPageJsonLd = {
     "Neutrale Vergleiche zu Teeküchen-Ausstattung, Arbeitsplatten, Praxiseinrichtung und Pantry vs. Einbau — für Planung in Praxis, Büro und Objekt.",
   url: "https://vollmer-objektmoebel.com/ratgeber",
   isPartOf: { "@type": "WebSite", name: "Vollmer Objektmöbel", url: "https://vollmer-objektmoebel.com/" },
-};
+});
 
 const Ratgeber = () => {
   useEffect(() => {
@@ -53,6 +55,7 @@ const Ratgeber = () => {
           </nav>
 
           <h1 className="font-display text-4xl md:text-5xl text-foreground mb-4">Ratgeber</h1>
+          <LastUpdated path="/ratgeber" className="mb-6" />
           <p className="font-serif text-xl text-muted-foreground mb-10">
             Neutrale Vergleiche und Entscheidungshilfen für Praxis, Büro, Teeküche und Objektküche
           </p>
@@ -88,7 +91,15 @@ const Ratgeber = () => {
             </Link>
             {" · "}
             <Link to="/kontakt" className="text-primary hover:underline">
-              Kontakt
+              Beratungstermin anfragen
+            </Link>
+            {" · "}
+            <Link to="/praxiseinrichtung" className="text-primary hover:underline">
+              Praxiseinrichtung
+            </Link>
+            {" · "}
+            <Link to="/teekueche-buero" className="text-primary hover:underline">
+              Teeküche &amp; Büroküche
             </Link>
           </p>
         </section>

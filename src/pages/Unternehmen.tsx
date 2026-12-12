@@ -1,7 +1,54 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SEO from "@/components/SEO";
+import LastUpdated from "@/components/LastUpdated";
+import LocalImg from "@/components/LocalImg";
+import { withFreshness } from "@/lib/pageFreshness";
+
+const PATH = "/unternehmen";
+
+const personJsonLd = withFreshness(PATH, {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://vollmer-objektmoebel.com/#maurice-vollmer",
+  name: "Maurice Vollmer",
+  jobTitle: "Schreiner und Küchenbauer",
+  description:
+    "Gründer von Vollmer Objektmöbel: plant, verkauft und montiert Praxis-, Büro- und Kücheneinrichtungen sowie Objektmöbel in Erftstadt, Köln und Bonn.",
+  worksFor: { "@id": "https://vollmer-objektmoebel.com/#business" },
+  url: "https://vollmer-objektmoebel.com/unternehmen",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Schusters Garten 4",
+    postalCode: "50374",
+    addressLocality: "Erftstadt",
+    addressCountry: "DE",
+  },
+  email: "office@vollmer-objektmoebel.com",
+  telephone: "+491788576150",
+});
+
+const businessJsonLd = withFreshness(PATH, {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://vollmer-objektmoebel.com/#business",
+  name: "Vollmer Objektmöbel",
+  url: "https://vollmer-objektmoebel.com",
+  foundingDate: "2017",
+  founder: { "@id": "https://vollmer-objektmoebel.com/#maurice-vollmer" },
+  telephone: "+491788576150",
+  email: "office@vollmer-objektmoebel.com",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Schusters Garten 4",
+    postalCode: "50374",
+    addressLocality: "Erftstadt",
+    addressCountry: "DE",
+  },
+  areaServed: ["Erftstadt", "Rhein-Erft-Kreis", "Köln", "Bonn"],
+});
 
 const Unternehmen = () => {
   useEffect(() => {
@@ -12,52 +59,93 @@ const Unternehmen = () => {
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title="Unternehmen — Vollmer Objektmöbel aus Erftstadt"
-        description="Seit 2017 planen und montieren wir Küchen und Objektmöbel in Erftstadt, Köln, Bonn und Brühl — mit mehr als 10 Jahren Berufserfahrung."
-        path="/unternehmen"
+        description="Maurice Vollmer, Schreiner und Küchenbauer, gründete 2017 Vollmer Objektmöbel in Erftstadt. Planung, Verkauf und Montage von Praxis-, Büro- und Kücheneinrichtung für Erftstadt, Köln und Bonn."
+        path={PATH}
+        jsonLd={[personJsonLd, businessJsonLd]}
       />
       <SiteHeader />
       <main className="flex-1 pt-20">
         <section className="py-16 px-6 max-w-4xl mx-auto">
           <h1 className="font-display text-4xl md:text-5xl text-foreground mb-4 text-center">Über das Unternehmen</h1>
-          <p className="font-serif text-xl text-muted-foreground mb-8 text-center">Vollmer Objektmöbel stellt sich vor</p>
-          <p className="font-serif text-foreground leading-relaxed mb-10 text-center">
-            Willkommen bei Vollmer Objektmöbel, Ihrem zuverlässigen Partner in Sachen Küchenplanung und Objekteinrichtung!
-            Der Weg zu ihrer Traumküche oder dem perfekt eingerichteten Büro beginnt.
+          <LastUpdated path={PATH} className="text-center mb-8" />
+
+          {/*
+            TODO (nicht öffentlich sichtbar): Portraitfoto Maurice Vollmer für diese Seite ergänzen
+            TODO (nicht öffentlich sichtbar): Partner-Markenliste nach Freigabe ergänzen
+            TODO (nicht öffentlich sichtbar): Projektanzahl nach verifizierter Zahl ergänzen
+          */}
+
+          <p className="font-serif text-foreground leading-relaxed mb-6">
+            Vollmer Objektmöbel wird von Maurice Vollmer geführt — Schreiner und Küchenbauer mit Sitz in Erftstadt
+            (Schusters Garten 4, 50374 Erftstadt). Das Unternehmen besteht seit 2017.
+          </p>
+          <p className="font-serif text-foreground leading-relaxed mb-6">
+            Es gibt keine eigene Werkstatt. Maurice Vollmer plant, verkauft und montiert Fertigteile sowie Maßanfertigungen,
+            die von Partnerbetrieben hergestellt werden. Zusätzlich übernimmt er Montageaufträge für andere Unternehmen.
+          </p>
+          <p className="font-serif text-foreground leading-relaxed mb-10">
+            Zum Leistungsspektrum gehören Praxiseinrichtung, Büro- und Coworking-Einrichtung, Objektmöbel (unter anderem
+            Co-Living und Micro-Apartments), Teeküchen, Stahlküchen, Einbauküchen sowie Projektbegleitung und Montage.
+            Einzugsgebiet sind Erftstadt, der Rhein-Erft-Kreis sowie Köln und Bonn. Als bestätigter Referenzkunde ist Regus
+            genannt — siehe{" "}
+            <Link to="/referenzen/business-club-coworking" className="text-primary hover:underline">
+              Business Club Coworking-Referenz
+            </Link>
+            .
           </p>
 
-          <img
-            src="https://static.wixstatic.com/media/81b6c4_f6091a239a244506abda8c64f9469116~mv2.jpg/v1/fill/w_1745,h_1124,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/81b6c4_f6091a239a244506abda8c64f9469116~mv2.jpg"
-            alt="Moderne Küche von Vollmer Objektmöbel"
-            className="w-full shadow-lg mb-12"
+          <LocalImg
+            file="81b6c4_f6091a239a244506abda8c64f9469116~mv2.jpg"
+            alt="Einbauküche — Planung und Montage durch Vollmer Objektmöbel"
+            className="w-full shadow-lg mb-12 h-auto"
             loading="lazy"
           />
 
-          <h2 className="font-display text-3xl text-foreground mb-4">Unsere Geschichte</h2>
+          <h2 className="font-display text-3xl text-foreground mb-4">Arbeitsweise</h2>
           <p className="font-serif text-muted-foreground leading-relaxed mb-6">
-            Als Küchenstudio in Erftstadt sind wir auch für unsere Kunden im Raum Köln, Bonn und Brühl aktiv. Neben erstklassigen Küchen bieten wir auch weitere Objekteinrichtungen an, wie zum Beispiel Büroeinrichtungen und Praxiseinrichtungen. Auch in den Segmenten Co-Working und Co-Living Spaces sowie Micro-Appartements können Sie sich auf unsere jahrzehntelange Erfahrung verlassen. Planungssicherheit, Zuverlässigkeit und ein Streben nach perfekter Handwerkskunst und Kundenzufriedenheit zeichnen unsere Arbeit aus.
+            Beratung und Aufmaß erfolgen vor Ort beim Kunden. Auf Basis der Planung werden Komponenten bei Partnern
+            bestellt und vor Ort montiert — inklusive der Abstimmung von Anschlüssen und, bei Bedarf, der Koordination
+            weiterer Gewerke. Details zu einzelnen Leistungen finden Sie unter{" "}
+            <Link to="/praxiseinrichtung" className="text-primary hover:underline">
+              Praxiseinrichtung
+            </Link>
+            ,{" "}
+            <Link to="/bueroeinrichtung" className="text-primary hover:underline">
+              Büroeinrichtung
+            </Link>
+            ,{" "}
+            <Link to="/objektmoebel" className="text-primary hover:underline">
+              Objektmöbel
+            </Link>
+            ,{" "}
+            <Link to="/kuechenstudio-erftstadt" className="text-primary hover:underline">
+              Küchenstudio Erftstadt
+            </Link>{" "}
+            und{" "}
+            <Link to="/projektbegleitung" className="text-primary hover:underline">
+              Projektbegleitung
+            </Link>
+            .
           </p>
 
-          <h2 className="font-display text-3xl text-foreground mt-12 mb-4">Küchen vom Profi – Objektmöbel Vollmer</h2>
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-4">Kontakt</h2>
           <p className="font-serif text-muted-foreground leading-relaxed mb-4">
-            Bei uns kaufen Sie ihre Küche. Und zwar nicht von der Stange, denn Küchenplanung und Küchenmontage sind ebenso Teil unserer Leistungen wie die Auswahl qualitativ hochwertiger und optisch ansprechender Produkte unserer handerlesenen Partner. Unser besonderer Service ist die Vor-Ort-Planung ihrer Küche bei Ihnen zu Hause. Beratung durch unsere Küchenexperten mit Aufmaß-Service direkt in Ihrer Küche. Wir stellen Ihnen eine Küchenplanung in 3D zur Verfügung. Mit Hilfe dieses Modells lassen sich Planung und Veranschaulichung vereinfachen. Wir haben verschiedene Küchenmarken und Hersteller in Programm, die wir passgenau planen und einbauen. Auch in Sachen Küchengeräten und Küchenausstattung haben wir eine vielfältige Auswahl.
+            Telefon:{" "}
+            <a href="tel:+491788576150" className="text-primary hover:underline">
+              0178 8576150
+            </a>
+            <br />
+            E-Mail:{" "}
+            <a href="mailto:office@vollmer-objektmoebel.com" className="text-primary hover:underline">
+              office@vollmer-objektmoebel.com
+            </a>
           </p>
           <p className="font-serif text-muted-foreground leading-relaxed">
-            Sie kaufen Ihre Küche bei uns in Erftstadt und wir liefern und montieren sie auch im Raum Köln und Bonn. Zum Service gehört es auch, dass wir alle Elektro- und Sanitäranschlüsse für Sie erledigen, damit sie Ihre Küche direkt in Betrieb nehmen können. Gerne koordinieren wir auch andere Gewerke wie Maler oder Fliesenleger aus unserem weitreichenden Netzwerk für Sie. Aus unserem Netzwerk können wir ihnen auch Arbeitsplatten aus Granit, aus Quarzkomposit, aus Keramik oder ganz klassisch aus Melaminharz anbieten. Weiter können wir mit unseren Partnern auch Spritzschutz aus Glas anbieten.
-          </p>
-
-          <h2 className="font-display text-3xl text-foreground mt-12 mb-4">Objekteinrichtung und Objektmöbel nach Maß in Köln, Bonn und Erftstadt</h2>
-          <p className="font-serif text-muted-foreground leading-relaxed">
-            Auch unsere Gewerbekunden finden bei uns Ihre Objekteinrichtung. Planen und gestalten Sie mit uns Büros, Praxen, Co-Working-Spaces und weitere Objekte. Profitieren Sie von unserer mehr als 10-jährigen Erfahrung auf diesem Gebiet – für Planungssicherheit und perfekte Kundenzufriedenheit. Erstklassige Empfangsbereiche, Wartezonen und Objektküchen für Büros, Praxen und Co-Working-Bereiche.
-          </p>
-
-          <h2 className="font-display text-3xl text-foreground mt-12 mb-4">Gut geplant ist halb gebaut</h2>
-          <p className="font-serif text-muted-foreground leading-relaxed">
-            Egal ob Küche, Praxis oder Büro: Wenn bei der Auswahl, Planung und Vorbereitung der Einrichtung die richtigen Entscheidungen getroffen werden, kann man unnötigen Ärger, Verzögerungen und Überraschungen bei der Rechnung vermeiden. Kommunikation ist deswegen der Schlüssel zum Erfolg. Gerne besprechen wir bei einem Vor-Ort-Termin mit unseren Kunden die Projekte und können gegebenenfalls direkt Maß nehmen am Objekt. Vollmer Objektmöbel ist für Kunden in Erftstadt, Köln, Bonn und Brühl gerne und zuverlässig unterwegs. Vereinbaren Sie jetzt einen Beratungstermin per Telefon oder nutzen Sie das Kontaktformular, und wir melden uns zeitnah zurück.
-          </p>
-
-          <h2 className="font-display text-3xl text-foreground mt-12 mb-4">Projektbegleitung</h2>
-          <p className="font-serif text-muted-foreground leading-relaxed">
-            Einrichtungsideen unserer Kunden setzen wir nicht nur gerne um, sondern stehen auch beratend zur Seite. Unsere Expertise kann Ideen ergänzen und zu einem Plan bzw. einem Projekt werden lassen. Auch bei der Projektbegleitung ist eine gute Absprache von hoher Wichtigkeit, denn wir haben uns zum Ziel gesetzt, Ihre Vorstellungen zur besten Zufriedenheit umzusetzen. Rufen Sie jetzt an und lassen Sie sich unverbindlich beraten.
+            Vereinbaren Sie einen Beratungstermin über die{" "}
+            <Link to="/kontakt" className="text-primary hover:underline">
+              Kontaktseite
+            </Link>
+            .
           </p>
         </section>
       </main>

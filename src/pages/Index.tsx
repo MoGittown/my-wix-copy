@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ChevronLeft, ChevronRight, Phone, Mail, MapPin } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SEO from "@/components/SEO";
+import LocalImg from "@/components/LocalImg";
 import projektEichenschrank from "@/assets/projekt-eichenschrank.jpg";
 import projektBadmoebel from "@/assets/projekt-badmoebel.jpg";
 import projektSideboardDetail from "@/assets/projekt-sideboard-detail.jpg";
@@ -26,25 +27,49 @@ import projektKuecheAnthrazitUebersicht from "@/assets/projekt-kueche-anthrazit-
 import projektKuecheAnthrazitPetrol from "@/assets/projekt-kueche-anthrazit-petrol.jpg";
 import SiteFooter from "@/components/SiteFooter";
 import HeroSlider, { type HeroSlide } from "@/components/HeroSlider";
-import heroMaurice from "@/assets/hero-1-maurice-vollmer.jpg";
-import heroPraxis from "@/assets/hero-2-praxis.jpeg";
-import heroKueche from "@/assets/hero-3-kueche.jpeg";
-import heroProjekt from "@/assets/hero-4-projektleitung.jpeg";
-import heroCoworking from "@/assets/hero-5-coworking.jpeg";
 
 const heroSlides: HeroSlide[] = [
   {
-    image: heroMaurice,
+    image: "/images/hero-maurice-vollmer-objektmoebel.webp",
+    imageJpg: "/images/hero-maurice-vollmer-objektmoebel.jpg",
+    alt: "Maurice Vollmer, Gründer von Vollmer Objektmöbel, bei der Beratung zu Praxis-, Büro- und Kücheneinrichtung",
+    width: 1621,
+    height: 1080,
     lines: ["Freiraum für Kreativität entsteht", "mit jedem neuen Raum", "ob Küchen, Praxis oder Büro"],
   },
-  { image: heroPraxis, lines: ["Praxiseinrichtungen"] },
-  { image: heroKueche, lines: ["Exklusive Küchen"] },
-  { image: heroProjekt, lines: ["Projektbegleitung"] },
-  { image: heroCoworking, lines: ["Coworking Spaces"] },
+  {
+    image: "/images/hero-praxiseinrichtung-empfang.webp",
+    imageJpg: "/images/hero-praxiseinrichtung-empfang.jpg",
+    alt: "Praxiseinrichtung mit Empfangsbereich – geplant und montiert von Vollmer Objektmöbel in Erftstadt, Köln und Bonn",
+    width: 1611,
+    height: 1080,
+    lines: ["Praxiseinrichtungen"],
+  },
+  {
+    image: "/images/hero-einbaukueche-exklusiv.webp",
+    imageJpg: "/images/hero-einbaukueche-exklusiv.jpg",
+    alt: "Exklusive Einbauküche mit hochwertiger Planung und Montage durch Vollmer Objektmöbel",
+    width: 1440,
+    height: 1080,
+    lines: ["Exklusive Küchen"],
+  },
+  {
+    image: "/images/hero-projektbegleitung-montage.webp",
+    imageJpg: "/images/hero-projektbegleitung-montage.jpg",
+    alt: "Projektbegleitung und Montage von Objektmöbeln auf der Baustelle",
+    width: 1620,
+    height: 1080,
+    lines: ["Projektbegleitung"],
+  },
+  {
+    image: "/images/hero-coworking-objektmoebel.webp",
+    imageJpg: "/images/hero-coworking-objektmoebel.jpg",
+    alt: "Coworking-Space mit Objektmöbeln und Gemeinschaftsbereich – Einrichtung von Vollmer Objektmöbel",
+    width: 1620,
+    height: 1080,
+    lines: ["Coworking Spaces"],
+  },
 ];
-
-const wixImg = (file: string) =>
-  `https://static.wixstatic.com/media/${file}/v1/fill/w_1400,h_800,al_c,q_90,enc_avif,quality_auto/${file}`;
 
 const projectGallery = [
   {
@@ -156,26 +181,30 @@ const projectGallery = [
 
 const portfolioItems = [
   {
-    image: "https://static.wixstatic.com/media/81b6c4_a39ec49f754b4e87871417e45a09abf3~mv2_d_5760_3840_s_4_2.jpeg/v1/fill/w_570,h_540,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/81b6c4_a39ec49f754b4e87871417e45a09abf3~mv2_d_5760_3840_s_4_2.jpeg",
+    file: "81b6c4_a39ec49f754b4e87871417e45a09abf3~mv2_d_5760_3840_s_4_2.jpeg",
     title: "Objektmöbel",
+    href: "/objektmoebel",
     alt: "Objektmöbel für Büros, Coworking-Areas und Micro-Apartments von Vollmer Objektmöbel",
     items: ["Singlebüros", "Coworking Areas", "Micro-Apartments", "Co-Living", "Empfangsbereiche"],
   },
   {
-    image: "https://static.wixstatic.com/media/81b6c4_19e898634e5d4d6e998c6ef5bdc52841~mv2_d_3477_2332_s_2.jpeg/v1/fill/w_570,h_540,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/81b6c4_19e898634e5d4d6e998c6ef5bdc52841~mv2_d_3477_2332_s_2.jpeg",
+    file: "81b6c4_19e898634e5d4d6e998c6ef5bdc52841~mv2_d_3477_2332_s_2.jpeg",
     title: "Praxiseinrichtung",
+    href: "/praxiseinrichtung",
     alt: "Praxiseinrichtung mit Empfangsbereich und Wartezone – geplant von Vollmer Objektmöbel",
     items: ["Empfangsbereiche", "Wartezonen", "Behandlungsräume"],
   },
   {
-    image: "https://static.wixstatic.com/media/81b6c4_46a9aebeb77d41c0b2871d3465386966~mv2_d_3500_2625_s_4_2.jpeg/v1/fill/w_571,h_540,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/81b6c4_46a9aebeb77d41c0b2871d3465386966~mv2_d_3500_2625_s_4_2.jpeg",
+    file: "81b6c4_46a9aebeb77d41c0b2871d3465386966~mv2_d_3500_2625_s_4_2.jpeg",
     title: "Küchenstudio",
+    href: "/kuechenstudio-erftstadt",
     alt: "Modernes Küchenstudio: Einbauküche mit hochwertiger Planung und Montage",
     items: ["Objektküchen", "Teeküchen", "Coworking", "Privathaushalte", "langlebige Stahlküchen"],
   },
   {
-    image: "https://static.wixstatic.com/media/81b6c4_f6d1c59b161d4864abf8d1cbf3735b70~mv2_d_4500_3000_s_4_2.jpeg/v1/fill/w_570,h_540,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/81b6c4_f6d1c59b161d4864abf8d1cbf3735b70~mv2_d_4500_3000_s_4_2.jpeg",
+    file: "81b6c4_f6d1c59b161d4864abf8d1cbf3735b70~mv2_d_4500_3000_s_4_2.jpeg",
     title: "Projektbegleitung",
+    href: "/projektbegleitung",
     alt: "Projektbegleitung und Bauleitung für Einrichtungsprojekte durch Vollmer Objektmöbel",
     items: [
       "Bauleitung auf der Baustelle",
@@ -209,7 +238,23 @@ const testimonials = [
   },
 ];
 
-// LocalBusiness JSON-LD mit vollständigem Leistungsspektrum
+const partners = [
+  { name: "Nobilia", file: "81b6c4_27dd97ac85394ead87eea5e95abd3a3b~mv2.jpg" },
+  { name: "Häcker", file: "81b6c4_dc784e7a8ada4debbe68f46e1ea2c2d6~mv2.jpg" },
+  { name: "Naber", file: "81b6c4_da4bff6f67124dedaea97564f4c45cc2~mv2.jpg" },
+  { name: "Siemens", file: "81b6c4_fd19d21d6cd14559bd179107b610eda8~mv2.jpg" },
+  { name: "Miele", file: "81b6c4_85dd458999924388bfb78dac3cfdcb7a~mv2.jpg" },
+  { name: "Neff", file: "81b6c4_38a756a0e4574fb3b06d30229c86ee73~mv2.jpg" },
+  { name: "Amica", file: "81b6c4_8589b1fe154c48fcb5b38b9ac624567c~mv2.jpg" },
+  { name: "Berbel", file: "81b6c4_69c05082ee8b4d35b8eda4fb685416a3~mv2.jpg" },
+  { name: "Blanco", file: "81b6c4_105b35c5ed5f4dae95fa0a831e4ced62~mv2.jpg" },
+  { name: "Horatec", file: "81b6c4_f1314268081444f9a8af92b988dca75a~mv2.jpg" },
+  { name: "Stengel", file: "81b6c4_232be34fa32d44a6bbb452aeab015b4d~mv2.jpg" },
+  { name: "Priess", file: "81b6c4_f8565afcc4b84abba67dce187a846844~mv2.jpg" },
+  { name: "Quooker", file: "81b6c4_146afba9c83141bea2b8a6f7e58d2c1b~mv2.jpg" },
+];
+
+// LocalBusiness JSON-LD mit vollständigem Leistungsspektrum; founder verweist auf Person
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -314,7 +359,7 @@ const localBusinessJsonLd = {
         "itemOffered": {
           "@type": "Service",
           "name": "Einbauküchen",
-          "description": "Maßgefertigte Küchen für Privathaushalte mit Marken wie Nobilia, Häcker, Next125 und Einbaugeräten von Siemens, Miele, NEFF, BORA. Inklusive 3D-Planung und schlüsselfertiger Montage."
+          "description": "Maßgefertigte Küchen für Privathaushalte inklusive 3D-Planung und schlüsselfertiger Montage."
         }
       },
       {
@@ -327,48 +372,45 @@ const localBusinessJsonLd = {
       }
     ]
   },
-  "founder": {
-    "@type": "Person",
-    "name": "Maurice Vollmer"
-  },
+  "founder": { "@id": "https://vollmer-objektmoebel.com/#maurice-vollmer" },
   "foundingDate": "2017",
   "vatID": "DE123513601"
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://vollmer-objektmoebel.com/#maurice-vollmer",
+  name: "Maurice Vollmer",
+  jobTitle: "Schreiner und Küchenbauer",
+  worksFor: { "@id": "https://vollmer-objektmoebel.com/#business" },
+  url: "https://vollmer-objektmoebel.com/unternehmen",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Schusters Garten 4",
+    postalCode: "50374",
+    addressLocality: "Erftstadt",
+    addressCountry: "DE",
+  },
+  email: "office@vollmer-objektmoebel.com",
+  telephone: "+491788576150",
 };
 
 const Index = () => {
   const [currentProject, setCurrentProject] = useState(0);
   const [currentPartner, setCurrentPartner] = useState(0);
 
-  const partners = [
-    { name: "Nobilia", file: "81b6c4_27dd97ac85394ead87eea5e95abd3a3b~mv2.jpg", crop: "x_0,y_0,w_234,h_61" },
-    { name: "Häcker", file: "81b6c4_dc784e7a8ada4debbe68f46e1ea2c2d6~mv2.jpg", crop: "x_0,y_0,w_220,h_80" },
-    { name: "Naber", file: "81b6c4_da4bff6f67124dedaea97564f4c45cc2~mv2.jpg", crop: "x_0,y_2,w_200,h_86" },
-    { name: "Siemens", file: "81b6c4_fd19d21d6cd14559bd179107b610eda8~mv2.jpg", crop: "x_0,y_3,w_214,h_86" },
-    { name: "Miele", file: "81b6c4_85dd458999924388bfb78dac3cfdcb7a~mv2.jpg", crop: "x_0,y_0,w_195,h_73" },
-    { name: "Neff", file: "81b6c4_38a756a0e4574fb3b06d30229c86ee73~mv2.jpg", crop: "x_0,y_1,w_216,h_86" },
-    { name: "Amica", file: "81b6c4_8589b1fe154c48fcb5b38b9ac624567c~mv2.jpg", crop: "x_0,y_7,w_174,h_86" },
-    { name: "Berbel", file: "81b6c4_69c05082ee8b4d35b8eda4fb685416a3~mv2.jpg", crop: "x_6,y_0,w_264,h_82" },
-    { name: "Blanco", file: "81b6c4_105b35c5ed5f4dae95fa0a831e4ced62~mv2.jpg", crop: "x_0,y_0,w_142,h_62" },
-    { name: "Horatec", file: "81b6c4_f1314268081444f9a8af92b988dca75a~mv2.jpg", crop: "x_0,y_0,w_160,h_68" },
-    { name: "Stengel", file: "81b6c4_232be34fa32d44a6bbb452aeab015b4d~mv2.jpg", crop: "x_0,y_0,w_205,h_55" },
-    { name: "Priess", file: "81b6c4_f8565afcc4b84abba67dce187a846844~mv2.jpg", crop: "x_0,y_0,w_213,h_62" },
-    { name: "Quooker", file: "81b6c4_146afba9c83141bea2b8a6f7e58d2c1b~mv2.jpg", crop: "x_0,y_0,w_197,h_73" },
-  ];
-
-
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentPartner((prev) => (prev + 1) % partners.length);
     }, 2500);
     return () => clearInterval(timer);
-  }, [partners.length]);
+  }, []);
 
-  // Scrollt zu Anker, wenn von anderer Seite mit state.scrollTo navigiert wurde
   const location = useLocation();
   useEffect(() => {
     const target = (location.state as { scrollTo?: string } | null)?.scrollTo;
     if (target) {
-      // Kurze Verzögerung, damit das DOM gemountet ist
       requestAnimationFrame(() => {
         document.querySelector(`#${target}`)?.scrollIntoView({ behavior: "smooth" });
       });
@@ -381,31 +423,45 @@ const Index = () => {
         title="Vollmer Objektmöbel | Praxis, Büro, Objektmöbel & Küchen — Erftstadt"
         description="Vollausstatter für Praxiseinrichtung, Büroeinrichtung, Objektmöbel, Teeküchen, Stahlküchen, Projektbegleitung & maßgefertigte Einbauküchen. 3D-Planung, schlüsselfertige Montage für Erftstadt, Köln, Bonn, Brühl."
         path="/"
-        jsonLd={localBusinessJsonLd}
+        jsonLd={[localBusinessJsonLd, personJsonLd]}
       />
       <SiteHeader />
 
-      {/* Hero Slider mit Admin-Modus */}
       <HeroSlider slides={heroSlides} />
 
-
-      {/* About */}
+      {/* SEO H1 + faktische Intro — genau ein H1 */}
       <section id="about" className="py-16 md:py-24 px-4 sm:px-6 bg-background">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="font-serif text-base sm:text-xl md:text-2xl leading-relaxed text-foreground">
-            Wir bieten hochwertige kundenspezifische Objektmöbel mit einem hervorragenden Preis-Leistungs-Verhältnis,
+          <h1 className="font-display text-2xl sm:text-3xl md:text-4xl text-foreground mb-6 leading-snug">
+            Praxis-, Büro- und Kücheneinrichtung in Erftstadt, Köln &amp; Bonn
+          </h1>
+          <p className="font-serif text-base sm:text-lg text-muted-foreground leading-relaxed mb-4">
+            Vollmer Objektmöbel ist das Unternehmen von Maurice Vollmer, Schreiner und Küchenbauer mit Sitz in Erftstadt
+            (Schusters Garten 4, 50374 Erftstadt). Seit 2017 plant, verkauft und montiert er Einrichtungen für Praxen,
+            Büros, Coworking, Objektmöbel sowie Teeküchen, Stahlküchen und Einbauküchen.
           </p>
-          <p className="font-serif text-base sm:text-xl md:text-2xl leading-relaxed text-foreground mb-6 md:mb-8">
-            individuell in Form, Farbe und Material.
+          <p className="font-serif text-base sm:text-lg text-muted-foreground leading-relaxed mb-4">
+            Es gibt keine eigene Werkstatt: Fertigteile und Maßanfertigungen stammen von Partnerbetrieben; Vollmer
+            Objektmöbel übernimmt Planung, Verkauf und Montage — auch als Montagepartner für andere Unternehmen.
           </p>
-          <h3 className="font-display text-sm sm:text-base md:text-lg text-primary tracking-wide mb-6 md:mb-8 leading-relaxed">
+          <p className="font-serif text-base sm:text-lg text-muted-foreground leading-relaxed mb-8">
+            Einzugsgebiet sind Erftstadt, der Rhein-Erft-Kreis sowie Köln und Bonn. Bestätigte Referenz: Einrichtung für
+            Regus.
+          </p>
+          <h2 className="font-display text-sm sm:text-base md:text-lg text-primary tracking-wide mb-6 md:mb-8 leading-relaxed">
             Innenausbau · Exklusive Küchen · Praxisräume · Büros · Co-working-Spaces · Co-Living · Micro-Apartments
-          </h3>
+          </h2>
           <p className="font-serif text-sm sm:text-base text-muted-foreground leading-relaxed max-w-3xl mx-auto">
-            Die Basis für unsere Arbeit ist jahrzehntelange Berufserfahrung. Wir arbeiten ökonomisch, verantwortlich, effizient, präzise, zuverlässig, termintreu und persönlich.
+            Wir beraten Sie gerne in einem persönlichen Gespräch —{" "}
+            <Link to="/kontakt" className="text-primary hover:underline">
+              Kontakt aufnehmen
+            </Link>{" "}
+            oder mehr{" "}
+            <Link to="/unternehmen" className="text-primary hover:underline">
+              über das Unternehmen
+            </Link>
+            .
           </p>
-          <p className="font-serif text-sm sm:text-base text-muted-foreground leading-relaxed mt-4">Unser Ziel ist die vollständige Kundenzufriedenheit.</p>
-          <p className="font-serif text-sm sm:text-base text-muted-foreground leading-relaxed mt-4">Wir beraten Sie gerne in einem persönlichen Gespräch.</p>
         </div>
       </section>
 
@@ -415,14 +471,13 @@ const Index = () => {
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-foreground text-center mb-10 md:mb-16">Portfolio</h2>
           <div className="grid sm:grid-cols-2 gap-5 md:gap-8">
             {portfolioItems.map((item) => (
-              <div key={item.title} className="group relative overflow-hidden aspect-square">
-                <img
-                  src={item.image}
+              <Link key={item.title} to={item.href} className="group relative overflow-hidden aspect-square block">
+                <LocalImg
+                  file={item.file}
                   alt={item.alt}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   loading="lazy"
                 />
-
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent group-hover:from-black/80 transition-colors duration-500" />
                 <div className="absolute inset-0 flex flex-col justify-end p-5 md:p-8">
                   <h3 className="font-display text-xl sm:text-2xl md:text-3xl text-white mb-2 md:mb-4 drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)]">{item.title}</h3>
@@ -432,7 +487,7 @@ const Index = () => {
                     ))}
                   </ul>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
@@ -489,7 +544,7 @@ const Index = () => {
                     {t.name.charAt(0)}
                   </div>
                   <div>
-                    <h4 className="font-display text-foreground">{t.name}</h4>
+                    <h3 className="font-display text-foreground">{t.name}</h3>
                     <p className="font-serif text-sm text-muted-foreground">{t.role}</p>
                   </div>
                 </div>
@@ -516,12 +571,11 @@ const Index = () => {
                   key={p.name}
                   className={`absolute inset-0 flex items-center justify-center transition-opacity duration-700 ${isActive ? "opacity-100" : "opacity-0"}`}
                 >
-                  <img
-                    src={`https://static.wixstatic.com/media/${p.file}/v1/crop/${p.crop},q_85,enc_avif,quality_auto/${p.file}`}
-                    alt={p.name}
-                    className="max-h-24 max-w-full object-contain"
+                  <LocalImg
+                    file={p.file}
+                    alt={`Logo ${p.name}`}
+                    className="max-h-24 max-w-full object-contain w-auto h-auto"
                     loading="lazy"
-                    decoding="async"
                   />
                 </div>
               );
@@ -578,10 +632,10 @@ const Index = () => {
               <p className="text-sm text-muted-foreground">USt-IdNr.: DE123513601</p>
             </div>
             <div className="flex justify-center">
-              <img
-                src="https://static.wixstatic.com/media/81b6c4_12ffe13a374840cd9c583630babbb08d~mv2_d_3480_3108_s_4_2.jpg/v1/crop/x_0,y_441,w_3480,h_2226/fill/w_469,h_300,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Maurice%20Vollmer-1%20(3).jpg"
-                alt="Maurice Vollmer"
-                className="shadow-lg max-w-full"
+              <LocalImg
+                file="81b6c4_12ffe13a374840cd9c583630babbb08d~mv2_d_3480_3108_s_4_2.jpg"
+                alt="Maurice Vollmer, Schreiner und Küchenbauer, Gründer von Vollmer Objektmöbel in Erftstadt"
+                className="shadow-lg max-w-full h-auto"
                 loading="lazy"
               />
             </div>

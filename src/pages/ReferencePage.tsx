@@ -4,10 +4,9 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SEO from "@/components/SEO";
 import CtaBox from "@/components/CtaBox";
+import LocalImg from "@/components/LocalImg";
 import { getReference } from "@/data/references";
-
-const wixThumb = (file: string, w = 900) =>
-  `https://static.wixstatic.com/media/${file}/v1/fill/w_${w},h_${Math.round((w * 3) / 4)},q_85,enc_auto/${file}`;
+import { localImageUrl } from "@/data/localImages";
 
 const ReferencePage = () => {
   const { slug = "" } = useParams();
@@ -24,7 +23,7 @@ const ReferencePage = () => {
         title={ref.metaTitle}
         description={ref.metaDescription}
         path={`/referenzen/${ref.slug}`}
-        image={wixThumb(ref.images[0].file, 1200)}
+        image={`https://vollmer-objektmoebel.com${localImageUrl(ref.images[0].file)}`}
       />
       <SiteHeader />
       <main className="flex-1 pt-20">
@@ -62,17 +61,35 @@ const ReferencePage = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {ref.images.map((image, i) => (
               <figure key={image.file} className="m-0">
-                <img
-                  src={wixThumb(image.file, 800)}
+                <LocalImg
+                  file={image.file}
                   alt={image.alt}
                   className="w-full aspect-[4/3] object-cover shadow-md"
                   loading={i === 0 ? "eager" : "lazy"}
-                  decoding="async"
                 />
                 <figcaption className="sr-only">{image.alt}</figcaption>
               </figure>
             ))}
           </div>
+
+          <p className="font-serif text-sm text-muted-foreground mt-10">
+            Passende Leistungen:{" "}
+            <Link to="/bueroeinrichtung" className="text-primary hover:underline">
+              Büroeinrichtung
+            </Link>
+            {" · "}
+            <Link to="/objektmoebel" className="text-primary hover:underline">
+              Objektmöbel
+            </Link>
+            {" · "}
+            <Link to="/praxiseinrichtung" className="text-primary hover:underline">
+              Praxiseinrichtung
+            </Link>
+            {" · "}
+            <Link to="/kontakt" className="text-primary hover:underline">
+              Kontakt für Ihr Projekt
+            </Link>
+          </p>
 
           <CtaBox title="Ihr Projekt gemeinsam mit uns umsetzen?" />
         </article>

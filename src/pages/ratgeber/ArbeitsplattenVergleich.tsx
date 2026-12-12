@@ -6,7 +6,9 @@ import SEO from "@/components/SEO";
 import FaqAccordion, { faqJsonLd, type FaqItem } from "@/components/FaqAccordion";
 import ComparisonTable from "@/components/ComparisonTable";
 import RatgeberLocalNote from "@/components/RatgeberLocalNote";
+import LastUpdated from "@/components/LastUpdated";
 import { getRatgeberArticle } from "@/data/ratgeber";
+import { withFreshness } from "@/lib/pageFreshness";
 
 const article = getRatgeberArticle("arbeitsplatten-vergleich-praxis-teekueche")!;
 
@@ -29,14 +31,14 @@ const faqs: FaqItem[] = [
   },
 ];
 
-const webPageJsonLd = {
+const webPageJsonLd = withFreshness(article.path, {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: article.h1,
   description: article.description,
   url: `https://vollmer-objektmoebel.com${article.path}`,
   isPartOf: { "@type": "WebSite", name: "Vollmer Objektmöbel", url: "https://vollmer-objektmoebel.com/" },
-};
+});
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -81,6 +83,7 @@ const ArbeitsplattenVergleich = () => {
           </nav>
 
           <h1 className="font-display text-3xl md:text-4xl lg:text-5xl text-foreground mb-4">{article.h1}</h1>
+          <LastUpdated path={article.path} className="mb-6" />
           <p className="font-serif text-lg md:text-xl text-foreground leading-relaxed mb-10 border-l-4 border-primary pl-4">
             Kurz: HPL eignet sich oft für Teeküchen mit mittlerer Belastung und schmalerem Budget.
             Mineralwerkstoff und Quarzkomposit bieten fugenarme bzw. sehr harte Oberflächen für Praxis und
@@ -185,10 +188,43 @@ const ArbeitsplattenVergleich = () => {
             </li>
           </ul>
 
+
+          <h2 className="font-display text-2xl md:text-3xl text-foreground mt-12 mb-4">
+            Weiterführende Informationen
+          </h2>
+          <p className="font-serif text-muted-foreground leading-relaxed mb-6">
+            Grundlagen zu Schichtstoffen (HPL) und Edelstahl sind z. B. in den Wikipedia-Einträgen{" "}
+            <a
+              href="https://de.wikipedia.org/wiki/Hochdruckschichtstoff"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline"
+            >
+              Hochdruckschichtstoff
+            </a>{" "}
+            und{" "}
+            <a
+              href="https://de.wikipedia.org/wiki/Edelstahl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline"
+            >
+              Edelstahl
+            </a>{" "}
+            zusammengefasst. Herstellerangaben zu Reinigung und Beständigkeit bleiben maßgeblich.
+          </p>
+
           <h2 className="font-display text-2xl md:text-3xl text-foreground mt-12 mb-6">Häufige Fragen</h2>
           <FaqAccordion items={faqs} />
 
-          <RatgeberLocalNote serviceLabel="Praxiseinrichtung" serviceTo="/praxiseinrichtung" />
+          <RatgeberLocalNote
+            serviceLabel="Praxiseinrichtung"
+            serviceTo="/praxiseinrichtung"
+            extraLinks={[
+              { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
+              { label: "Stahlküchen", to: "/stahlkuechen" },
+            ]}
+          />
 
           <p className="font-serif text-sm text-muted-foreground mt-6">
             Siehe auch:{" "}

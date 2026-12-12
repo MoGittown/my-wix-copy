@@ -3,6 +3,10 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 export type HeroSlide = {
   image: string;
+  imageJpg?: string;
+  alt: string;
+  width?: number;
+  height?: number;
   lines: string[];
 };
 
@@ -43,14 +47,19 @@ const HeroSlider = ({ slides, intervalMs = 6000 }: { slides: HeroSlide[]; interv
             key={i}
             className={`absolute inset-0 transition-opacity duration-1000 ${isActive ? "opacity-100" : "opacity-0"}`}
           >
-            <img
-              src={slide.image}
-              alt="Vollmer Objektmöbel"
-              className="w-full h-full object-cover"
-              loading={i === 0 ? "eager" : "eager"}
-              decoding="async"
-              {...(i === 0 ? { fetchpriority: "high" as any } : {})}
-            />
+            <picture>
+              <source srcSet={slide.image} type="image/webp" />
+              <img
+                src={slide.imageJpg || slide.image}
+                alt={slide.alt}
+                width={slide.width}
+                height={slide.height}
+                className="w-full h-full object-cover"
+                loading={i === 0 ? "eager" : "lazy"}
+                decoding="async"
+                {...(i === 0 ? ({ fetchpriority: "high" } as Record<string, string>) : {})}
+              />
+            </picture>
             <div
               className="absolute w-[90%] max-w-5xl px-2 sm:px-6 text-center"
               style={{

@@ -13,11 +13,16 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
-    <!-- Performance: frühe Verbindungen zu externen Ressourcen aufbauen -->
+    <!-- Performance: frühe Verbindungen + LCP-Hero vorladen -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://static.wixstatic.com" crossorigin />
-    <link rel="dns-prefetch" href="https://static.wixstatic.com" />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/hero-maurice-vollmer-objektmoebel.webp"
+      type="image/webp"
+      fetchpriority="high"
+    />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://vollmer-objektmoebel.com/" />
@@ -102,13 +107,24 @@
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Teeküchen & Büroküchen", "description": "Pantry-Küchen und Gemeinschaftsküchen für Büros und Coworking-Spaces — langlebig und funktional für hohe Nutzungsintensität." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Objektmöbel für Co-Living & Micro-Apartments", "description": "Skalierbare Einrichtungslösungen für Bauträger und Betreiber von Micro-Apartments und Co-Living-Projekten." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Stahlküchen", "description": "Langlebige, hygienische Stahlküchen für Gastronomie, Kantinen, Coworking-Spaces und Privathaushalte." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Einbauküchen", "description": "Maßgefertigte Küchen für Privathaushalte mit Marken wie Nobilia, Häcker, Next125 und Einbaugeräten von Siemens, Miele, NEFF, BORA. Inklusive 3D-Planung und schlüsselfertiger Montage." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Einbauküchen", "description": "Maßgefertigte Küchen für Privathaushalte inklusive 3D-Planung und schlüsselfertiger Montage." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Projektbegleitung & Bauleitung", "description": "Gewerke-Koordination, Bauzeitenplan und Bauleitung für Einrichtungsprojekte mit mehreren beteiligten Gewerken." } }
         ]
       },
-      "founder": { "@type": "Person", "name": "Maurice Vollmer" },
+      "founder": { "@id": "https://vollmer-objektmoebel.com/#maurice-vollmer" },
       "foundingDate": "2017",
       "vatID": "DE123513601"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://vollmer-objektmoebel.com/#maurice-vollmer",
+      "name": "Maurice Vollmer",
+      "jobTitle": "Schreiner und Küchenbauer",
+      "worksFor": { "@id": "https://vollmer-objektmoebel.com/#business" },
+      "url": "https://vollmer-objektmoebel.com/unternehmen"
     }
     </script>
   </head>
