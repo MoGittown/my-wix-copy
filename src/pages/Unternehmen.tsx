@@ -6,6 +6,7 @@ import SEO from "@/components/SEO";
 import LastUpdated from "@/components/LastUpdated";
 import LocalImg from "@/components/LocalImg";
 import { withFreshness } from "@/lib/pageFreshness";
+import { partnerBrands } from "@/data/partners";
 
 const PATH = "/unternehmen";
 
@@ -71,7 +72,6 @@ const Unternehmen = () => {
 
           {/*
             TODO (nicht öffentlich sichtbar): Portraitfoto Maurice Vollmer für diese Seite ergänzen
-            TODO (nicht öffentlich sichtbar): Partner-Markenliste nach Freigabe ergänzen
             TODO (nicht öffentlich sichtbar): Projektanzahl nach verifizierter Zahl ergänzen
           */}
 
@@ -100,6 +100,33 @@ const Unternehmen = () => {
             className="w-full shadow-lg mb-12 h-auto"
             loading="lazy"
           />
+
+          <h2 className="font-display text-3xl text-foreground mb-4">
+            Marken und Hersteller, mit denen wir arbeiten
+          </h2>
+          <p className="font-serif text-muted-foreground leading-relaxed mb-4">
+            Für Küchen, Geräte und Ausstattung arbeiten wir mit folgenden Marken und Herstellern (wie auf der Startseite
+            im Partner-Banner):
+          </p>
+          <ul className="font-serif text-foreground leading-relaxed mb-8 columns-1 sm:columns-2 gap-8 list-disc pl-6">
+            {partnerBrands.map((brand) => (
+              <li key={brand.name} className="mb-1">
+                {brand.name}
+              </li>
+            ))}
+          </ul>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 mb-12 items-center">
+            {partnerBrands.map((brand) => (
+              <div key={brand.file} className="flex items-center justify-center min-h-[4rem] px-2">
+                <LocalImg
+                  file={brand.file}
+                  alt={brand.alt}
+                  className="max-h-12 max-w-full object-contain w-auto h-auto"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
 
           <h2 className="font-display text-3xl text-foreground mb-4">Arbeitsweise</h2>
           <p className="font-serif text-muted-foreground leading-relaxed mb-6">

@@ -27,6 +27,7 @@ import projektKuecheAnthrazitUebersicht from "@/assets/projekt-kueche-anthrazit-
 import projektKuecheAnthrazitPetrol from "@/assets/projekt-kueche-anthrazit-petrol.jpg";
 import SiteFooter from "@/components/SiteFooter";
 import HeroSlider, { type HeroSlide } from "@/components/HeroSlider";
+import { partnerBrands } from "@/data/partners";
 
 const heroSlides: HeroSlide[] = [
   {
@@ -238,22 +239,6 @@ const testimonials = [
   },
 ];
 
-const partners = [
-  { name: "Nobilia", file: "81b6c4_27dd97ac85394ead87eea5e95abd3a3b~mv2.jpg" },
-  { name: "Häcker", file: "81b6c4_dc784e7a8ada4debbe68f46e1ea2c2d6~mv2.jpg" },
-  { name: "Naber", file: "81b6c4_da4bff6f67124dedaea97564f4c45cc2~mv2.jpg" },
-  { name: "Siemens", file: "81b6c4_fd19d21d6cd14559bd179107b610eda8~mv2.jpg" },
-  { name: "Miele", file: "81b6c4_85dd458999924388bfb78dac3cfdcb7a~mv2.jpg" },
-  { name: "Neff", file: "81b6c4_38a756a0e4574fb3b06d30229c86ee73~mv2.jpg" },
-  { name: "Amica", file: "81b6c4_8589b1fe154c48fcb5b38b9ac624567c~mv2.jpg" },
-  { name: "Berbel", file: "81b6c4_69c05082ee8b4d35b8eda4fb685416a3~mv2.jpg" },
-  { name: "Blanco", file: "81b6c4_105b35c5ed5f4dae95fa0a831e4ced62~mv2.jpg" },
-  { name: "Horatec", file: "81b6c4_f1314268081444f9a8af92b988dca75a~mv2.jpg" },
-  { name: "Stengel", file: "81b6c4_232be34fa32d44a6bbb452aeab015b4d~mv2.jpg" },
-  { name: "Priess", file: "81b6c4_f8565afcc4b84abba67dce187a846844~mv2.jpg" },
-  { name: "Quooker", file: "81b6c4_146afba9c83141bea2b8a6f7e58d2c1b~mv2.jpg" },
-];
-
 // LocalBusiness JSON-LD mit vollständigem Leistungsspektrum; founder verweist auf Person
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
@@ -402,7 +387,7 @@ const Index = () => {
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setCurrentPartner((prev) => (prev + 1) % partners.length);
+      setCurrentPartner((prev) => (prev + 1) % partnerBrands.length);
     }, 2500);
     return () => clearInterval(timer);
   }, []);
@@ -560,11 +545,11 @@ const Index = () => {
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-display text-3xl md:text-4xl text-foreground mb-10">Einige unserer Partner</h2>
           <div className="relative h-32 flex items-center justify-center overflow-hidden">
-            {partners.map((p, i) => {
+            {partnerBrands.map((p, i) => {
               const isActive = i === currentPartner;
               const isNeighbor =
-                i === (currentPartner + 1) % partners.length ||
-                i === (currentPartner - 1 + partners.length) % partners.length;
+                i === (currentPartner + 1) % partnerBrands.length ||
+                i === (currentPartner - 1 + partnerBrands.length) % partnerBrands.length;
               if (!isActive && !isNeighbor) return null;
               return (
                 <div
@@ -573,7 +558,7 @@ const Index = () => {
                 >
                   <LocalImg
                     file={p.file}
-                    alt={`Logo ${p.name}`}
+                    alt={p.alt}
                     className="max-h-24 max-w-full object-contain w-auto h-auto"
                     loading="lazy"
                   />
@@ -581,21 +566,21 @@ const Index = () => {
               );
             })}
             <button
-              onClick={() => setCurrentPartner((p) => (p - 1 + partners.length) % partners.length)}
+              onClick={() => setCurrentPartner((p) => (p - 1 + partnerBrands.length) % partnerBrands.length)}
               className="absolute left-0 top-1/2 -translate-y-1/2 text-foreground/70 hover:text-foreground p-2"
               aria-label="Vorheriger Partner"
             >
               <ChevronLeft size={28} />
             </button>
             <button
-              onClick={() => setCurrentPartner((p) => (p + 1) % partners.length)}
+              onClick={() => setCurrentPartner((p) => (p + 1) % partnerBrands.length)}
               className="absolute right-0 top-1/2 -translate-y-1/2 text-foreground/70 hover:text-foreground p-2"
               aria-label="Nächster Partner"
             >
               <ChevronRight size={28} />
             </button>
           </div>
-          <p className="font-serif text-sm text-muted-foreground mt-6">{partners[currentPartner].name}</p>
+          <p className="font-serif text-sm text-muted-foreground mt-6">{partnerBrands[currentPartner].name}</p>
         </div>
       </section>
 

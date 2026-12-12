@@ -96,8 +96,8 @@ const ArbeitsplattenVergleich = () => {
             headers={["HPL / Schichtstoff", "Mineralwerkstoff", "Quarzkomposit", "Edelstahl"]}
             rows={[
               {
-                criterion: "Kostenniveau",
-                cells: ["€ (günstig–mittel)", "€€–€€€", "€€–€€€", "€€–€€€"],
+                criterion: "Investition (relativ)",
+                cells: ["Eher niedriger bis mittel", "Eher mittel bis höher", "Eher mittel bis höher", "Eher mittel bis höher"],
               },
               {
                 criterion: "Haltbarkeit",
@@ -148,7 +148,7 @@ const ArbeitsplattenVergleich = () => {
                 criterion: "Nachteile",
                 cells: [
                   "Weniger „Premium“; Kanten pflegebedürftig",
-                  "Höheres Kostenniveau; Hitze je nach Typ beachten",
+                  "Höhere Investition; Hitze je nach Typ beachten",
                   "Schwer; Reparaturen schwieriger als bei manchen Mineralwerkstoffen",
                   "Kältere Anmutung; Kratzer können sichtbar bleiben",
                 ],

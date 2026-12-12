@@ -99,8 +99,8 @@ const HeisswasserhahnOderWasserkocher = () => {
             headers={["Heißwasserhahn (z. B. Quooker)", "Wasserkocher"]}
             rows={[
               {
-                criterion: "Anschaffungskosten-Niveau",
-                cells: ["€€€ (eher hoch inkl. Installation)", "€–€€ (gerätabhängig, ohne Einbau)"],
+                criterion: "Investition (relativ)",
+                cells: ["Eher höher inkl. Installation", "Eher niedriger, geräteabhängig, ohne Einbau"],
               },
               {
                 criterion: "Komfort / Zeit",
@@ -154,7 +154,7 @@ const HeisswasserhahnOderWasserkocher = () => {
               {
                 criterion: "Nachteile",
                 cells: [
-                  "Höheres Kostenniveau, Einbauaufwand, Abhängigkeit von Anschlüssen",
+                  "Höhere Investition, Einbauaufwand, Abhängigkeit von Anschlüssen",
                   "Wartezeit, Stellfläche, unruhiger Ablauf bei Stoßzeiten",
                 ],
               },

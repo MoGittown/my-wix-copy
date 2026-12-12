@@ -228,7 +228,7 @@ export const services: Service[] = [
       { q: "Wie reinigt man eine Stahlküche?", a: "In der Regel mit geeigneten Edelstahl- oder Neutralreinigern in Faserrichtung abwischen und trocknen. Aggressive Scheuermittel und chlorhaltige Mittel können die Oberfläche angreifen — Herstellerhinweise beachten." },
       { q: "Ist eine Stahlküche laut?", a: "Moderne Stahlküchen sind rückseitig gedämmt — Sie hören keinen Unterschied zu einer klassischen Einbauküche." },
       { q: "Wird der Edelstahl matt oder bleibt er glänzend?", a: "Beides ist möglich. Gebürsteter Edelstahl wirkt matt und zeigt Fingerabdrücke kaum; polierter Edelstahl bleibt hochglänzend." },
-      { q: "Ist eine Stahlküche teurer als eine normale Einbauküche?", a: "Das Kostenniveau liegt typischerweise über einer klassischen Küche mit Kunststoff-Fronten — dafür ist die Beanspruchbarkeit im Objekt meist höher. Konkrete Angebote erstellen wir nach Aufmaß als Festpreis." },
+      { q: "Worin unterscheidet sich eine Stahlküche von einer klassischen Einbauküche?", a: "Stahlküchen sind vor allem auf hohe Beanspruchbarkeit und Hygiene ausgelegt — etwa in Objekt- und Nasszonen. Ob sie für Ihr Projekt die bessere Wahl ist, klären wir nach Aufmaß; Angebote erstellen wir individuell ohne pauschale Preisangaben auf der Website." },
     ],
     relatedLinks: [
       { label: "Küchenstudio Erftstadt — Planung & Montage", to: "/kuechenstudio-erftstadt" },

@@ -95,8 +95,8 @@ const PraxiseinrichtungMassOderSystem = () => {
             headers={["Maßanfertigung", "Systemmöbel"]}
             rows={[
               {
-                criterion: "Kostenniveau",
-                cells: ["€€–€€€", "€–€€"],
+                criterion: "Investition (relativ)",
+                cells: ["Eher mittel bis höher", "Eher niedriger bis mittel"],
               },
               {
                 criterion: "Haltbarkeit",
@@ -143,7 +143,7 @@ const PraxiseinrichtungMassOderSystem = () => {
               {
                 criterion: "Nachteile",
                 cells: [
-                  "Höheres Kostenniveau, längere Vorlaufzeit",
+                  "Höhere Investition, längere Vorlaufzeit",
                   "Grenzen bei Sondermaßen und integrierten Theken",
                 ],
               },

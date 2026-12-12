@@ -97,8 +97,8 @@ const TeekuechePantryOderEinbau = () => {
             headers={["Miniküche / Pantry-Modul", "Individuelle Einbau-Teeküche"]}
             rows={[
               {
-                criterion: "Kostenniveau",
-                cells: ["€–€€", "€€–€€€"],
+                criterion: "Investition (relativ)",
+                cells: ["Eher niedriger bis mittel", "Eher mittel bis höher"],
               },
               {
                 criterion: "Haltbarkeit",
@@ -143,7 +143,7 @@ const TeekuechePantryOderEinbau = () => {
                 criterion: "Nachteile",
                 cells: [
                   "Eng bei Stoßzeiten; wenig Stauraum",
-                  "Höheres Kostenniveau, Planung und Montage brauchen Vorlauf",
+                  "Höhere Investition; Planung und Montage brauchen Vorlauf",
                 ],
               },
             ]}
