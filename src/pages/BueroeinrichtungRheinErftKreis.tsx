@@ -222,6 +222,10 @@ const BueroeinrichtungRheinErftKreis = () => {
               <Link to="/kontakt" className="text-primary hover:underline">
                 Kontakt
               </Link>
+              {" · "}
+              <Link to="/ratgeber/teekueche-pantry-oder-einbau" className="text-primary hover:underline">
+                Ratgeber Teeküche
+              </Link>
             </p>
           </div>
         </section>

@@ -200,6 +200,13 @@ const PraxiseinrichtungKoelnBonn = () => {
               <Link to="/kontakt" className="text-primary hover:underline">
                 Kontakt
               </Link>
+              {" · "}
+              <Link
+                to="/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel"
+                className="text-primary hover:underline"
+              >
+                Ratgeber: Maß oder System
+              </Link>
             </p>
           </div>
         </section>

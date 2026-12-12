@@ -47,6 +47,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: "Wie läuft eine Küchenplanung bei Ihnen ab?", a: "Nach einem kostenlosen Erstgespräch vereinbaren wir einen Vor-Ort-Termin bei Ihnen zu Hause. Dort messen wir auf, klären Ihre Wünsche und erstellen eine 3D-Planung. Nach Ihrer Freigabe bestellen wir die Küche und montieren sie schlüsselfertig." },
+      { q: "Wie läuft die Küchenmontage ab?", a: "Nach Lieferung bauen wir die Möbel auf, justieren Fronten und Geräte, schließen Elektro und Sanitär an und übergeben die Küche betriebsbereit. Eine durchschnittliche Einbauküche dauert vor Ort typischerweise wenige Tage — den genauen Ablauf stimmen wir vorab ab." },
       { q: "Für welche Regionen sind Sie tätig?", a: "Wir sind in Erftstadt ansässig und betreuen Kunden im gesamten Rhein-Erft-Kreis, in Köln, Bonn, Brühl und Umgebung." },
       { q: "Mit welchen Küchenmarken arbeiten Sie?", a: "Wir planen und montieren Küchen von Nobilia, Häcker und Next125. Bei den Einbaugeräten setzen wir auf Siemens, Miele, NEFF und BORA." },
       { q: "Übernehmen Sie auch Elektro- und Wasseranschlüsse?", a: "Ja. Wir schließen alle Geräte an, sodass Sie Ihre Küche direkt nach der Montage nutzen können. Auf Wunsch koordinieren wir auch Maler oder Fliesenleger aus unserem Netzwerk." },
@@ -80,13 +81,15 @@ export const services: Service[] = [
       { file: "81b6c4_1eefbab6cc074d468b27bed68d898a1e~mv2.jpg", alt: "Empfangsbereich im Klinikprojekt – hell und funktional" },
     ],
     faqs: [
-      { q: "Für welche Praxen planen Sie Einrichtungen?", a: "Wir arbeiten für Arzt-, Zahnarzt-, Kieferorthopädie-, Physiotherapie- und Heilpraktiker-Praxen sowie für kleinere Kliniken." },
-      { q: "Erfüllen Ihre Möbel Hygiene-Anforderungen?", a: "Ja, wir arbeiten mit Materialien und Herstellern, die für den Medizinbereich zugelassen sind — fugenarm, desinfektionsmittelbeständig und leicht zu reinigen." },
+      { q: "Für welche Praxen planen Sie Einrichtungen?", a: "Wir arbeiten für Arzt-, Zahnarzt-, Kieferorthopädie-, Physiotherapie-, Ergotherapie- und Psychotherapie-Praxen sowie Heilpraktiker-Praxen und kleinere Kliniken — von Empfang und Wartezone bis zu Behandlungs- bzw. Therapiebereichen." },
+      { q: "Maßanfertigung oder Systemmöbel — was ist sinnvoller?", a: "Das hängt von Grundriss, Budget und CI ab. Systemmöbel sind oft schneller und günstiger; Maßanfertigung passt bei Sondermaßen und integrierten Empfangstheken. Neutraler Vergleich: <a href='/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel'>Maßanfertigung oder Systemmöbel?</a>" },
+      { q: "Erfüllen Ihre Möbel Hygiene-Anforderungen?", a: "Ja, wir arbeiten mit Materialien und Herstellern, die für den Medizinbereich zugelassen sind — fugenarm, desinfektionsmittelbeständig und leicht zu reinigen. Zu Arbeitsplatten siehe auch unseren <a href='/ratgeber/arbeitsplatten-vergleich-praxis-teekueche'>Arbeitsplatten-Vergleich</a>." },
       { q: "Übernehmen Sie auch die Bauleitung?", a: "Auf Wunsch koordinieren wir alle Gewerke — Elektrik, Sanitär, Maler, Bodenleger — und stellen einen Bauzeitenplan auf. Mehr Details finden Sie unter Projektbegleitung." },
       { q: "Wie lange dauert eine Praxiseinrichtung?", a: "Vom Auftrag bis zur Übergabe liegen typischerweise 8–14 Wochen — abhängig von Umfang und Lieferzeiten der Möbel." },
     ],
     regionalLinks: [
       { label: "Praxiseinrichtung Köln, Bonn & Erftstadt", to: "/praxiseinrichtung-koeln-bonn" },
+      { label: "Ratgeber: Maß oder System", to: "/ratgeber/praxiseinrichtung-massanfertigung-oder-systemmoebel" },
     ],
   },
   {
@@ -117,12 +120,15 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: "Planen Sie auch kleinere Büros?", a: "Ja, wir planen alles vom Home-Office bis zu Coworking-Spaces mit über 100 Arbeitsplätzen." },
+      { q: "Was gehört in eine Büroeinrichtungs-Checkliste?", a: "Typischerweise: Arbeitsplätze und Akustik, Meeting-/Rückzugsräume, Empfang, Stauraum, IT-/Stromführung sowie Teeküche oder Pantry. Wir gehen die Punkte im Vor-Ort-Termin anhand Ihres Grundrisses durch." },
+      { q: "Richten Sie auch Coworking-Spaces ein?", a: "Ja. Für Coworking planen wir flexible Arbeitsplätze, Lounges, Meeting-Booths und oft eine robuste Gemeinschaftsküche. Beispiel: unser Projekt für den Regus Business Club. Mehr unter <a href='/objektmoebel'>Objektmöbel</a> und <a href='/teekueche-buero'>Teeküche</a>." },
       { q: "Bieten Sie auch Akustik-Lösungen an?", a: "Ja, wir integrieren Akustik-Trennwände, gedämmte Meeting-Booths und schallabsorbierende Wandpaneele." },
       { q: "Kann ich einzelne Möbelstücke bestellen?", a: "Unser Fokus liegt auf ganzheitlichen Einrichtungskonzepten. Sprechen Sie uns bei einzelnen Sondermöbeln gerne an — wir prüfen, ob es passt." },
     ],
     regionalLinks: [
       { label: "Büroeinrichtung Rhein-Erft-Kreis, Köln & Bonn", to: "/bueroeinrichtung-rhein-erft-kreis" },
       { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
+      { label: "Ratgeber: Pantry oder Einbau-Teeküche", to: "/ratgeber/teekueche-pantry-oder-einbau" },
     ],
   },
   {
@@ -186,9 +192,11 @@ export const services: Service[] = [
       { file: "81b6c4_92e92c169bba4c9bb0086c284f135594~mv2_d_4000_3000_s_4_2.jpg", alt: "Küche mit Edelstahl-Fronten und Naturstein-Arbeitsplatte" },
     ],
     faqs: [
+      { q: "Stahlküche oder Holzküche im Gewerbe — was ist besser?", a: "Für hohe Frequenz und Hygiene oft Edelstahl; für typische Büro-Teeküchen reichen häufig Holzwerkstoff-Küchen. Neutraler Vergleich: <a href='/ratgeber/stahlkueche-oder-holzkueche-gewerbe'>Stahlküche oder Holzküche im Gewerbe?</a>" },
+      { q: "Wie reinigt man eine Stahlküche?", a: "In der Regel mit geeigneten Edelstahl- oder Neutralreinigern in Faserrichtung abwischen und trocknen. Aggressive Scheuermittel und chlorhaltige Mittel können die Oberfläche angreifen — Herstellerhinweise beachten." },
       { q: "Ist eine Stahlküche laut?", a: "Moderne Stahlküchen sind rückseitig gedämmt — Sie hören keinen Unterschied zu einer klassischen Einbauküche." },
       { q: "Wird der Edelstahl matt oder bleibt er glänzend?", a: "Beides ist möglich. Gebürsteter Edelstahl wirkt matt und zeigt Fingerabdrücke kaum; polierter Edelstahl bleibt hochglänzend." },
-      { q: "Ist eine Stahlküche teurer als eine normale Einbauküche?", a: "Bei vergleichbarer Ausstattung liegt eine Stahlküche etwa 20–40 % über einer klassischen Küche mit Kunststoff-Fronten — dafür halten sie deutlich länger." },
+      { q: "Ist eine Stahlküche teurer als eine normale Einbauküche?", a: "Das Kostenniveau liegt typischerweise über einer klassischen Küche mit Kunststoff-Fronten — dafür ist die Beanspruchbarkeit im Objekt meist höher. Konkrete Angebote erstellen wir nach Aufmaß als Festpreis." },
     ],
   },
   {
