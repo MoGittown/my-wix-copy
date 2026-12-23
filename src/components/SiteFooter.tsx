@@ -59,6 +59,8 @@ const SiteFooter = () => (
         <ul className="space-y-1 font-serif">
           <li><Link to="/impressum" className="hover:text-primary">Impressum</Link></li>
           <li><Link to="/datenschutz" className="hover:text-primary">Datenschutz</Link></li>
+          <li><a href="https://werkundheim.de/" target="_blank" rel="noopener" className="hover:text-primary">Werk und Heim</a></li>
+          <li><a href="https://www.traumkuechencheck.de/" target="_blank" rel="noopener" className="hover:text-primary">TraumküchenCheck</a></li>
         </ul>
       </div>
     </div>
