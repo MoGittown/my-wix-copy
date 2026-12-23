@@ -50,7 +50,7 @@ Ausgeschlossen (für uns nicht umsetzbar oder fachfremd): Abschreibung/AfA/Buchh
 
 | Term / Intent | Status | Maßnahme |
 |---|---|---|
-| stahlküche / stahlküchen | Service `/stahlkuechen` | — |
+| stahlküche / stahlküchen | Leistung (keine eigene URL; siehe Küchenstudio) | — |
 | edelstahlküche gewerbe | Suggest leer; Intent klar | Vergleich Stahl vs. Holz im Gewerbe |
 | stahlküche reinigen | fehlte | kurzer FAQ-/Abschnitt Hygiene/Reinigung |
 | outdoor / radtour / schweiz / forster | irrelevant | weggelassen |

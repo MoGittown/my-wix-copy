@@ -20,7 +20,6 @@ const routes = [
   { path: '/praxiseinrichtung', output: 'praxiseinrichtung.html' },
   { path: '/bueroeinrichtung', output: 'bueroeinrichtung.html' },
   { path: '/objektmoebel', output: 'objektmoebel.html' },
-  { path: '/stahlkuechen', output: 'stahlkuechen.html' },
   { path: '/projektbegleitung', output: 'projektbegleitung.html' },
   { path: '/impressum', output: 'impressum.html' },
   { path: '/datenschutz', output: 'datenschutz.html' },
@@ -73,10 +72,6 @@ const routeMeta = {
   '/objektmoebel': {
     title: 'Objektmöbel Erftstadt | Coworking, Co-Living, Micro-Apartments',
     description: 'Objektmöbel nach Maß für Coworking, Co-Living und Micro-Apartments in NRW. Langlebige Einrichtungen mit hoher Nutzungsintensität — vom Konzept bis zur Montage.',
-  },
-  '/stahlkuechen': {
-    title: 'Stahlküchen Erftstadt | robust, hygienisch, langlebig — Vollmer',
-    description: 'Stahlküchen für Gastronomie, Objekt und Privat: absolut hygienisch, kratzfest und praktisch unverwüstlich. Planung und Montage in Erftstadt, Köln, Bonn.',
   },
   '/projektbegleitung': {
     title: 'Projektbegleitung Erftstadt | Bauleitung & Gewerke-Koordination',

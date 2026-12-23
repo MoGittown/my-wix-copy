@@ -188,8 +188,6 @@ const TeekcueheBuero = () => {
               {" · "}
               <Link to="/praxiseinrichtung" className="text-primary hover:underline">Praxiseinrichtung</Link>
               {" · "}
-              <Link to="/stahlkuechen" className="text-primary hover:underline">Stahlküchen</Link>
-              {" · "}
               <Link to="/ratgeber/teekueche-pantry-oder-einbau" className="text-primary hover:underline">
                 Ratgeber Teeküche
               </Link>

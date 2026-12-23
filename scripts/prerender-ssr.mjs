@@ -19,7 +19,6 @@ const routes = [
   { path: '/praxiseinrichtung', output: 'praxiseinrichtung.html' },
   { path: '/bueroeinrichtung', output: 'bueroeinrichtung.html' },
   { path: '/objektmoebel', output: 'objektmoebel.html' },
-  { path: '/stahlkuechen', output: 'stahlkuechen.html' },
   { path: '/projektbegleitung', output: 'projektbegleitung.html' },
   { path: '/impressum', output: 'impressum.html' },
   { path: '/datenschutz', output: 'datenschutz.html' },

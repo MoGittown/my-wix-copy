@@ -174,7 +174,7 @@ const Faq = () => {
             <h2 className="font-display text-2xl md:text-3xl text-foreground mb-6">Leistungsspektrum — Mehr als nur Küchen</h2>
             <FaqAccordion items={faqServiceRange} />
             <p className="font-serif text-sm text-muted-foreground mt-4">
-              → Weitere Infos: <Link to="/kuechenstudio-erftstadt" className="text-primary hover:underline">Küchen</Link>, <Link to="/praxiseinrichtung" className="text-primary hover:underline">Praxiseinrichtung</Link>, <Link to="/bueroeinrichtung" className="text-primary hover:underline">Büroeinrichtung</Link>, <Link to="/objektmoebel" className="text-primary hover:underline">Objektmöbel</Link>, <Link to="/stahlkuechen" className="text-primary hover:underline">Stahlküchen</Link>, <Link to="/projektbegleitung" className="text-primary hover:underline">Projektbegleitung</Link>, <Link to="/ratgeber" className="text-primary hover:underline">Ratgeber</Link>
+              → Weitere Infos: <Link to="/kuechenstudio-erftstadt" className="text-primary hover:underline">Küchen</Link>, <Link to="/praxiseinrichtung" className="text-primary hover:underline">Praxiseinrichtung</Link>, <Link to="/bueroeinrichtung" className="text-primary hover:underline">Büroeinrichtung</Link>, <Link to="/objektmoebel" className="text-primary hover:underline">Objektmöbel</Link>, Stahlküchen, <Link to="/projektbegleitung" className="text-primary hover:underline">Projektbegleitung</Link>, <Link to="/ratgeber" className="text-primary hover:underline">Ratgeber</Link>
             </p>
           </div>
 

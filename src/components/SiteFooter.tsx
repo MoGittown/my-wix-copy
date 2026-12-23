@@ -5,7 +5,6 @@ const services = [
   { label: "Praxiseinrichtung", to: "/praxiseinrichtung" },
   { label: "Büroeinrichtung", to: "/bueroeinrichtung" },
   { label: "Objektmöbel", to: "/objektmoebel" },
-  { label: "Stahlküchen", to: "/stahlkuechen" },
   { label: "Projektbegleitung", to: "/projektbegleitung" },
 ];
 

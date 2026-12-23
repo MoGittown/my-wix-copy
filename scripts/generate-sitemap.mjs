@@ -13,7 +13,6 @@ const entries = [
   { path: "/praxiseinrichtung", changefreq: "monthly", priority: "0.9" },
   { path: "/bueroeinrichtung", changefreq: "monthly", priority: "0.9" },
   { path: "/objektmoebel", changefreq: "monthly", priority: "0.9" },
-  { path: "/stahlkuechen", changefreq: "monthly", priority: "0.9" },
   { path: "/projektbegleitung", changefreq: "monthly", priority: "0.9" },
   { path: "/kuechen-rhein-erft-kreis", changefreq: "monthly", priority: "0.9" },
   { path: "/kuechenstudio-koeln", changefreq: "monthly", priority: "0.9" },

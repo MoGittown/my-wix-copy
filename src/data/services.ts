@@ -62,7 +62,6 @@ export const services: Service[] = [
       { label: "Küchenstudio Köln — Vor-Ort-Planung", to: "/kuechenstudio-koeln" },
       { label: "Küchenstudio Bonn", to: "/kuechenstudio-bonn" },
       { label: "Küchenplanung Rhein-Erft-Kreis", to: "/kuechen-rhein-erft-kreis" },
-      { label: "Stahlküchen für Objekt und Privat", to: "/stahlkuechen" },
       { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
       { label: "Küchenberatung anfragen", to: "/kontakt" },
     ],
@@ -196,46 +195,6 @@ export const services: Service[] = [
       { label: "Referenz Regus Business Club", to: "/referenzen/business-club-coworking" },
       { label: "Projektbegleitung für Objektprojekte", to: "/projektbegleitung" },
       { label: "Projekt anfragen", to: "/kontakt" },
-    ],
-  },
-  {
-    slug: "stahlkuechen",
-    navLabel: "Stahlküchen",
-    h1: "Stahlküchen — langlebig für Objekt und Privat",
-    title: "Stahlküchen Erftstadt | robust, hygienisch, langlebig — Vollmer",
-    description:
-      "Stahlküchen für Gastronomie, Objekt und Privat: absolut hygienisch, kratzfest und praktisch unverwüstlich. Planung und Montage in Erftstadt, Köln, Bonn.",
-    intro:
-      "Eine Stahlküche ist die dauerhafteste Küche, die Sie kaufen können. Wir planen Stahlküchen sowohl für Objekte mit hoher Nutzungsintensität — Gastronomie, Kantinen, Coworking — als auch für Privathaushalte, die eine wirklich langlebige Küche suchen.",
-    paragraphs: [
-      "Edelstahl ist absolut hygienisch, hitze- und wasserresistent, kratzfest und altert würdig. Anders als lackierte Fronten wird Edelstahl nicht mit den Jahren „aus der Mode“ — er entwickelt eine natürliche Patina und wirkt in jedem Jahrzehnt zeitgemäß.",
-      "Für Objektküchen in Gastronomie, Kantinen oder Coworking-Spaces sind Stahlküchen praktisch alternativlos: Sie halten den täglichen Einsatz aus, sind mit gewerblichen Reinigungsmitteln kompatibel und erfüllen jede Hygiene-Vorschrift.",
-      "Auch privat wird die Stahlküche immer beliebter. Wir kombinieren Edelstahl-Fronten mit Holz-Akzenten (z. B. Nussbaum-Regalen), Naturstein-Arbeitsplatten und hochwertigen Geräten von Miele, BORA oder Siemens. Ergebnis: eine Küche mit Charakter, die eine Generation überdauert.",
-    ],
-    bullets: [
-      "Hygienisch — DIN-konform für Gastronomie und Objekt",
-      "Kratzfest, hitzebeständig, wasserresistent",
-      "Kombinierbar mit Naturstein, Holz und Glas",
-      "Für Privatküchen, Gastronomie und Kantinen",
-      "Lebensdauer 20+ Jahre",
-    ],
-    images: [
-      { file: "81b6c4_fc0c64b0444540659460b3d56d09bfb4~mv2_d_4000_3000_s_4_2.jpg", alt: "Objektküche mit Edelstahl-Elementen" },
-      { file: "81b6c4_92e92c169bba4c9bb0086c284f135594~mv2_d_4000_3000_s_4_2.jpg", alt: "Küche mit Edelstahl-Fronten und Naturstein-Arbeitsplatte" },
-    ],
-    faqs: [
-      { q: "Wann eignet sich eine Stahlküche im Gewerbe?", a: "Vor allem bei hoher Nutzungsfrequenz und klaren Hygieneanforderungen — etwa in Kantinen, großen Objektküchen oder stark beanspruchten Nasszonen. Für leichte Büro-Teeküchen reichen oft Holzwerkstoff-Küchen mit robuster Arbeitsplatte." },
-      { q: "Wie reinigt man eine Stahlküche?", a: "In der Regel mit geeigneten Edelstahl- oder Neutralreinigern in Faserrichtung abwischen und trocknen. Aggressive Scheuermittel und chlorhaltige Mittel können die Oberfläche angreifen — Herstellerhinweise beachten." },
-      { q: "Ist eine Stahlküche laut?", a: "Moderne Stahlküchen sind rückseitig gedämmt — Sie hören keinen Unterschied zu einer klassischen Einbauküche." },
-      { q: "Wird der Edelstahl matt oder bleibt er glänzend?", a: "Beides ist möglich. Gebürsteter Edelstahl wirkt matt und zeigt Fingerabdrücke kaum; polierter Edelstahl bleibt hochglänzend." },
-      { q: "Worin unterscheidet sich eine Stahlküche von einer klassischen Einbauküche?", a: "Stahlküchen sind vor allem auf hohe Beanspruchbarkeit und Hygiene ausgelegt — etwa in Objekt- und Nasszonen. Ob sie für Ihr Projekt die bessere Wahl ist, klären wir nach Aufmaß; Angebote erstellen wir individuell ohne pauschale Preisangaben auf der Website." },
-    ],
-    relatedLinks: [
-      { label: "Küchenstudio Erftstadt — Planung & Montage", to: "/kuechenstudio-erftstadt" },
-      { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
-      { label: "Arbeitsplatten im Vergleich", to: "/ratgeber/arbeitsplatten-vergleich-praxis-teekueche" },
-      { label: "Küchenstudio Köln", to: "/kuechenstudio-koeln" },
-      { label: "Beratung zur Stahlküche anfragen", to: "/kontakt" },
     ],
   },
   {
