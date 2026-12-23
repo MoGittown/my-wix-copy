@@ -77,7 +77,16 @@ const Unternehmen = () => {
 
           <p className="font-serif text-foreground leading-relaxed mb-6">
             Vollmer Objektmöbel wird von Maurice Vollmer geführt — Schreiner und Küchenbauer mit Sitz in Erftstadt
-            (Schusters Garten 4, 50374 Erftstadt). Das Unternehmen besteht seit 2017.
+            (Schusters Garten 4, 50374 Erftstadt), der unter anderem auf seinem Heimwerker-Ratgeber{" "}
+            <a
+              href="https://werkundheim.de/ueber-mich/"
+              target="_blank"
+              rel="noopener"
+              className="text-primary hover:underline"
+            >
+              Werk und Heim
+            </a>{" "}
+            schreibt. Das Unternehmen besteht seit 2017.
           </p>
           <p className="font-serif text-foreground leading-relaxed mb-6">
             Es gibt keine eigene Werkstatt. Maurice Vollmer plant, verkauft und montiert Fertigteile sowie Maßanfertigungen,
