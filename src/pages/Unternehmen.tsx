@@ -20,6 +20,10 @@ const personJsonLd = withFreshness(PATH, {
     "Gründer von Vollmer Objektmöbel: plant, verkauft und montiert Praxis-, Büro- und Kücheneinrichtungen sowie Objektmöbel in Erftstadt, Köln und Bonn.",
   worksFor: { "@id": "https://vollmer-objektmoebel.com/#business" },
   url: "https://vollmer-objektmoebel.com/unternehmen",
+  sameAs: [
+    "https://werkundheim.de/ueber-mich/",
+    "https://www.traumkuechencheck.de/autor",
+  ],
   address: {
     "@type": "PostalAddress",
     streetAddress: "Schusters Garten 4",
