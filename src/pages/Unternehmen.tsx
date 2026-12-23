@@ -86,7 +86,16 @@ const Unternehmen = () => {
             >
               Werk und Heim
             </a>{" "}
-            schreibt. Das Unternehmen besteht seit 2017.
+            schreibt und auf{" "}
+            <a
+              href="https://www.traumkuechencheck.de/"
+              target="_blank"
+              rel="noopener"
+              className="text-primary hover:underline"
+            >
+              TraumküchenCheck
+            </a>{" "}
+            Küchenratgeber veröffentlicht. Das Unternehmen besteht seit 2017.
           </p>
           <p className="font-serif text-foreground leading-relaxed mb-6">
             Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben.
