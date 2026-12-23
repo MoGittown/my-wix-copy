@@ -20,6 +20,10 @@ Options -Indexes
   RewriteCond %{HTTP_HOST} ^www\.vollmer-objektmoebel\.com$ [NC]
   RewriteRule ^(.*)$ https://vollmer-objektmoebel.com/$1 [L,R=301]
 
+  # Entfernte Seite /stahlkuechen → Küchenstudio (vor Datei-Lookup:
+  # FTP-Deploy löscht alte stahlkuechen.html nicht automatisch)
+  RewriteRule ^stahlkuechen(\.html)?/?$ /kuechenstudio-erftstadt [L,R=301]
+
   # Bereits existierende Dateien (z. B. assets, .html) direkt ausliefern
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]

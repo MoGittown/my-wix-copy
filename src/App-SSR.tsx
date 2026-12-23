@@ -42,7 +42,6 @@ const App = () => (
       <Route path="/praxiseinrichtung" element={<ServicePage slug="praxiseinrichtung" />} />
       <Route path="/bueroeinrichtung" element={<ServicePage slug="bueroeinrichtung" />} />
       <Route path="/objektmoebel" element={<ServicePage slug="objektmoebel" />} />
-      <Route path="/stahlkuechen" element={<ServicePage slug="stahlkuechen" />} />
       <Route path="/projektbegleitung" element={<ServicePage slug="projektbegleitung" />} />
       <Route path="/kuechen-rhein-erft-kreis" element={<KuechenRheinErftKreis />} />
       <Route path="/kuechenstudio-koeln" element={<KuechenstudioKoeln />} />

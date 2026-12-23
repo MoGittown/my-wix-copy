@@ -222,7 +222,6 @@ const ArbeitsplattenVergleich = () => {
             serviceTo="/praxiseinrichtung"
             extraLinks={[
               { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
-              { label: "Stahlküchen", to: "/stahlkuechen" },
             ]}
           />
 

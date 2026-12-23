@@ -17,7 +17,6 @@ export const pageDates: Record<string, PageDateEntry> = {
   "/praxiseinrichtung": { published: "2024-06-01", modified: "2026-12-12" },
   "/bueroeinrichtung": { published: "2024-06-01", modified: "2026-12-12" },
   "/objektmoebel": { published: "2024-06-01", modified: "2026-12-12" },
-  "/stahlkuechen": { published: "2024-06-01", modified: "2026-12-12" },
   "/projektbegleitung": { published: "2024-06-01", modified: "2026-12-12" },
   // Regionale / Nischen-Landingpages
   "/kuechen-rhein-erft-kreis": { published: "2025-01-15", modified: "2026-12-12" },
