@@ -430,8 +430,7 @@ const Index = () => {
             Büros, Coworking, Objektmöbel sowie Teeküchen, Stahlküchen und Einbauküchen.
           </p>
           <p className="font-serif text-base sm:text-lg text-muted-foreground leading-relaxed mb-4">
-            Es gibt keine eigene Werkstatt: Fertigteile und Maßanfertigungen stammen von Partnerbetrieben; Vollmer
-            Objektmöbel übernimmt Planung, Verkauf und Montage — auch als Montagepartner für andere Unternehmen.
+            Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben.
           </p>
           <p className="font-serif text-base sm:text-lg text-muted-foreground leading-relaxed mb-8">
             Einzugsgebiet sind Erftstadt, der Rhein-Erft-Kreis sowie Köln und Bonn. Bestätigte Referenz: Einrichtung für
