@@ -89,8 +89,7 @@ const Unternehmen = () => {
             schreibt. Das Unternehmen besteht seit 2017.
           </p>
           <p className="font-serif text-foreground leading-relaxed mb-6">
-            Es gibt keine eigene Werkstatt. Maurice Vollmer plant, verkauft und montiert Fertigteile sowie Maßanfertigungen,
-            die von Partnerbetrieben hergestellt werden. Zusätzlich übernimmt er Montageaufträge für andere Unternehmen.
+            Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben.
           </p>
           <p className="font-serif text-foreground leading-relaxed mb-10">
             Zum Leistungsspektrum gehören Praxiseinrichtung, Büro- und Coworking-Einrichtung, Objektmöbel (unter anderem
