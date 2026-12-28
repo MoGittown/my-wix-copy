@@ -86,10 +86,15 @@ const TeekuechePantryOderEinbau = () => {
             {article.h1}
           </h1>
           <LastUpdated path={article.path} className="mb-6" />
-          <p className="font-serif text-lg md:text-xl text-foreground leading-relaxed mb-10 border-l-4 border-primary pl-4">
+          <p className="font-serif text-lg md:text-xl text-foreground leading-relaxed mb-6 border-l-4 border-primary pl-4">
             Kurz: Ein Pantry- oder Miniküchen-Modul eignet sich für kleine Teams, enge Nischen und schnelle
             Ausstattung. Eine individuelle Einbau-Teeküche lohnt sich, wenn viele Personen parallel nutzen,
             Stauraum und Arbeitsfläche fehlen oder die Küche zum Treffpunkt des Büros werden soll.
+          </p>
+          <p className="font-serif text-base md:text-lg text-foreground leading-relaxed mb-10">
+            <Link to="/teekueche-buero" className="text-primary hover:underline font-medium">
+              Teeküche fürs Büro planen und montieren lassen
+            </Link>
           </p>
 
           <ComparisonTable

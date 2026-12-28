@@ -12,7 +12,7 @@ const faqs: FaqItem[] = [
   { q: "Habt ihr ein Küchenstudio in Köln?", a: "Unser Standort ist in Erftstadt, aber wir sind regelmäßig in Köln vor Ort — für Aufmaß, Beratung und Montage. Sie müssen nicht zu uns ins Studio kommen, wir kommen zu Ihnen." },
   { q: "In welchen Kölner Stadtteilen seid ihr aktiv?", a: "Wir sind im gesamten Kölner Stadtgebiet unterwegs — von Lindenthal über Ehrenfeld bis nach Porz und Kalk. Auch für gewerbliche Projekte im Kölner Büromarkt sind wir erfahren." },
   { q: "Plant ihr auch Objektküchen für Büros in Köln?", a: "Ja, wir planen und montieren Teeküchen, Büroküchen und Coworking-Küchen für Unternehmen in Köln — langlebig, funktional und auf hohe Nutzungsintensität ausgelegt." },
-  { q: "Mit welchen Marken arbeitet ihr?", a: "Wir planen Küchen von Nobilia, Häcker und Next125. Bei den Einbaugeräten setzen wir auf Siemens, Miele, NEFF und BORA." },
+  { q: "Mit welchen Marken arbeitet ihr?", a: "Wir planen Küchen von Nobilia und Häcker. Bei den Einbaugeräten setzen wir auf Siemens, Miele und NEFF — ergänzt um Partner wie Naber, Blanco, Berbel und Quooker." },
   { q: "Was kostet eine Küche in Köln?", a: "Das hängt stark von Größe, Ausstattung und Marken ab. Nach dem Vor-Ort-Termin erhalten Sie ein transparentes Festpreisangebot ohne versteckte Kosten." },
 ];
 
@@ -54,7 +54,7 @@ const KuechenstudioKoeln = () => {
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title="Küchenstudio Köln | 3D-Planung & Montage aus Erftstadt — Vollmer"
-        description="Küchenstudio für Köln: Persönliche Vor-Ort-Beratung, 3D-Küchenplanung, Nobilia/Häcker/Next125, Siemens/Miele/NEFF/BORA — schlüsselfertige Montage aus Erftstadt."
+        description="Küchenstudio für Köln: Persönliche Vor-Ort-Beratung, 3D-Küchenplanung, Nobilia/Häcker, Siemens/Miele/NEFF — schlüsselfertige Montage aus Erftstadt."
         path="/kuechenstudio-koeln"
         jsonLd={[serviceJsonLd, breadcrumbJsonLd, faqJsonLd(faqs)]}
       />
@@ -93,8 +93,8 @@ const KuechenstudioKoeln = () => {
           <ul className="font-serif text-muted-foreground leading-relaxed space-y-3 mb-10 list-disc list-inside">
             <li>Kostenfreies Erstgespräch und Vor-Ort-Aufmaß in Köln</li>
             <li>3D-Küchenplanung — Ihre Küche vor dem Kauf realistisch erleben</li>
-            <li>Markenküchen von Nobilia, Häcker, Next125</li>
-            <li>Einbaugeräte von Siemens, Miele, NEFF, BORA</li>
+            <li>Markenküchen von Nobilia und Häcker</li>
+            <li>Einbaugeräte von Siemens, Miele und NEFF</li>
             <li>Arbeitsplatten: Granit, Quarzkomposit, Keramik, Melaminharz</li>
             <li>Spritzschutz aus Glas oder Naturstein</li>
             <li>Komplette Montage inkl. Elektro- und Sanitäranschluss</li>
@@ -122,7 +122,7 @@ const KuechenstudioKoeln = () => {
               <strong className="text-foreground">Reihenhäuser:</strong> Von Rodenkirchen bis Worringen — oft enge Küchen, die clever geplant werden wollen. Wir holen das Maximum aus Ihrem Raum.
             </p>
             <p>
-              <strong className="text-foreground">Neubauwohnungen:</strong> Offene Wohnküchen mit Kochinsel — hier können wir das volle Programm ausspielen: große Arbeitsplatten, Miele-Geräte, BORA-Kochfelder mit integriertem Dunstabzug.
+              <strong className="text-foreground">Neubauwohnungen:</strong> Offene Wohnküchen mit Kochinsel — hier können wir das volle Programm ausspielen: große Arbeitsplatten, Miele-Geräte und Dunstabzüge von Berbel.
             </p>
             <p>
               <strong className="text-foreground">Büroküchen:</strong> Von der kleinen Teeküche für zehn Mitarbeitende bis zur Coworking-Küche für 100 Personen — wir planen robust, funktional und langlebig.

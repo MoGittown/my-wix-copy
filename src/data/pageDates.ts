@@ -13,17 +13,17 @@ export type PageDateEntry = {
 /** Key = Pfad ohne Domain, z. B. "/praxiseinrichtung" */
 export const pageDates: Record<string, PageDateEntry> = {
   // Leistungen
-  "/kuechenstudio-erftstadt": { published: "2024-06-01", modified: "2026-12-12" },
-  "/praxiseinrichtung": { published: "2024-06-01", modified: "2026-12-12" },
+  "/kuechenstudio-erftstadt": { published: "2024-06-01", modified: "2026-12-28" },
+  "/praxiseinrichtung": { published: "2024-06-01", modified: "2026-12-28" },
   "/bueroeinrichtung": { published: "2024-06-01", modified: "2026-12-12" },
   "/objektmoebel": { published: "2024-06-01", modified: "2026-12-12" },
   "/projektbegleitung": { published: "2024-06-01", modified: "2026-12-12" },
   // Regionale / Nischen-Landingpages
-  "/kuechen-rhein-erft-kreis": { published: "2025-01-15", modified: "2026-12-12" },
-  "/kuechenstudio-koeln": { published: "2025-01-15", modified: "2026-12-12" },
-  "/kuechenstudio-bonn": { published: "2025-01-15", modified: "2026-12-12" },
-  "/kuechenstudio-bruehl": { published: "2025-01-15", modified: "2026-12-12" },
-  "/teekueche-buero": { published: "2025-03-01", modified: "2026-12-12" },
+  "/kuechen-rhein-erft-kreis": { published: "2025-01-15", modified: "2026-12-28" },
+  "/kuechenstudio-koeln": { published: "2025-01-15", modified: "2026-12-28" },
+  "/kuechenstudio-bonn": { published: "2025-01-15", modified: "2026-12-28" },
+  "/kuechenstudio-bruehl": { published: "2025-01-15", modified: "2026-12-28" },
+  "/teekueche-buero": { published: "2025-03-01", modified: "2026-12-28" },
   "/praxiseinrichtung-koeln-bonn": { published: "2025-06-01", modified: "2026-12-12" },
   "/bueroeinrichtung-rhein-erft-kreis": { published: "2025-06-01", modified: "2026-12-12" },
   // Unternehmen
@@ -44,7 +44,7 @@ export const pageDates: Record<string, PageDateEntry> = {
   },
   "/ratgeber/teekueche-pantry-oder-einbau": {
     published: "2025-12-01",
-    modified: "2026-12-12",
+    modified: "2026-12-28",
   },
 };
 

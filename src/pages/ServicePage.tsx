@@ -70,6 +70,15 @@ const ServicePage = ({ slug: propSlug }: Props) => {
             {service.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
           </div>
 
+          {service.sections?.map((section) => (
+            <div key={section.heading}>
+              <h2 className="font-display text-2xl md:text-3xl text-foreground mt-12 mb-4">
+                {section.heading}
+              </h2>
+              <p className="font-serif text-foreground leading-relaxed">{section.body}</p>
+            </div>
+          ))}
+
           <h2 className="font-display text-2xl md:text-3xl text-foreground mt-12 mb-4">Unsere Leistungen im Überblick</h2>
           <ul className="font-serif text-foreground leading-relaxed space-y-2 list-disc pl-6">
             {service.bullets.map((b, i) => <li key={i}>{b}</li>)}

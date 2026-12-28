@@ -1,22 +1,62 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-const STORAGE_KEY = "vollmer-cookie-consent";
+export const COOKIE_CONSENT_KEY = "vollmer-cookie-consent";
+export const OPEN_COOKIE_SETTINGS_EVENT = "vollmer-open-cookie-settings";
+
+type ConsentChoice = "accepted" | "declined";
+
+declare global {
+  interface Window {
+    dataLayer?: unknown[];
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
+const updateAnalyticsConsent = (granted: boolean) => {
+  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+  window.gtag("consent", "update", {
+    analytics_storage: granted ? "granted" : "denied",
+  });
+};
 
 const CookieBanner = () => {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const consent = localStorage.getItem(STORAGE_KEY);
-    if (!consent) {
-      // kleine Verzögerung damit es nach Pageload erscheint
-      const t = setTimeout(() => setVisible(true), 600);
-      return () => clearTimeout(t);
+    if (typeof window === "undefined") return;
+
+    try {
+      const consent = window.localStorage.getItem(COOKIE_CONSENT_KEY);
+      if (consent === "accepted") {
+        updateAnalyticsConsent(true);
+      } else if (consent === "declined") {
+        updateAnalyticsConsent(false);
+      } else {
+        const t = window.setTimeout(() => setVisible(true), 600);
+        return () => window.clearTimeout(t);
+      }
+    } catch {
+      const t = window.setTimeout(() => setVisible(true), 600);
+      return () => window.clearTimeout(t);
     }
   }, []);
 
-  const handleChoice = (value: "accepted" | "declined") => {
-    localStorage.setItem(STORAGE_KEY, value);
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+
+    const openSettings = () => setVisible(true);
+    window.addEventListener(OPEN_COOKIE_SETTINGS_EVENT, openSettings);
+    return () => window.removeEventListener(OPEN_COOKIE_SETTINGS_EVENT, openSettings);
+  }, []);
+
+  const handleChoice = (value: ConsentChoice) => {
+    try {
+      window.localStorage.setItem(COOKIE_CONSENT_KEY, value);
+    } catch {
+      // localStorage kann blockiert sein — Consent Mode trotzdem aktualisieren
+    }
+    updateAnalyticsConsent(value === "accepted");
     setVisible(false);
   };
 
@@ -31,8 +71,9 @@ const CookieBanner = () => {
     >
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-8 py-4 md:py-5 flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-6">
         <p className="font-serif text-sm md:text-base text-foreground leading-relaxed flex-1">
-          Diese Website verwendet ausschließlich technisch notwendige Cookies, um die grundlegenden Funktionen
-          bereitzustellen. Weitere Informationen finden Sie in unserer{" "}
+          Diese Website speichert technisch notwendige Daten für den Betrieb und — nur mit Ihrer Einwilligung —
+          optionale Cookies bzw. Speicher von Google Analytics zur Reichweitenmessung. Weitere Informationen finden
+          Sie in unserer{" "}
           <Link to="/datenschutz" className="text-primary hover:underline">
             Datenschutzerklärung
           </Link>

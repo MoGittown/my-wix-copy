@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
+import { OPEN_COOKIE_SETTINGS_EVENT } from "@/components/CookieBanner";
 
 const services = [
   { label: "Küchenstudio Erftstadt", to: "/kuechenstudio-erftstadt" },
   { label: "Praxiseinrichtung", to: "/praxiseinrichtung" },
   { label: "Büroeinrichtung", to: "/bueroeinrichtung" },
+  { label: "Teeküche & Büroküche", to: "/teekueche-buero" },
   { label: "Objektmöbel", to: "/objektmoebel" },
   { label: "Projektbegleitung", to: "/projektbegleitung" },
 ];
@@ -16,6 +18,11 @@ const regional = [
   { label: "Küchenstudio Brühl", to: "/kuechenstudio-bruehl" },
   { label: "Küchen Rhein-Erft-Kreis", to: "/kuechen-rhein-erft-kreis" },
 ];
+
+const openCookieSettings = () => {
+  if (typeof window === "undefined") return;
+  window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS_EVENT));
+};
 
 const SiteFooter = () => (
   <footer className="bg-footer text-footer-foreground py-12 px-6">
@@ -58,6 +65,15 @@ const SiteFooter = () => (
         <ul className="space-y-1 font-serif">
           <li><Link to="/impressum" className="hover:text-primary">Impressum</Link></li>
           <li><Link to="/datenschutz" className="hover:text-primary">Datenschutz</Link></li>
+          <li>
+            <button
+              type="button"
+              onClick={openCookieSettings}
+              className="hover:text-primary text-left"
+            >
+              Cookie-Einstellungen
+            </button>
+          </li>
           <li><a href="https://werkundheim.de/" target="_blank" rel="noopener" className="hover:text-primary">werkundheim.de</a></li>
           <li><a href="https://www.traumkuechencheck.de/" target="_blank" rel="noopener" className="hover:text-primary">traumkuechencheck.de</a></li>
         </ul>

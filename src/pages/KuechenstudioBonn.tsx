@@ -59,7 +59,7 @@ const KuechenstudioBonn = () => {
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title="Küchenstudio Bonn | Vor-Ort-Aufmaß, 3D-Planung, schlüsselfertig — Vollmer"
-        description="Küchenstudio für Bonn: Vor-Ort-Aufmaß, 3D-Planung, Markenküchen von Nobilia/Häcker/Next125, Einbaugeräte Siemens/Miele/NEFF/BORA — aus Erftstadt."
+        description="Küchenstudio für Bonn: Vor-Ort-Aufmaß, 3D-Planung, Markenküchen von Nobilia/Häcker, Einbaugeräte Siemens/Miele/NEFF — aus Erftstadt."
         path="/kuechenstudio-bonn"
         jsonLd={[serviceJsonLd, breadcrumbJsonLd, faqJsonLd(faqs)]}
       />
@@ -98,8 +98,8 @@ const KuechenstudioBonn = () => {
           <ul className="font-serif text-muted-foreground leading-relaxed space-y-3 mb-10 list-disc list-inside">
             <li>Kostenfreies Erstgespräch und Vor-Ort-Aufmaß in Bonn und Rhein-Sieg-Kreis</li>
             <li>3D-Küchenplanung — Ihre Küche vor dem Kauf realistisch erleben</li>
-            <li>Markenküchen von Nobilia, Häcker, Next125</li>
-            <li>Einbaugeräte von Siemens, Miele, NEFF, BORA</li>
+            <li>Markenküchen von Nobilia und Häcker</li>
+            <li>Einbaugeräte von Siemens, Miele und NEFF</li>
             <li>Arbeitsplatten: Granit, Quarzkomposit, Keramik, Melaminharz</li>
             <li>Spritzschutz aus Glas oder Naturstein</li>
             <li>Komplette Montage inkl. Elektro- und Sanitäranschluss</li>
@@ -127,7 +127,7 @@ const KuechenstudioBonn = () => {
               <strong className="text-foreground">Reihenhäuser:</strong> Von Poppelsdorf bis Duisdorf — oft enge Küchen, die clever geplant werden wollen. Wir holen das Maximum aus Ihrem Raum.
             </p>
             <p>
-              <strong className="text-foreground">Neubauwohnungen:</strong> Offene Wohnküchen mit Kochinsel — hier können wir das volle Programm zeigen: große Quarz-Arbeitsplatten, Miele-Geräte, BORA-Kochfelder mit integriertem Dunstabzug.
+              <strong className="text-foreground">Neubauwohnungen:</strong> Offene Wohnküchen mit Kochinsel — hier können wir das volle Programm zeigen: große Quarz-Arbeitsplatten, Miele-Geräte und Dunstabzüge von Berbel.
             </p>
             <p>
               <strong className="text-foreground">Praxis- und Büroküchen:</strong> Von der kleinen Teeküche für eine Zahnarztpraxis bis zur Coworking-Küche — wir planen langlebig und funktional.
