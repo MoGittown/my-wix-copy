@@ -13,7 +13,7 @@ const faqs: FaqItem[] = [
   { q: "Wie schnell könnt ihr nach Brühl kommen?", a: "Brühl liegt direkt neben Erftstadt — wir sind bei Ihnen in unter 15 Minuten. Für einen Beratungstermin vereinbaren Sie einfach telefonisch oder per E-Mail einen Wunschtermin." },
   { q: "Plant ihr auch für Brühl-Mitte, Vochem, Badorf oder Pingsdorf?", a: "Ja, wir sind in allen Brühler Stadtteilen unterwegs — von der Innenstadt über Vochem und Badorf bis nach Pingsdorf." },
   { q: "Übernehmt ihr auch die Montage?", a: "Ja, wir montieren Ihre Küche schlüsselfertig — inklusive aller Elektro- und Sanitäranschlüsse. Auf Wunsch koordinieren wir auch Maler, Fliesenleger und andere Gewerke." },
-  { q: "Mit welchen Küchenmarken arbeitet ihr?", a: "Wir planen Küchen von Nobilia, Häcker und Next125. Bei den Einbaugeräten setzen wir auf Siemens, Miele, NEFF und BORA." },
+  { q: "Mit welchen Küchenmarken arbeitet ihr?", a: "Wir planen Küchen von Nobilia und Häcker. Bei den Einbaugeräten setzen wir auf Siemens, Miele und NEFF — ergänzt um Partner wie Naber, Blanco, Berbel und Quooker." },
 ];
 
 const serviceJsonLd = withFreshness("/kuechenstudio-bruehl", {
@@ -94,8 +94,8 @@ const KuechenstudioBruehl = () => {
           <ul className="font-serif text-muted-foreground leading-relaxed space-y-3 mb-10 list-disc list-inside">
             <li>Kostenfreies Erstgespräch und Vor-Ort-Aufmaß in Brühl</li>
             <li>3D-Küchenplanung — Ihre Küche vor dem Kauf realistisch erleben</li>
-            <li>Markenküchen von Nobilia, Häcker, Next125</li>
-            <li>Einbaugeräte von Siemens, Miele, NEFF, BORA</li>
+            <li>Markenküchen von Nobilia und Häcker</li>
+            <li>Einbaugeräte von Siemens, Miele und NEFF</li>
             <li>Arbeitsplatten: Granit, Quarzkomposit, Keramik, Melaminharz</li>
             <li>Spritzschutz aus Glas oder Naturstein</li>
             <li>Komplette Montage inkl. Elektro- und Sanitäranschluss</li>
@@ -113,7 +113,7 @@ const KuechenstudioBruehl = () => {
               <strong className="text-foreground">Einfamilienhäuser:</strong> Von Vochem bis Pingsdorf — größere Küchen mit offenen Grundrissen, in denen wir mit Kochinseln, großen Arbeitsplatten und hochwertigen Geräten arbeiten können.
             </p>
             <p>
-              <strong className="text-foreground">Neubauwohnungen:</strong> Offene Wohnküchen mit viel Licht — hier können wir das volle Programm zeigen: große Quarz-Arbeitsplatten, Miele-Geräte, BORA-Kochfelder mit integriertem Dunstabzug.
+              <strong className="text-foreground">Neubauwohnungen:</strong> Offene Wohnküchen mit viel Licht — hier können wir das volle Programm zeigen: große Quarz-Arbeitsplatten, Miele-Geräte und Dunstabzüge von Berbel.
             </p>
             <p>
               <strong className="text-foreground">Altbauwohnungen:</strong> Brühl hat auch schöne Altbauten — hohe Decken, oft verwinkelte Grundrisse. Wir planen Küchen, die den Charakter bewahren und trotzdem modern sind.
@@ -127,7 +127,7 @@ const KuechenstudioBruehl = () => {
             Nach dem Vor-Ort-Termin bei Ihnen in Brühl entwickeln wir eine 3D-Küchenplanung, die Sie vorab realistisch erleben können. Sie sehen Ihre neue Küche, bevor Sie kaufen — und können jedes Detail anpassen.
           </p>
           <p className="font-serif text-muted-foreground leading-relaxed mb-10">
-            Nach Ihrer Freigabe bestellen wir die Küche bei Nobilia, Häcker oder Next125. Die Lieferzeit beträgt typischerweise 8–14 Wochen. Dann rücken wir mit unserem Team an, bauen die Küche auf, schließen alle Geräte an — und übergeben Ihnen eine fertige Küche, in der Sie direkt kochen können.
+            Nach Ihrer Freigabe bestellen wir die Küche bei Nobilia oder Häcker. Die Lieferzeit beträgt typischerweise 8–14 Wochen. Dann rücken wir mit unserem Team an, bauen die Küche auf, schließen alle Geräte an — und übergeben Ihnen eine fertige Küche, in der Sie direkt kochen können.
           </p>
 
           <h2 className="font-display text-3xl text-foreground mt-12 mb-6">

@@ -71,7 +71,7 @@ const faqRegionMontage: FaqItem[] = [
 const faqKuechenMarken: FaqItem[] = [
   { 
     q: "Mit welchen Küchenmarken arbeiten Sie?", 
-    a: "Wir planen und montieren Küchen von Nobilia, Häcker und Next125. Bei Einbaugeräten setzen wir auf Siemens, Miele, NEFF und BORA. Für Sonderwünsche haben wir zusätzliche Marken im Programm." 
+    a: "Wir planen und montieren Küchen von Nobilia und Häcker. Bei Einbaugeräten setzen wir auf Siemens, Miele und NEFF — ergänzt um Partner wie Naber, Blanco, Berbel und Quooker. Für Sonderwünsche haben wir zusätzliche Marken im Programm." 
   },
   { 
     q: "Welche Arbeitsplatten sind möglich?", 

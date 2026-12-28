@@ -427,7 +427,11 @@ const Index = () => {
           <p className="font-serif text-base sm:text-lg text-muted-foreground leading-relaxed mb-4">
             Vollmer Objektmöbel ist das Unternehmen von Maurice Vollmer, Schreiner und Küchenbauer mit Sitz in Erftstadt
             (Schusters Garten 4, 50374 Erftstadt). Seit 2017 plant, verkauft und montiert er Einrichtungen für Praxen,
-            Büros, Coworking, Objektmöbel sowie Teeküchen, Stahlküchen und Einbauküchen.
+            Büros, Coworking, Objektmöbel sowie{" "}
+            <Link to="/teekueche-buero" className="text-primary hover:underline">
+              Teeküchen
+            </Link>
+            , Stahlküchen und Einbauküchen.
           </p>
           <p className="font-serif text-base sm:text-lg text-muted-foreground leading-relaxed mb-4">
             Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben.

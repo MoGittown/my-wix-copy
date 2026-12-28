@@ -12,11 +12,9 @@ Options -Indexes
   RewriteEngine On
   RewriteBase /
 
-  # HTTPS erzwingen
-  RewriteCond %{HTTPS} off
-  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-
-  # www → apex (non-www) Redirect
+  # HTTP und/oder www → https://apex in einem einzelnen 301-Hop
+  # (vermeidet http://www → https://www → https://apex als zwei Hops)
+  RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\.vollmer-objektmoebel\.com$ [NC]
   RewriteRule ^(.*)$ https://vollmer-objektmoebel.com/$1 [L,R=301]
 

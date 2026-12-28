@@ -45,8 +45,8 @@ export const ratgeberArticles: RatgeberArticle[] = [
   {
     slug: "teekueche-pantry-oder-einbau",
     path: "/ratgeber/teekueche-pantry-oder-einbau",
-    title: "Teeküche Büro: Pantry-Modul oder Einbau-Teeküche? | Vergleich",
-    h1: "Teeküche im Büro: Miniküche/Pantry-Modul oder individuelle Einbau-Teeküche?",
+    title: "Pantry-Modul oder Einbau-Teeküche im Büro? | Vergleich",
+    h1: "Pantry-Modul oder Einbau-Teeküche: Was passt ins Büro?",
     description:
       "Pantry-Modul vs. individuelle Einbau-Teeküche im Büro: Größe, Ausstattung (Kühlschrank, Spüle, ohne Herd), Flexibilität und für wen was passt.",
     teaser:

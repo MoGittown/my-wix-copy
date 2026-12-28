@@ -55,8 +55,8 @@ const TeekcueheBuero = () => {
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
-        title="Teeküche & Büroküche für Büros & Coworking | Köln, Bonn, Erftstadt"
-        description="Teeküchen und Büroküchen für Büros, Coworking-Spaces und Unternehmen in Köln, Bonn, Erftstadt — langlebig, funktional, schlüsselfertig montiert."
+        title="Teeküche Büro: Planung & Montage | Köln, Bonn, Erftstadt"
+        description="Teeküchen und Büroküchen für Büros und Coworking in Köln, Bonn und Erftstadt: Planung, 3D-Planung und Montage durch Vollmer Objektmöbel."
         path="/teekueche-buero"
         jsonLd={[serviceJsonLd, breadcrumbJsonLd, faqJsonLd(faqs)]}
       />
@@ -64,7 +64,7 @@ const TeekcueheBuero = () => {
       <main className="flex-1 pt-20">
         <section className="py-16 px-6 max-w-4xl mx-auto">
           <h1 className="font-display text-4xl md:text-5xl text-foreground mb-4">
-            Teeküche & Büroküche
+            Teeküche fürs Büro & Büroküche
           </h1>
           <LastUpdated path="/teekueche-buero" className="mb-6" />
           <p className="font-serif text-xl text-muted-foreground mb-10">
@@ -72,11 +72,31 @@ const TeekcueheBuero = () => {
           </p>
 
           <p className="font-serif text-foreground leading-relaxed mb-6">
-            Eine gute Teeküche ist das Herzstück jedes Büros — der Ort, an dem sich Kolleginnen und Kollegen begegnen, Kaffee holen, kurz durchatmen. Wir planen und montieren Büroküchen, die diesen Anspruch erfüllen: funktional, langlebig, robust — und trotzdem einladend.
+            Eine gut geplante Teeküche Büro ist das Herzstück des Arbeitsalltags — der Ort, an dem sich Kolleginnen und Kollegen begegnen, Kaffee holen, kurz durchatmen. Wir planen und montieren Büroküchen, die diesen Anspruch erfüllen: funktional, langlebig, robust — und trotzdem einladend.
           </p>
 
           <p className="font-serif text-foreground leading-relaxed mb-6">
-            Ob kleine Pantry für zehn Mitarbeitende oder große Coworking-Küche für 100+ Personen — wir haben Erfahrung mit Objektküchen aller Größen. Wir planen Grundrisse, in denen mehrere Personen gleichzeitig entspannt arbeiten können, wählen Materialien, die jahrelang durchhalten, und montieren die Küche schlüsselfertig — inklusive aller Geräte und Anschlüsse.
+            Ob kleine Pantry für zehn Mitarbeitende oder große Coworking-Küche für 100+ Personen: Eine Teeküche im Büro muss hohe Frequenz aushalten. Wir planen Grundrisse, in denen mehrere Personen gleichzeitig entspannt arbeiten können, wählen Materialien, die jahrelang durchhalten, und montieren die Küche schlüsselfertig — inklusive aller Geräte und Anschlüsse.
+          </p>
+
+          <h2 className="font-display text-3xl text-foreground mt-12 mb-6">
+            Teeküche im Büro planen
+          </h2>
+          <p className="font-serif text-muted-foreground leading-relaxed mb-6">
+            Bei der Planung einer Teeküche im Büro klären wir zuerst Nutzung und Teamgröße: Typische Ausstattung
+            umfasst Kühlschrank, Spüle, Geschirrspüler, Mikrowelle sowie Kaffee- und Heißwasserlösung — ein Kochfeld
+            ist optional. Die Dimensionierung orientiert sich an den Projektbeschreibungen auf dieser Seite: kompakte
+            Lösungen für kleinere Teams, erweiterte Arbeitsflächen und Geräte für mittlere Büros sowie großzügige
+            Gemeinschaftsküchen für Coworking, wie beim Regus Business Club.
+          </p>
+          <p className="font-serif text-muted-foreground leading-relaxed mb-10">
+            Der Ablauf bleibt klar: Vor-Ort-Aufmaß und Bedarfsanalyse, anschließend 3D-Planung zur Abstimmung, danach
+            Bestellung und schlüsselfertige Montage inklusive Anschlüsse — auf Wunsch auch außerhalb der Bürozeiten.
+            Mehr Einblicke in die Regus-Umsetzung finden Sie in unserer{" "}
+            <Link to="/referenzen/business-club-coworking" className="text-primary hover:underline">
+              Referenz Business Club Coworking
+            </Link>
+            .
           </p>
 
           <h2 className="font-display text-3xl text-foreground mt-12 mb-6">

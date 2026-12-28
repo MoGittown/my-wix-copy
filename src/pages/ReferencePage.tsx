@@ -56,6 +56,15 @@ const ReferencePage = () => {
             {ref.description.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
+            {(ref.slug === "business-club-coworking" || ref.slug === "buero-kueche-theke") && (
+              <p>
+                Mehr zur Planung und Montage:{" "}
+                <Link to="/teekueche-buero" className="text-primary hover:underline">
+                  Teeküche fürs Büro &amp; Büroküche
+                </Link>
+                .
+              </p>
+            )}
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -74,6 +83,14 @@ const ReferencePage = () => {
 
           <p className="font-serif text-sm text-muted-foreground mt-10">
             Passende Leistungen:{" "}
+            {(ref.slug === "business-club-coworking" || ref.slug === "buero-kueche-theke") && (
+              <>
+                <Link to="/teekueche-buero" className="text-primary hover:underline">
+                  Teeküche &amp; Büroküche
+                </Link>
+                {" · "}
+              </>
+            )}
             <Link to="/bueroeinrichtung" className="text-primary hover:underline">
               Büroeinrichtung
             </Link>

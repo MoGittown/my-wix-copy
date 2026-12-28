@@ -99,25 +99,11 @@ const Datenschutz = () => {
           </Section>
 
           <Section title="Google Analytics">
-            <p>In unserem Internetauftritt setzen wir Google Analytics ein. Hierbei handelt es sich um einen Webanalysedienst der Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 USA, nachfolgend nur „Google" genannt.</p>
-            <p>Der Dienst Google Analytics dient zur Analyse des Nutzungsverhaltens unseres Internetauftritts. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f) DSGVO. Unser berechtigtes Interesse liegt in der Analyse, Optimierung und dem wirtschaftlichen Betrieb unseres Internetauftritts.</p>
-            <p>Nutzungs- und nutzerbezogene Informationen, wie bspw. IP-Adresse, Ort, Zeit oder Häufigkeit des Besuchs unseres Internetauftritts, werden dabei an einen Server von Google in den USA übertragen und dort gespeichert. Allerdings nutzen wir Google Analytics mit der sog. Anonymisierungsfunktion. Durch diese Funktion kürzt Google die IP-Adresse schon innerhalb der EU bzw. des EWR.</p>
+            <p>In unserem Internetauftritt setzen wir Google Analytics (GA4) ein. Hierbei handelt es sich um einen Webanalysedienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google").</p>
+            <p>Der Dienst dient der Reichweitenmessung und Analyse der Nutzung unseres Internetauftritts. Google Analytics wird nur nach Ihrer Einwilligung über unseren Cookie-Banner aktiviert. Rechtsgrundlage ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a) DSGVO sowie § 25 Abs. 1 TDDDG.</p>
+            <p>Sie können Ihre Einwilligung jederzeit widerrufen, indem Sie im Footer den Link „Cookie-Einstellungen" öffnen und die Analyse ablehnen. Der Widerruf gilt für die Zukunft und berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung.</p>
+            <p>Nutzungs- und nutzerbezogene Informationen, wie bspw. IP-Adresse, Ort, Zeit oder Häufigkeit des Besuchs unseres Internetauftritts, können dabei an Server von Google übertragen und dort verarbeitet werden. Wir nutzen Google Analytics mit IP-Anonymisierung, soweit technisch vorgesehen.</p>
             <p>Google bietet unter <a href="https://tools.google.com/dlpage/gaoptout?hl=de" className="text-primary hover:underline" target="_blank" rel="noopener noreferrer">tools.google.com/dlpage/gaoptout</a> ein sog. Deaktivierungs-Add-on nebst weiteren Informationen hierzu an.</p>
-          </Section>
-
-          <Section title="Google AdWords mit Conversion-Tracking">
-            <p>In unserem Internetauftritt setzen wir die Werbe-Komponente Google AdWords und dabei das sog. Conversion-Tracking ein. Wir nutzen das Conversion-Tracking zur zielgerichteten Bewerbung unseres Angebots. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f) DSGVO.</p>
-            <p>Falls Sie auf eine von Google geschaltete Anzeige klicken, speichert das von uns eingesetzte Conversion-Tracking ein Cookie auf Ihrem Endgerät. Diese sog. Conversion-Cookies verlieren mit Ablauf von 30 Tagen ihre Gültigkeit und dienen im Übrigen nicht Ihrer persönlichen Identifikation.</p>
-          </Section>
-
-          <Section title="Google AdSense">
-            <p>In unserem Internetauftritt setzen wir zur Einbindung von Werbeanzeigen Google AdSense ein. Durch Google AdSense werden Cookies sowie sog. Web Beacons über Ihren Internet-Browser auf Ihrem Endgerät gespeichert. Hierdurch ermöglicht uns Google die Analyse der Nutzung unseres Internetauftritts durch Sie.</p>
-            <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f) DSGVO. Unser berechtigtes Interesse liegt in der Analyse, Optimierung und dem wirtschaftlichen Betrieb unseres Internetauftritts.</p>
-          </Section>
-
-          <Section title="Google Remarketing">
-            <p>In unserem Internetauftritt setzen wir die Remarketing- oder „Ähnliche Zielgruppen"-Funktion ein. Wir nutzen diese Funktion, um interessenbezogene, personalisierte Werbung auf Internetseiten Dritter, die ebenfalls an dem Werbe-Netzwerk von Google teilnehmen, zu schalten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f) DSGVO.</p>
-            <p>Zur dauerhaften Deaktivierung dieser Funktion bietet Google unter <a href="https://www.google.com/settings/ads/plugin" className="text-primary hover:underline" target="_blank" rel="noopener noreferrer">google.com/settings/ads/plugin</a> ein Browser-Plugin an.</p>
           </Section>
 
           <p className="text-sm text-muted-foreground italic mt-12">Muster-Datenschutzerklärung der Anwaltskanzlei Weiß & Partner</p>

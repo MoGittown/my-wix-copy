@@ -11,7 +11,7 @@ import { Link } from "react-router-dom";
 const faqs: FaqItem[] = [
   { q: "Kommt ihr auch nach Hürth, Kerpen, Frechen oder Wesseling?", a: "Ja, der gesamte Rhein-Erft-Kreis gehört zu unserem Servicegebiet. Wir sind regelmäßig in Hürth, Kerpen, Frechen, Wesseling, Brühl und natürlich in Erftstadt vor Ort." },
   { q: "Wie läuft die Küchenplanung im Rhein-Erft-Kreis ab?", a: "Nach einem ersten Telefonat vereinbaren wir einen Vor-Ort-Termin bei Ihnen zu Hause. Dort nehmen wir das exakte Aufmaß, besprechen Ihre Wünsche und erstellen anschließend eine 3D-Küchenplanung. Nach Ihrer Freigabe bestellen wir die Küche und montieren sie schlüsselfertig." },
-  { q: "Mit welchen Küchenmarken arbeitet ihr?", a: "Wir planen und montieren Küchen von Nobilia, Häcker und Next125. Bei den Einbaugeräten setzen wir auf Siemens, Miele, NEFF und BORA." },
+  { q: "Mit welchen Küchenmarken arbeitet ihr?", a: "Wir planen und montieren Küchen von Nobilia und Häcker. Bei den Einbaugeräten setzen wir auf Siemens, Miele und NEFF — ergänzt um Partner wie Naber, Blanco, Berbel und Quooker." },
   { q: "Was unterscheidet euch von großen Küchenstudios mit Ausstellung?", a: "Wir kommen direkt zu Ihnen und planen die Küche in Ihrem echten Raum — nicht in einer künstlichen Ausstellungsfläche. So sehen Sie von Anfang an, wie Ihre Küche tatsächlich wirkt. Außerdem sparen Sie die Kosten für große Showrooms." },
   { q: "Übernehmt ihr auch die Elektro- und Sanitäranschlüsse?", a: "Ja, alle Elektro- und Sanitäranschlüsse werden von unserem Team ausgeführt. Auf Wunsch koordinieren wir auch Maler, Fliesenleger und andere Gewerke aus unserem Netzwerk." },
 ];
@@ -35,7 +35,7 @@ const serviceJsonLd = withFreshness("/kuechen-rhein-erft-kreis", {
     { "@type": "AdministrativeArea", "name": "Rhein-Erft-Kreis" }
   ],
   "serviceType": "Küchenplanung, Küchenmontage, 3D-Visualisierung",
-  "description": "Vor-Ort-Küchenplanung, 3D-Visualisierung und schlüsselfertige Montage im Rhein-Erft-Kreis — mit Markenküchen von Nobilia, Häcker, Next125."
+  "description": "Vor-Ort-Küchenplanung, 3D-Visualisierung und schlüsselfertige Montage im Rhein-Erft-Kreis — mit Markenküchen von Nobilia und Häcker."
 });
 
 const breadcrumbJsonLd = {
@@ -83,8 +83,8 @@ const KuechenRheinErftKreis = () => {
           <ul className="font-serif text-muted-foreground leading-relaxed space-y-3 mb-10 list-disc list-inside">
             <li>Kostenfreies Erstgespräch und Vor-Ort-Aufmaß bei Ihnen zu Hause</li>
             <li>3D-Küchenplanung — Ihre neue Küche vor dem Kauf realistisch erleben</li>
-            <li>Markenküchen von Nobilia, Häcker, Next125</li>
-            <li>Einbaugeräte von Siemens, Miele, NEFF, BORA</li>
+            <li>Markenküchen von Nobilia und Häcker</li>
+            <li>Einbaugeräte von Siemens, Miele und NEFF</li>
             <li>Arbeitsplatten aus Granit, Quarzkomposit, Keramik oder Melaminharz</li>
             <li>Komplette Montage inkl. Elektro- und Sanitäranschluss</li>
             <li>Koordination weiterer Gewerke (Maler, Fliesenleger) aus unserem Netzwerk</li>

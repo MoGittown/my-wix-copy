@@ -9,6 +9,8 @@ export interface Service {
   description: string;
   intro: string;
   paragraphs: string[];
+  /** Optionale Zwischenüberschriften mit Absatz (z. B. SEO-H2) */
+  sections?: { heading: string; body: string }[];
   bullets: string[];
   images: { file: string; alt: string }[];
   faqs: FaqItem[];
@@ -21,13 +23,13 @@ export const services: Service[] = [
     slug: "kuechenstudio-erftstadt",
     navLabel: "Küchenstudio",
     h1: "Küchenstudio Erftstadt — Küchenplanung & Montage",
-    title: "Küchenstudio Erftstadt | 3D-Küchenplanung & Montage — Vollmer",
+    title: "Küchenmontage & Küchenplanung Erftstadt | Vollmer Objektmöbel",
     description:
-      "Küchenstudio in Erftstadt für Köln, Bonn & Brühl: Vor-Ort-Aufmaß, 3D-Planung, Marken wie Nobilia, Häcker, Next125, Siemens, Miele, NEFF, BORA. Jetzt beraten lassen.",
+      "Küchenstudio in Erftstadt für Köln, Bonn & Brühl: Vor-Ort-Aufmaß, 3D-Planung, Marken wie Nobilia, Häcker, Siemens, Miele, NEFF. Jetzt beraten lassen.",
     intro:
       "Als Küchenstudio in Erftstadt planen und montieren wir Ihre neue Küche schlüsselfertig — von der Idee bis zum ersten Kochabend. Wir kommen zu Ihnen nach Hause, nehmen Maß, entwickeln eine 3D-Planung und liefern eine Küche, die exakt zu Ihrem Raum und Alltag passt.",
     paragraphs: [
-      "Unsere Küchen sind keine Küchen von der Stange. Wir arbeiten ausschließlich mit erstklassigen Herstellern wie Nobilia, Häcker und Next125 zusammen und kombinieren sie mit hochwertigen Einbaugeräten von Siemens, Miele, NEFF und BORA. So entsteht eine Einbauküche, die langlebig, funktional und individuell auf Ihre Wünsche zugeschnitten ist — ob klassische L-Küche, offene Wohnküche mit Kochinsel oder eine kompakte Zweizeiler-Küche.",
+      "Unsere Küchen sind keine Küchen von der Stange. Wir arbeiten ausschließlich mit erstklassigen Herstellern wie Nobilia und Häcker zusammen und kombinieren sie mit hochwertigen Einbaugeräten von Siemens, Miele und NEFF. So entsteht eine Einbauküche, die langlebig, funktional und individuell auf Ihre Wünsche zugeschnitten ist — ob klassische L-Küche, offene Wohnküche mit Kochinsel oder eine kompakte Zweizeiler-Küche.",
       "Der Ablauf ist bei uns transparent: Nach einem ersten kostenlosen Beratungsgespräch machen wir einen Vor-Ort-Termin bei Ihnen zu Hause. Dort nehmen wir das exakte Aufmaß, prüfen Anschlüsse für Strom und Wasser, klären Ihre Wünsche zu Materialien, Arbeitsplatten und Geräten und entwickeln daraus eine 3D-Küchenplanung, die Sie schon vor dem Kauf realistisch begehen können.",
       "Zur Montage rücken wir mit unserem eigenen Team an. Wir übernehmen Lieferung, Aufbau, alle Elektro- und Sanitäranschlüsse sowie die Feinjustierung. Auf Wunsch koordinieren wir zusätzlich Maler, Fliesenleger und Elektriker aus unserem Netzwerk. Für die Arbeitsplatte stehen Granit, Quarzkomposit, Keramik oder Melaminharz zur Auswahl — passend ergänzt durch Spritzschutz aus Glas oder Naturstein.",
       "Unser Servicegebiet umfasst Erftstadt, Köln, Bonn, Brühl und den gesamten Rhein-Erft-Kreis. Rufen Sie uns unter 0178 8576150 an oder senden Sie uns eine Nachricht — wir melden uns zeitnah zurück und vereinbaren Ihren Beratungstermin.",
@@ -35,7 +37,7 @@ export const services: Service[] = [
     bullets: [
       "Vor-Ort-Aufmaß und persönliche Beratung bei Ihnen zu Hause",
       "3D-Küchenplanung — Ihre Küche vor dem Kauf realistisch erleben",
-      "Marken: Nobilia, Häcker, Next125 · Geräte: Siemens, Miele, NEFF, BORA",
+      "Marken: Nobilia, Häcker · Geräte: Siemens, Miele, NEFF",
       "Arbeitsplatten aus Granit, Quarzkomposit, Keramik oder Melaminharz",
       "Komplette Montage inkl. Elektro- und Sanitäranschluss",
       "Koordination weiterer Gewerke aus unserem Netzwerk",
@@ -48,7 +50,7 @@ export const services: Service[] = [
       { q: "Wie läuft eine Küchenplanung bei Ihnen ab?", a: "Nach einem kostenlosen Erstgespräch vereinbaren wir einen Vor-Ort-Termin bei Ihnen zu Hause. Dort messen wir auf, klären Ihre Wünsche und erstellen eine 3D-Planung. Nach Ihrer Freigabe bestellen wir die Küche und montieren sie schlüsselfertig." },
       { q: "Wie läuft die Küchenmontage ab?", a: "Nach Lieferung bauen wir die Möbel auf, justieren Fronten und Geräte, schließen Elektro und Sanitär an und übergeben die Küche betriebsbereit. Eine durchschnittliche Einbauküche dauert vor Ort typischerweise wenige Tage — den genauen Ablauf stimmen wir vorab ab." },
       { q: "Für welche Regionen sind Sie tätig?", a: "Wir sind in Erftstadt ansässig und betreuen Kunden im gesamten Rhein-Erft-Kreis, in Köln, Bonn, Brühl und Umgebung." },
-      { q: "Mit welchen Küchenmarken arbeiten Sie?", a: "Wir planen und montieren Küchen von Nobilia, Häcker und Next125. Bei den Einbaugeräten setzen wir auf Siemens, Miele, NEFF und BORA." },
+      { q: "Mit welchen Küchenmarken arbeiten Sie?", a: "Wir planen und montieren Küchen von Nobilia und Häcker. Bei den Einbaugeräten setzen wir auf Siemens, Miele und NEFF — ergänzt um Partner wie Naber, Blanco, Berbel und Quooker." },
       { q: "Übernehmen Sie auch Elektro- und Wasseranschlüsse?", a: "Ja. Wir schließen alle Geräte an, sodass Sie Ihre Küche direkt nach der Montage nutzen können. Auf Wunsch koordinieren wir auch Maler oder Fliesenleger aus unserem Netzwerk." },
       { q: "Was kostet eine geplante Küche?", a: "Das hängt stark von Größe, Ausstattung und Marken ab. Nach dem Vor-Ort-Termin erhalten Sie ein transparentes Festpreisangebot ohne versteckte Kosten." },
     ],
@@ -77,9 +79,14 @@ export const services: Service[] = [
       "Vollmer Objektmöbel plant und liefert Praxiseinrichtungen für Arzt-, Zahnarzt-, Therapie- und Heilpraktiker-Praxen. Vom repräsentativen Empfang über die Wartezone bis zum funktionalen Behandlungsraum — alles aus einer Hand und passgenau auf Ihre Räume zugeschnitten.",
     paragraphs: [
       "Der Empfang ist die Visitenkarte Ihrer Praxis. Wir gestalten Empfangstheken, die Ihren Mitarbeitenden ergonomisches Arbeiten ermöglichen und gleichzeitig auf Patientinnen und Patienten einladend wirken. Materialien, Farben und Beleuchtung stimmen wir auf Ihre Corporate Identity ab.",
-      "In der Wartezone kombinieren wir bequeme Sitzmöbel mit robusten, leicht zu reinigenden Oberflächen — hygienisch, DGUV-konform und optisch stimmig. Auf Wunsch integrieren wir Info-Displays, Getränkestationen und Kinderecken.",
       "Behandlungsräume planen wir mit Fokus auf Funktion: Unterschränke mit hygienegerechten Fronten, Waschplätze, Materialschränke und individuelle Stauraumlösungen. Wir arbeiten mit Herstellern zusammen, die Möbel speziell für den Medizinbereich fertigen — inklusive der passenden Waschtische und Arbeitsflächen.",
       "Sie profitieren von unserer langjährigen Erfahrung mit Praxen und Kliniken. Für die Referenz eines vollständigen Klinikbereichs schauen Sie sich unser Projekt zur Krankenhausausstattung an. Speziell für Praxen in Köln, Bonn, Brühl und Erftstadt finden Sie weitere lokale Informationen auf unserer regionalen Praxiseinrichtungs-Seite.",
+    ],
+    sections: [
+      {
+        heading: "Wartezone einrichten",
+        body: "In der Wartezone kombinieren wir bequeme Sitzmöbel mit pflegeleichten, leicht zu reinigenden Oberflächen und einer funktionalen Raumaufteilung — vom klaren Laufweg bis zu ruhigen Sitzbereichen. So wirkt der Empfangsbereich einladend und bleibt im Praxisalltag gut nutzbar.",
+      },
     ],
     bullets: [
       "Empfangstheken repräsentativ und ergonomisch",
