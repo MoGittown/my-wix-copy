@@ -486,12 +486,6 @@ const localDirectImages: Record<string, LocalImage> = {
     width: 1050,
     height: 1400,
   },
-  "ankleidezimmer-02.jpg": {
-    webp: "/images/ankleidezimmer-02.webp",
-    jpg: "/images/ankleidezimmer-02.jpg",
-    width: 1050,
-    height: 1400,
-  },
   "ankleidezimmer-03.jpg": {
     webp: "/images/ankleidezimmer-03.webp",
     jpg: "/images/ankleidezimmer-03.jpg",

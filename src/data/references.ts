@@ -483,10 +483,6 @@ export const references: ReferenceItem[] = [
         alt: "Raumhoher Eck-Kleiderschrank mit grifflosen weißen Fronten, senkrechten Griffleisten und LED-Leiste an der Decke",
       },
       {
-        file: "ankleidezimmer-02.jpg",
-        alt: "Weiße Fronten mit eingelassenen senkrechten Griffleisten im Ankleidezimmer",
-      },
-      {
         file: "ankleidezimmer-03.jpg",
         alt: "Eckschrank mit Eck-Kleiderstangen im Ankleidezimmer",
       },

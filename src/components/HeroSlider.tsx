@@ -25,9 +25,19 @@ const slidePositions: Record<number, Position> = {
   4: { xPct: 50, yPct: 18, fontScale: 0.85 },
 };
 
-// object-position: Landschaftsfotos so halten, dass Personen/Küchen im Bild bleiben
-const slideObjectPositions: Record<number, string> = {
+// object-position Desktop: Landschaftsfotos so halten, dass Personen/Küchen im Bild bleiben
+const slideObjectPositionsDesktop: Record<number, string> = {
   0: "62% 35%",
+  1: "center 40%",
+  2: "center 45%",
+  3: "center 40%",
+  4: "center 45%",
+};
+
+// Mobile: Slide 1 (Index 0) — Person rechts, Kopf nahe am oberen Bildrand;
+// object-position top + etwas nach rechts, damit Kopf inkl. Luft darüber sichtbar bleibt.
+const slideObjectPositionsMobile: Record<number, string> = {
+  0: "72% top",
   1: "center 40%",
   2: "center 45%",
   3: "center 40%",
@@ -38,6 +48,15 @@ const defaultPosition: Position = { xPct: 50, yPct: 50, fontScale: 1 };
 
 const HeroSlider = ({ slides, intervalMs = 6000 }: { slides: HeroSlide[]; intervalMs?: number }) => {
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [isDesktop, setIsDesktop] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 768px)");
+    const sync = () => setIsDesktop(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
 
   useEffect(() => {
     const t = setInterval(() => setCurrentSlide((p) => (p + 1) % slides.length), intervalMs);
@@ -49,12 +68,17 @@ const HeroSlider = ({ slides, intervalMs = 6000 }: { slides: HeroSlide[]; interv
   return (
     <section
       id="home"
-      className="relative aspect-[4/3] max-h-[62svh] w-full overflow-hidden md:aspect-auto md:max-h-none md:h-screen"
+      // Mobile: unter dem fixed Header (h-16) starten, sonst liegt der Kopf von Slide 1 unter der Nav.
+      // Etwas höheres Seitenverhältnis als 4/3, damit Kopf + Luft darüber Platz haben.
+      className="relative mt-16 aspect-[3/4] max-h-[70svh] w-full overflow-hidden md:mt-0 md:aspect-auto md:max-h-none md:h-screen"
     >
       {slides.map((slide, i) => {
         const p = getPos(i);
         const isActive = i === currentSlide;
-        const objectPosition = slideObjectPositions[i] ?? "center center";
+        const objectPosition =
+          (isDesktop ? slideObjectPositionsDesktop[i] : slideObjectPositionsMobile[i]) ?? "center center";
+        // Slide 1 mobil: Text tiefer, damit er den Kopf nicht verdeckt
+        const mobileTextTop = i === 0 ? "top-[62%]" : "top-[36%]";
         return (
           <div
             key={i}
@@ -79,9 +103,9 @@ const HeroSlider = ({ slides, intervalMs = 6000 }: { slides: HeroSlide[]; interv
             {/* Mobile: inset + zentriert (kein translateX, kein off-screen left).
                 Desktop: bisherige %-Position mit translate(-50%, -50%). */}
             <div
-              className="absolute z-[1] left-4 right-4 top-[36%] max-w-full -translate-y-1/2 px-2 text-center
+              className={`absolute z-[1] left-4 right-4 ${mobileTextTop} max-w-full -translate-y-1/2 px-2 text-center
                          md:left-[var(--hero-x)] md:right-auto md:top-[var(--hero-y)] md:w-[90%] md:max-w-5xl
-                         md:-translate-x-1/2 md:-translate-y-1/2 md:px-6"
+                         md:-translate-x-1/2 md:-translate-y-1/2 md:px-6`}
               style={
                 {
                   "--hero-x": `${p.xPct}%`,
