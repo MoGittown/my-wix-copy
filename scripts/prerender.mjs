@@ -27,6 +27,11 @@ const routes = [
   { path: '/referenzen/business-club-coworking', output: 'referenzen/business-club-coworking.html' },
   { path: '/referenzen/buero-kueche-theke', output: 'referenzen/buero-kueche-theke.html' },
   { path: '/referenzen/krankenhausausstattung', output: 'referenzen/krankenhausausstattung.html' },
+  { path: '/referenzen/schlafzimmer-dachschraege', output: 'referenzen/schlafzimmer-dachschraege.html' },
+  { path: '/referenzen/badezimmer-waschtisch', output: 'referenzen/badezimmer-waschtisch.html' },
+  { path: '/referenzen/kueche-dachgeschoss', output: 'referenzen/kueche-dachgeschoss.html' },
+  { path: '/referenzen/regal-wohnzimmer', output: 'referenzen/regal-wohnzimmer.html' },
+  { path: '/referenzen/ankleidezimmer-dachschraege', output: 'referenzen/ankleidezimmer-dachschraege.html' },
   // Neue regionale Seiten
   { path: '/kuechen-rhein-erft-kreis', output: 'kuechen-rhein-erft-kreis.html' },
   { path: '/kuechenstudio-koeln', output: 'kuechenstudio-koeln.html' },
@@ -100,6 +105,26 @@ const routeMeta = {
   '/referenzen/krankenhausausstattung': {
     title: 'Krankenhausausstattung | Referenz — Vollmer',
     description: 'Vollständige Ausstattung eines Krankenhausbereichs: Patientenzimmer, Stationstresen, Personalküchen, Wandpaneele und Sitzbänke.',
+  },
+  '/referenzen/schlafzimmer-dachschraege': {
+    title: 'Referenz: Schlafzimmer-Einbauschränke unter Dachschräge | Vollmer',
+    description: 'Weiße Einbauschränke als Maßanfertigung unter der Dachschräge — geplant und montiert von Vollmer Objektmöbel.',
+  },
+  '/referenzen/badezimmer-waschtisch': {
+    title: 'Referenz: Bad-Waschtisch mit Eichenplatte | Vollmer Objektmöbel',
+    description: 'Waschtisch-Unterschrankzeile mit Eichenplatte und Aufsatzwaschbecken — von Vollmer geplant und montiert.',
+  },
+  '/referenzen/kueche-dachgeschoss': {
+    title: 'Referenz: Dachgeschoss-Küche mit Glasrückwand | Vollmer',
+    description: 'Helle Küche im Dachgeschoss mit Glasrückwand und Unterschränken unter der Schräge — von Vollmer geplant und montiert.',
+  },
+  '/referenzen/regal-wohnzimmer': {
+    title: 'Referenz: Raumhohes Wohnzimmer-Regal | Vollmer Objektmöbel',
+    description: 'Raumhohes weißes Wohnzimmer-Regal mit verstellbaren Einlegeböden — geplant und montiert von Vollmer Objektmöbel.',
+  },
+  '/referenzen/ankleidezimmer-dachschraege': {
+    title: 'Referenz: Ankleidezimmer unter Dachschräge | Vollmer Objektmöbel',
+    description: 'Ankleidezimmer mit grifflosen Schränken und Dachschräge — von Vollmer geplant und montiert.',
   },
   '/kuechen-rhein-erft-kreis': {
     title: 'Küchenplanung im Rhein-Erft-Kreis | Hürth, Kerpen, Frechen, Erftstadt',

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 export type HeroSlide = {
@@ -16,13 +16,22 @@ type Position = {
   fontScale: number;
 };
 
-// Feste Positionen pro Slide
+// Feste Positionen pro Slide (Desktop). Auf Mobile wird zentriert + gepolstert.
 const slidePositions: Record<number, Position> = {
   0: { xPct: 32, yPct: 28, fontScale: 0.85 },
   1: { xPct: 50, yPct: 17, fontScale: 0.85 },
   2: { xPct: 50, yPct: 18, fontScale: 0.85 },
   3: { xPct: 50, yPct: 18, fontScale: 0.85 },
   4: { xPct: 50, yPct: 18, fontScale: 0.85 },
+};
+
+// object-position: Landschaftsfotos so halten, dass Personen/Küchen im Bild bleiben
+const slideObjectPositions: Record<number, string> = {
+  0: "62% 35%",
+  1: "center 40%",
+  2: "center 45%",
+  3: "center 40%",
+  4: "center 45%",
 };
 
 const defaultPosition: Position = { xPct: 50, yPct: 50, fontScale: 1 };
@@ -38,14 +47,19 @@ const HeroSlider = ({ slides, intervalMs = 6000 }: { slides: HeroSlide[]; interv
   const getPos = (i: number): Position => slidePositions[i] ?? defaultPosition;
 
   return (
-    <section id="home" className="relative h-screen overflow-hidden">
+    <section
+      id="home"
+      className="relative aspect-[4/3] max-h-[62svh] w-full overflow-hidden md:aspect-auto md:max-h-none md:h-screen"
+    >
       {slides.map((slide, i) => {
         const p = getPos(i);
         const isActive = i === currentSlide;
+        const objectPosition = slideObjectPositions[i] ?? "center center";
         return (
           <div
             key={i}
             className={`absolute inset-0 transition-opacity duration-1000 ${isActive ? "opacity-100" : "opacity-0"}`}
+            aria-hidden={!isActive}
           >
             <picture>
               <source srcSet={slide.image} type="image/webp" />
@@ -54,25 +68,32 @@ const HeroSlider = ({ slides, intervalMs = 6000 }: { slides: HeroSlide[]; interv
                 alt={slide.alt}
                 width={slide.width}
                 height={slide.height}
-                className="w-full h-full object-cover"
+                className="h-full w-full object-cover"
+                style={{ objectPosition }}
                 loading={i === 0 ? "eager" : "lazy"}
                 decoding="async"
                 {...(i === 0 ? ({ fetchpriority: "high" } as Record<string, string>) : {})}
               />
             </picture>
+
+            {/* Mobile: inset + zentriert (kein translateX, kein off-screen left).
+                Desktop: bisherige %-Position mit translate(-50%, -50%). */}
             <div
-              className="absolute w-[90%] max-w-5xl px-2 sm:px-6 text-center"
-              style={{
-                left: `${p.xPct}%`,
-                top: `${p.yPct}%`,
-                transform: "translate(-50%, -50%)",
-                fontSize: `${p.fontScale}em`,
-              }}
+              className="absolute z-[1] left-4 right-4 top-[36%] max-w-full -translate-y-1/2 px-2 text-center
+                         md:left-[var(--hero-x)] md:right-auto md:top-[var(--hero-y)] md:w-[90%] md:max-w-5xl
+                         md:-translate-x-1/2 md:-translate-y-1/2 md:px-6"
+              style={
+                {
+                  "--hero-x": `${p.xPct}%`,
+                  "--hero-y": `${p.yPct}%`,
+                  fontSize: `${p.fontScale}em`,
+                } as CSSProperties
+              }
             >
               {slide.lines.map((line, j) => (
                 <h2
                   key={j}
-                  className="font-display text-xl sm:text-3xl md:text-5xl lg:text-6xl text-black font-normal leading-tight drop-shadow-[0_2px_4px_rgba(255,255,255,0.8)]"
+                  className="font-display break-words text-[clamp(1.05rem,4.6vw,1.35rem)] font-normal leading-snug text-black drop-shadow-[0_2px_4px_rgba(255,255,255,0.8)] sm:text-3xl sm:leading-tight md:text-5xl lg:text-6xl"
                 >
                   {line}
                 </h2>
@@ -86,27 +107,29 @@ const HeroSlider = ({ slides, intervalMs = 6000 }: { slides: HeroSlide[]; interv
         <>
           <button
             onClick={() => setCurrentSlide((p) => (p - 1 + slides.length) % slides.length)}
-            className="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 text-white/80 hover:text-white p-1"
+            className="absolute left-1 top-[58%] z-[2] -translate-y-1/2 p-1 text-white/80 hover:text-white sm:left-6 md:top-1/2"
             aria-label="Vorheriger Slide"
           >
-            <ChevronLeft className="w-8 h-8 sm:w-12 sm:h-12" />
+            <ChevronLeft className="h-7 w-7 sm:h-12 sm:w-12" />
           </button>
           <button
             onClick={() => setCurrentSlide((p) => (p + 1) % slides.length)}
-            className="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 text-white/80 hover:text-white p-1"
+            className="absolute right-1 top-[58%] z-[2] -translate-y-1/2 p-1 text-white/80 hover:text-white sm:right-6 md:top-1/2"
             aria-label="Nächster Slide"
           >
-            <ChevronRight className="w-8 h-8 sm:w-12 sm:h-12" />
+            <ChevronRight className="h-7 w-7 sm:h-12 sm:w-12" />
           </button>
         </>
       )}
 
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+      <div className="absolute bottom-3 left-1/2 z-10 flex -translate-x-1/2 gap-2 sm:bottom-8">
         {slides.map((_, i) => (
           <button
             key={i}
             onClick={() => setCurrentSlide(i)}
-            className={`w-3 h-3 rounded-full transition-colors ${i === currentSlide ? "bg-primary" : "bg-white/50"}`}
+            className={`h-2.5 w-2.5 rounded-full transition-colors sm:h-3 sm:w-3 ${
+              i === currentSlide ? "bg-primary" : "bg-white/50"
+            }`}
             aria-label={`Slide ${i + 1}`}
           />
         ))}

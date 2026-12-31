@@ -320,6 +320,178 @@ export const references: ReferenceItem[] = [
       },
     ],
   },
+  {
+    slug: "schlafzimmer-dachschraege",
+    title: "Schlafzimmer mit Dachschräge — weiße Einbauschränke",
+    galleryTitle: "Schlafzimmer mit Dachschräge — weiße Einbauschränke als Maßanfertigung",
+    metaTitle: "Referenz: Schlafzimmer-Einbauschränke unter Dachschräge | Vollmer",
+    metaDescription:
+      "Weiße Einbauschränke als Maßanfertigung unter der Dachschräge: Kleiderstangen, Einlegeböden, Innenauszüge und Sockelfüße — geplant und montiert von Vollmer Objektmöbel.",
+    tags: ["Schlafzimmer", "Einbauschrank", "Dachschräge", "Maßanfertigung"],
+    description: [
+      "Für ein Schlafzimmer unter der Dachschräge entstanden weiße Einbauschränke als Maßanfertigung. Die Schränke folgen der Dachlinie und nutzen den Raum bis in die Schräge aus.",
+      "Im Inneren sorgen Kleiderstangen, Einlegeböden und Innenauszüge für übersichtlichen Stauraum. Die Korpusse stehen auf Sockelfüßen.",
+      "Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben — von der Planung bis zur Montage vor Ort.",
+    ],
+    images: [
+      {
+        file: "schlafzimmer-dachschraege-01.jpg",
+        alt: "Weiße Einbauschränke unter der Dachschräge im Schlafzimmer, Gesamtansicht",
+      },
+      {
+        file: "schlafzimmer-dachschraege-02.jpg",
+        alt: "Maßgefertigte weiße Schrankfronten, der Dachschräge angepasst",
+      },
+      {
+        file: "schlafzimmer-dachschraege-03.jpg",
+        alt: "Offener Einbauschrank mit Kleiderstange und Einlegeböden unter der Schräge",
+      },
+      {
+        file: "schlafzimmer-dachschraege-04.jpg",
+        alt: "Innenauszüge und Kleiderstange im weißen Schlafzimmer-Einbauschrank",
+      },
+      {
+        file: "schlafzimmer-dachschraege-05.jpg",
+        alt: "Detail der Schrankinnenseite mit Böden und Auszügen",
+      },
+      {
+        file: "schlafzimmer-dachschraege-06.jpg",
+        alt: "Sockelfüße und unterer Bereich der weißen Einbauschränke",
+      },
+    ],
+  },
+  {
+    slug: "badezimmer-waschtisch",
+    title: "Badezimmer — Waschtisch-Unterschrankzeile mit Eichenplatte",
+    galleryTitle: "Badezimmer – Waschtisch mit Eichenplatte und Aufsatzwaschbecken",
+    metaTitle: "Referenz: Bad-Waschtisch mit Eichenplatte | Vollmer Objektmöbel",
+    metaDescription:
+      "Lange Waschtisch-Unterschrankzeile mit weißen grifflosen Schubkästen, Massivholz-Eichenplatte, Aufsatzwaschbecken und Edelstahl-Füßen — von Vollmer geplant und montiert.",
+    tags: ["Badezimmer", "Waschtisch", "Badmöbel", "Maßanfertigung"],
+    description: [
+      "Im Badezimmer steht eine lange Waschtisch-Unterschrankzeile mit weißen, grifflosen Schubkästen. Darüber liegt eine Massivholz-Eichenplatte mit Aufsatzwaschbecken.",
+      "Zur Ausstattung gehören Handtuchhalter und Edelstahl-Füße. Ein Schubkasten ist mit Siphon-Aussparung ausgeführt, damit der Abfluss platzsparend im Korpus bleibt.",
+      "Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben.",
+    ],
+    images: [
+      {
+        file: "badezimmer-waschtisch-01.jpg",
+        alt: "Lange Waschtisch-Unterschrankzeile mit Eichenplatte und Aufsatzwaschbecken",
+      },
+      {
+        file: "badezimmer-waschtisch-02.jpg",
+        alt: "Weiße grifflose Schubkästen unter der Massivholz-Eichenplatte",
+      },
+      {
+        file: "badezimmer-waschtisch-03.jpg",
+        alt: "Waschtisch mit Aufsatzwaschbecken, Handtuchhalter und Edelstahl-Füßen",
+      },
+      {
+        file: "badezimmer-waschtisch-04.jpg",
+        alt: "Geöffneter Schubkasten mit Siphon-Aussparung unter dem Waschtisch",
+      },
+      {
+        file: "badezimmer-waschtisch-05.jpg",
+        alt: "Detail der Edelstahl-Füße am Waschtisch-Unterschrank",
+      },
+    ],
+  },
+  {
+    slug: "kueche-dachgeschoss",
+    title: "Küche im Dachgeschoss — helle Fronten unter der Schräge",
+    galleryTitle: "Küche im Dachgeschoss mit hellen Fronten und Glasrückwand",
+    metaTitle: "Referenz: Dachgeschoss-Küche mit Glasrückwand | Vollmer",
+    metaDescription:
+      "Helle Küche im Dachgeschoss: Stangengriffe, graue Arbeitsplatte, Glasrückwand, Eckspüle, Backofen auf Augenhöhe und Unterschränke unter der Dachschräge — von Vollmer geplant und montiert.",
+    tags: ["Einbauküche", "Dachgeschoss", "Maßküche"],
+    description: [
+      "Die Küche im Dachgeschoss verbindet helle Fronten mit Stangengriffen, eine graue Arbeitsplatte und eine Glasrückwand. Die Eckspüle nutzt die Raumecke effizient.",
+      "Ein Hochschrank nimmt den Backofen auf Augenhöhe auf. Im Spülenschrank ist eine Mülltrennung integriert; Unterschränke folgen der Dachschräge und schaffen Stauraum auch unter dem Dach.",
+      "Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben — von der Küchenplanung bis zur Montage.",
+    ],
+    images: [
+      {
+        file: "kueche-dachgeschoss-01.jpg",
+        alt: "Helle Dachgeschoss-Küche mit Stangengriffen und grauer Arbeitsplatte",
+      },
+      {
+        file: "kueche-dachgeschoss-02.jpg",
+        alt: "Küchenzeile mit Glasrückwand und Eckspüle unter der Dachschräge",
+      },
+      {
+        file: "kueche-dachgeschoss-03.jpg",
+        alt: "Hochschrank mit Backofen auf Augenhöhe in der Dachgeschoss-Küche",
+      },
+      {
+        file: "kueche-dachgeschoss-04.jpg",
+        alt: "Unterschränke unter der Dachschräge und Spülenschrank mit Mülltrennung",
+      },
+    ],
+  },
+  {
+    slug: "regal-wohnzimmer",
+    title: "Raumhohes Wohnzimmer-Regal — weiß, mehrteilig",
+    galleryTitle: "Raumhohes weißes Regal im Wohnzimmer",
+    metaTitle: "Referenz: Raumhohes Wohnzimmer-Regal | Vollmer Objektmöbel",
+    metaDescription:
+      "Raumhohes weißes Wohnzimmer-Regal aus mehreren Elementen mit verstellbaren Einlegeböden — geplant und montiert von Vollmer Objektmöbel.",
+    tags: ["Wohnzimmer", "Regal", "Maßanfertigung"],
+    description: [
+      "Im Wohnzimmer steht ein raumhohes weißes Regal aus mehreren Elementen. Die Einlegeböden sind verstellbar und lassen sich an Bücher, Dekoration oder Technik anpassen.",
+      "Die ruhige, durchgängige Frontwirkung entsteht durch die abgestimmte Maßplanung der einzelnen Korpusse.",
+      "Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben.",
+    ],
+    images: [
+      {
+        file: "regal-wohnzimmer-01.jpg",
+        alt: "Raumhohes weißes Wohnzimmer-Regal aus mehreren Elementen",
+      },
+      {
+        file: "regal-wohnzimmer-02.jpg",
+        alt: "Weißes Maßregal mit verstellbaren Einlegeböden im Wohnzimmer",
+      },
+    ],
+  },
+  {
+    slug: "ankleidezimmer-dachschraege",
+    title: "Ankleidezimmer mit Dachschräge — grifflose Schränke",
+    galleryTitle: "Ankleidezimmer mit Dachschräge — grifflose weiße Schränke",
+    metaTitle: "Referenz: Ankleidezimmer unter Dachschräge | Vollmer Objektmöbel",
+    metaDescription:
+      "Ankleidezimmer mit Dachschräge: grifflose weiße Fronten mit Griffleisten, Eckschrank mit Eck-Kleiderstangen und Doppelschrank mit zwei Kleiderstangen-Ebenen — von Vollmer geplant und montiert.",
+    tags: ["Ankleidezimmer", "Einbauschrank", "Dachschräge", "Maßanfertigung"],
+    description: [
+      "Das Ankleidezimmer unter der Dachschräge ist mit grifflosen weißen Fronten und eingelassenen senkrechten Griffleisten ausgestattet. Die Schränke sind der Schräge angepasst.",
+      "Ein Eckschrank nutzt Eck-Kleiderstangen; ein Doppelschrank bietet zwei Kleiderstangen-Ebenen übereinander für kurze und lange Kleidung.",
+      "Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben.",
+    ],
+    images: [
+      {
+        file: "ankleidezimmer-01.jpg",
+        alt: "Ankleidezimmer mit grifflosen weißen Schränken unter der Dachschräge",
+      },
+      {
+        file: "ankleidezimmer-02.jpg",
+        alt: "Weiße Fronten mit eingelassenen senkrechten Griffleisten im Ankleidezimmer",
+      },
+      {
+        file: "ankleidezimmer-03.jpg",
+        alt: "Eckschrank mit Eck-Kleiderstangen im Ankleidezimmer",
+      },
+      {
+        file: "ankleidezimmer-04.jpg",
+        alt: "Doppelschrank mit zwei Kleiderstangen-Ebenen übereinander",
+      },
+      {
+        file: "ankleidezimmer-05.jpg",
+        alt: "Schräg angepasste Schränke entlang der Dachschräge",
+      },
+      {
+        file: "ankleidezimmer-06.jpg",
+        alt: "Gesamtansicht des Ankleidezimmers mit maßgefertigten Schränken",
+      },
+    ],
+  },
 ];
 
 export const getReference = (slug: string) => references.find((r) => r.slug === slug);

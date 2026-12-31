@@ -5,8 +5,56 @@ import SiteFooter from "@/components/SiteFooter";
 import SEO from "@/components/SEO";
 import CtaBox from "@/components/CtaBox";
 import LocalImg from "@/components/LocalImg";
-import { getReference } from "@/data/references";
+import LastUpdated from "@/components/LastUpdated";
+import { getReference, type ReferenceItem } from "@/data/references";
 import { localImageUrl } from "@/data/localImages";
+import { withFreshness } from "@/lib/pageFreshness";
+
+const SITE = "https://vollmer-objektmoebel.com";
+
+type RelatedLink = { label: string; to: string };
+
+function relatedServiceLinks(ref: ReferenceItem): RelatedLink[] {
+  const links: RelatedLink[] = [];
+
+  if (
+    ref.slug === "business-club-coworking" ||
+    ref.slug === "buero-kueche-theke"
+  ) {
+    links.push({ label: "Teeküche & Büroküche", to: "/teekueche-buero" });
+  }
+
+  if (ref.slug === "wohn-kueche-naturstein" || ref.slug === "kueche-dachgeschoss") {
+    links.push({ label: "Küchenstudio Erftstadt", to: "/kuechenstudio-erftstadt" });
+  }
+
+  if (
+    ref.slug === "schlafzimmer-dachschraege" ||
+    ref.slug === "badezimmer-waschtisch" ||
+    ref.slug === "regal-wohnzimmer" ||
+    ref.slug === "ankleidezimmer-dachschraege"
+  ) {
+    links.push({ label: "Objektmöbel", to: "/objektmoebel" });
+  }
+
+  if (ref.slug === "krankenhausausstattung") {
+    links.push({ label: "Praxiseinrichtung", to: "/praxiseinrichtung" });
+  }
+
+  // Bestehende allgemeine Querverweise beibehalten, ohne Duplikate
+  const extras: RelatedLink[] = [
+    { label: "Büroeinrichtung", to: "/bueroeinrichtung" },
+    { label: "Objektmöbel", to: "/objektmoebel" },
+    { label: "Praxiseinrichtung", to: "/praxiseinrichtung" },
+    { label: "Kontakt für Ihr Projekt", to: "/kontakt" },
+  ];
+
+  for (const extra of extras) {
+    if (!links.some((l) => l.to === extra.to)) links.push(extra);
+  }
+
+  return links;
+}
 
 const ReferencePage = () => {
   const { slug = "" } = useParams();
@@ -17,13 +65,36 @@ const ReferencePage = () => {
 
   if (!ref) return <Navigate to="/404" replace />;
 
+  const path = `/referenzen/${ref.slug}`;
+  const related = relatedServiceLinks(ref);
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Start", item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name: "Referenzen", item: `${SITE}/referenzen` },
+      { "@type": "ListItem", position: 3, name: ref.title, item: `${SITE}${path}` },
+    ],
+  };
+
+  const webPageJsonLd = withFreshness(path, {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: ref.title,
+    description: ref.metaDescription,
+    url: `${SITE}${path}`,
+    primaryImageOfPage: `${SITE}${localImageUrl(ref.images[0].file)}`,
+  });
+
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title={ref.metaTitle}
         description={ref.metaDescription}
-        path={`/referenzen/${ref.slug}`}
+        path={path}
         image={`https://vollmer-objektmoebel.com${localImageUrl(ref.images[0].file)}`}
+        jsonLd={[webPageJsonLd, breadcrumbJsonLd]}
       />
       <SiteHeader />
       <main className="flex-1 pt-20">
@@ -40,6 +111,7 @@ const ReferencePage = () => {
         </nav>
 
         <article className="max-w-5xl mx-auto px-6 py-10">
+          <LastUpdated path={path} className="mb-6" />
           <h1 className="font-display text-3xl md:text-5xl text-foreground mb-6">{ref.title}</h1>
           <div className="flex flex-wrap gap-2 mb-8">
             {ref.tags.map((t) => (
@@ -65,6 +137,27 @@ const ReferencePage = () => {
                 .
               </p>
             )}
+            {(ref.slug === "wohn-kueche-naturstein" || ref.slug === "kueche-dachgeschoss") && (
+              <p>
+                Mehr zur Küchenplanung:{" "}
+                <Link to="/kuechenstudio-erftstadt" className="text-primary hover:underline">
+                  Küchenstudio Erftstadt
+                </Link>
+                .
+              </p>
+            )}
+            {(ref.slug === "schlafzimmer-dachschraege" ||
+              ref.slug === "badezimmer-waschtisch" ||
+              ref.slug === "regal-wohnzimmer" ||
+              ref.slug === "ankleidezimmer-dachschraege") && (
+              <p>
+                Passende Leistung:{" "}
+                <Link to="/objektmoebel" className="text-primary hover:underline">
+                  Objektmöbel &amp; Maßanfertigungen
+                </Link>
+                .
+              </p>
+            )}
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -83,29 +176,14 @@ const ReferencePage = () => {
 
           <p className="font-serif text-sm text-muted-foreground mt-10">
             Passende Leistungen:{" "}
-            {(ref.slug === "business-club-coworking" || ref.slug === "buero-kueche-theke") && (
-              <>
-                <Link to="/teekueche-buero" className="text-primary hover:underline">
-                  Teeküche &amp; Büroküche
+            {related.map((link, i) => (
+              <span key={link.to}>
+                {i > 0 && " · "}
+                <Link to={link.to} className="text-primary hover:underline">
+                  {link.label}
                 </Link>
-                {" · "}
-              </>
-            )}
-            <Link to="/bueroeinrichtung" className="text-primary hover:underline">
-              Büroeinrichtung
-            </Link>
-            {" · "}
-            <Link to="/objektmoebel" className="text-primary hover:underline">
-              Objektmöbel
-            </Link>
-            {" · "}
-            <Link to="/praxiseinrichtung" className="text-primary hover:underline">
-              Praxiseinrichtung
-            </Link>
-            {" · "}
-            <Link to="/kontakt" className="text-primary hover:underline">
-              Kontakt für Ihr Projekt
-            </Link>
+              </span>
+            ))}
           </p>
 
           <CtaBox title="Ihr Projekt gemeinsam mit uns umsetzen?" />

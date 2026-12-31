@@ -478,9 +478,151 @@ const byWixFile: Record<string, LocalImage> = {
   }
 };
 
-/** Resolve a former Wix media filename to a local /images/* asset. */
+/** Direkt unter /images abgelegte Referenzfotos (ohne Wix-Dateinamen). */
+const localDirectImages: Record<string, LocalImage> = {
+  "ankleidezimmer-01.jpg": {
+    webp: "/images/ankleidezimmer-01.webp",
+    jpg: "/images/ankleidezimmer-01.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "ankleidezimmer-02.jpg": {
+    webp: "/images/ankleidezimmer-02.webp",
+    jpg: "/images/ankleidezimmer-02.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "ankleidezimmer-03.jpg": {
+    webp: "/images/ankleidezimmer-03.webp",
+    jpg: "/images/ankleidezimmer-03.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "ankleidezimmer-04.jpg": {
+    webp: "/images/ankleidezimmer-04.webp",
+    jpg: "/images/ankleidezimmer-04.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "ankleidezimmer-05.jpg": {
+    webp: "/images/ankleidezimmer-05.webp",
+    jpg: "/images/ankleidezimmer-05.jpg",
+    width: 757,
+    height: 1400,
+  },
+  "ankleidezimmer-06.jpg": {
+    webp: "/images/ankleidezimmer-06.webp",
+    jpg: "/images/ankleidezimmer-06.jpg",
+    width: 1400,
+    height: 1050,
+  },
+  "badezimmer-waschtisch-01.jpg": {
+    webp: "/images/badezimmer-waschtisch-01.webp",
+    jpg: "/images/badezimmer-waschtisch-01.jpg",
+    width: 910,
+    height: 665,
+  },
+  "badezimmer-waschtisch-02.jpg": {
+    webp: "/images/badezimmer-waschtisch-02.webp",
+    jpg: "/images/badezimmer-waschtisch-02.jpg",
+    width: 1080,
+    height: 995,
+  },
+  "badezimmer-waschtisch-03.jpg": {
+    webp: "/images/badezimmer-waschtisch-03.webp",
+    jpg: "/images/badezimmer-waschtisch-03.jpg",
+    width: 1400,
+    height: 875,
+  },
+  "badezimmer-waschtisch-04.jpg": {
+    webp: "/images/badezimmer-waschtisch-04.webp",
+    jpg: "/images/badezimmer-waschtisch-04.jpg",
+    width: 1290,
+    height: 580,
+  },
+  "badezimmer-waschtisch-05.jpg": {
+    webp: "/images/badezimmer-waschtisch-05.webp",
+    jpg: "/images/badezimmer-waschtisch-05.jpg",
+    width: 1120,
+    height: 1000,
+  },
+  "kueche-dachgeschoss-01.jpg": {
+    webp: "/images/kueche-dachgeschoss-01.webp",
+    jpg: "/images/kueche-dachgeschoss-01.jpg",
+    width: 810,
+    height: 1090,
+  },
+  "kueche-dachgeschoss-02.jpg": {
+    webp: "/images/kueche-dachgeschoss-02.webp",
+    jpg: "/images/kueche-dachgeschoss-02.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "kueche-dachgeschoss-03.jpg": {
+    webp: "/images/kueche-dachgeschoss-03.webp",
+    jpg: "/images/kueche-dachgeschoss-03.jpg",
+    width: 1275,
+    height: 1005,
+  },
+  "kueche-dachgeschoss-04.jpg": {
+    webp: "/images/kueche-dachgeschoss-04.webp",
+    jpg: "/images/kueche-dachgeschoss-04.jpg",
+    width: 1200,
+    height: 610,
+  },
+  "regal-wohnzimmer-01.jpg": {
+    webp: "/images/regal-wohnzimmer-01.webp",
+    jpg: "/images/regal-wohnzimmer-01.jpg",
+    width: 1070,
+    height: 1350,
+  },
+  "regal-wohnzimmer-02.jpg": {
+    webp: "/images/regal-wohnzimmer-02.webp",
+    jpg: "/images/regal-wohnzimmer-02.jpg",
+    width: 1200,
+    height: 1080,
+  },
+  "schlafzimmer-dachschraege-01.jpg": {
+    webp: "/images/schlafzimmer-dachschraege-01.webp",
+    jpg: "/images/schlafzimmer-dachschraege-01.jpg",
+    width: 1400,
+    height: 1139,
+  },
+  "schlafzimmer-dachschraege-02.jpg": {
+    webp: "/images/schlafzimmer-dachschraege-02.webp",
+    jpg: "/images/schlafzimmer-dachschraege-02.jpg",
+    width: 1400,
+    height: 1050,
+  },
+  "schlafzimmer-dachschraege-03.jpg": {
+    webp: "/images/schlafzimmer-dachschraege-03.webp",
+    jpg: "/images/schlafzimmer-dachschraege-03.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "schlafzimmer-dachschraege-04.jpg": {
+    webp: "/images/schlafzimmer-dachschraege-04.webp",
+    jpg: "/images/schlafzimmer-dachschraege-04.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "schlafzimmer-dachschraege-05.jpg": {
+    webp: "/images/schlafzimmer-dachschraege-05.webp",
+    jpg: "/images/schlafzimmer-dachschraege-05.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "schlafzimmer-dachschraege-06.jpg": {
+    webp: "/images/schlafzimmer-dachschraege-06.webp",
+    jpg: "/images/schlafzimmer-dachschraege-06.jpg",
+    width: 1050,
+    height: 1400,
+  },
+};
+
+/** Resolve a former Wix media filename or direct /images basename to a local asset. */
 export function localImage(file: string): LocalImage {
-  const img = byWixFile[file];
+  const img = byWixFile[file] ?? localDirectImages[file];
   if (!img) {
     throw new Error(`Missing localized image for ${file}`);
   }
