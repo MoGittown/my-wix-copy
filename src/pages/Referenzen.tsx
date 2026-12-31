@@ -10,8 +10,8 @@ const Referenzen = () => {
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
-        title="Referenzen – Vollmer Objektmöbel | Küchen, Büro, Klinik & Coworking"
-        description="Referenzprojekte von Vollmer Objektmöbel: Einbauküchen, Büro- und Teeküchen, Coworking-Objektmöbel und Krankenhausausstattung — geplant und montiert in Erftstadt, Köln und Bonn."
+        title="Referenzen – Vollmer Objektmöbel | Küchen, Büro, Klinik & Privat"
+        description="Referenzprojekte von Vollmer Objektmöbel: Einbauküchen, Bad- und Schlafzimmer-Maßmöbel, Büro- und Teeküchen, Coworking-Objektmöbel und Krankenhausausstattung — geplant und montiert."
         path="/referenzen"
       />
       <SiteHeader />
@@ -19,7 +19,7 @@ const Referenzen = () => {
         <section className="py-16 px-6 max-w-6xl mx-auto">
           <h1 className="font-display text-4xl md:text-5xl text-foreground mb-4 text-center">Referenzen</h1>
           <p className="font-serif text-xl text-muted-foreground text-center mb-12">
-            Aus dem Bereich Küchen, Küchenstudio, Küchenplanung und Objektmöbel
+            Aus dem Bereich Küchen, Objektmöbel, Bad, Ankleide und Objekteinrichtung
           </p>
 
           <div className="space-y-20">

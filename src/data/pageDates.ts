@@ -46,6 +46,17 @@ export const pageDates: Record<string, PageDateEntry> = {
     published: "2025-12-01",
     modified: "2026-12-28",
   },
+  // Referenzen
+  "/referenzen": { published: "2024-06-01", modified: "2026-12-31" },
+  "/referenzen/wohn-kueche-naturstein": { published: "2024-06-01", modified: "2026-12-12" },
+  "/referenzen/business-club-coworking": { published: "2024-06-01", modified: "2026-12-12" },
+  "/referenzen/buero-kueche-theke": { published: "2024-06-01", modified: "2026-12-12" },
+  "/referenzen/krankenhausausstattung": { published: "2024-06-01", modified: "2026-12-12" },
+  "/referenzen/schlafzimmer-dachschraege": { published: "2026-12-31", modified: "2026-12-31" },
+  "/referenzen/badezimmer-waschtisch": { published: "2026-12-31", modified: "2026-12-31" },
+  "/referenzen/kueche-dachgeschoss": { published: "2026-12-31", modified: "2026-12-31" },
+  "/referenzen/regal-wohnzimmer": { published: "2026-12-31", modified: "2026-12-31" },
+  "/referenzen/ankleidezimmer-dachschraege": { published: "2026-12-31", modified: "2026-12-31" },
 };
 
 export function getPageDates(path: string): PageDateEntry | undefined {

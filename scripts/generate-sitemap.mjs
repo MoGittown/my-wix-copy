@@ -30,6 +30,11 @@ const entries = [
   { path: "/referenzen/business-club-coworking", changefreq: "yearly", priority: "0.6" },
   { path: "/referenzen/buero-kueche-theke", changefreq: "yearly", priority: "0.6" },
   { path: "/referenzen/krankenhausausstattung", changefreq: "yearly", priority: "0.6" },
+  { path: "/referenzen/schlafzimmer-dachschraege", changefreq: "yearly", priority: "0.6" },
+  { path: "/referenzen/badezimmer-waschtisch", changefreq: "yearly", priority: "0.6" },
+  { path: "/referenzen/kueche-dachgeschoss", changefreq: "yearly", priority: "0.6" },
+  { path: "/referenzen/regal-wohnzimmer", changefreq: "yearly", priority: "0.6" },
+  { path: "/referenzen/ankleidezimmer-dachschraege", changefreq: "yearly", priority: "0.6" },
   { path: "/impressum", changefreq: "yearly", priority: "0.3" },
   { path: "/datenschutz", changefreq: "yearly", priority: "0.3" },
 ];
