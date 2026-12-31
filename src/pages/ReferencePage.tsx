@@ -160,13 +160,14 @@ const ReferencePage = () => {
             )}
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {/* Vollständige Fotos ohne Beschnitt (Hoch-/Querformat behalten natürliches Seitenverhältnis) */}
+          <div className="columns-1 sm:columns-2 lg:columns-3 [column-gap:1rem]">
             {ref.images.map((image, i) => (
-              <figure key={image.file} className="m-0">
+              <figure key={image.file} className="mb-4 break-inside-avoid">
                 <LocalImg
                   file={image.file}
                   alt={image.alt}
-                  className="w-full aspect-[4/3] object-cover shadow-md"
+                  className="w-full h-auto shadow-md"
                   loading={i === 0 ? "eager" : "lazy"}
                 />
                 <figcaption className="sr-only">{image.alt}</figcaption>

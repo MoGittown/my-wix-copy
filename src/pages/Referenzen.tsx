@@ -48,19 +48,19 @@ const Referenzen = () => {
                     </Link>
                   </p>
                 </header>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div className="columns-1 sm:columns-2 lg:columns-3 [column-gap:1rem]">
                   {project.images.map((image, i) => (
-                    <figure key={image.file} className="m-0">
+                    <figure key={image.file} className="mb-4 break-inside-avoid">
                       <a
                         href={localImageUrl(image.file)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group block overflow-hidden shadow-md aspect-[4/3] bg-secondary"
+                        className="group block shadow-md bg-secondary"
                       >
                         <LocalImg
                           file={image.file}
                           alt={image.alt}
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          className="w-full h-auto transition-opacity duration-300 group-hover:opacity-90"
                           loading="lazy"
                         />
                       </a>
