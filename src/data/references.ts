@@ -375,6 +375,10 @@ export const references: ReferenceItem[] = [
     ],
     images: [
       {
+        file: "badezimmer-waschtisch-06.jpg",
+        alt: "Schrägansicht der Waschtischzeile mit Eichenplatte, Aufsatzwaschbecken und weißen Schubkästen",
+      },
+      {
         file: "badezimmer-waschtisch-01.jpg",
         alt: "Lange Waschtisch-Unterschrankzeile mit Eichenplatte und Aufsatzwaschbecken",
       },
@@ -462,13 +466,21 @@ export const references: ReferenceItem[] = [
     tags: ["Ankleidezimmer", "Einbauschrank", "Dachschräge", "Maßanfertigung"],
     description: [
       "Das Ankleidezimmer unter der Dachschräge ist mit grifflosen weißen Fronten und eingelassenen senkrechten Griffleisten ausgestattet. Die Schränke sind der Schräge angepasst.",
-      "Ein Eckschrank nutzt Eck-Kleiderstangen; ein Doppelschrank bietet zwei Kleiderstangen-Ebenen übereinander für kurze und lange Kleidung.",
+      "Unter der niedrigen Schräge steht eine Kommode mit Schubkästen und Tür; daneben folgen schräg angepasste Hochschränke. Ein Eckschrank nutzt Eck-Kleiderstangen; ein Doppelschrank bietet zwei Kleiderstangen-Ebenen übereinander für kurze und lange Kleidung.",
       "Vollmer Objektmöbel plant, verkauft und montiert Maßanfertigungen in Zusammenarbeit mit Partnerbetrieben.",
     ],
     images: [
       {
+        file: "ankleidezimmer-07.jpg",
+        alt: "Kommode mit drei Schubkästen und Tür unter der Dachschräge, daneben schräg angepasste grifflose Schränke",
+      },
+      {
         file: "ankleidezimmer-01.jpg",
         alt: "Ankleidezimmer mit grifflosen weißen Schränken unter der Dachschräge",
+      },
+      {
+        file: "ankleidezimmer-08.jpg",
+        alt: "Raumhoher Eck-Kleiderschrank mit grifflosen weißen Fronten, senkrechten Griffleisten und LED-Leiste an der Decke",
       },
       {
         file: "ankleidezimmer-02.jpg",
@@ -481,6 +493,10 @@ export const references: ReferenceItem[] = [
       {
         file: "ankleidezimmer-04.jpg",
         alt: "Doppelschrank mit zwei Kleiderstangen-Ebenen übereinander",
+      },
+      {
+        file: "ankleidezimmer-09.jpg",
+        alt: "Schrankfront unter der Dachschräge mit schräg angepassten Türen",
       },
       {
         file: "ankleidezimmer-05.jpg",

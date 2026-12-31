@@ -516,6 +516,24 @@ const localDirectImages: Record<string, LocalImage> = {
     width: 1400,
     height: 1050,
   },
+  "ankleidezimmer-07.jpg": {
+    webp: "/images/ankleidezimmer-07.webp",
+    jpg: "/images/ankleidezimmer-07.jpg",
+    width: 988,
+    height: 1400,
+  },
+  "ankleidezimmer-08.jpg": {
+    webp: "/images/ankleidezimmer-08.webp",
+    jpg: "/images/ankleidezimmer-08.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  "ankleidezimmer-09.jpg": {
+    webp: "/images/ankleidezimmer-09.webp",
+    jpg: "/images/ankleidezimmer-09.jpg",
+    width: 1050,
+    height: 1400,
+  },
   "badezimmer-waschtisch-01.jpg": {
     webp: "/images/badezimmer-waschtisch-01.webp",
     jpg: "/images/badezimmer-waschtisch-01.jpg",
@@ -545,6 +563,12 @@ const localDirectImages: Record<string, LocalImage> = {
     jpg: "/images/badezimmer-waschtisch-05.jpg",
     width: 1120,
     height: 1000,
+  },
+  "badezimmer-waschtisch-06.jpg": {
+    webp: "/images/badezimmer-waschtisch-06.webp",
+    jpg: "/images/badezimmer-waschtisch-06.jpg",
+    width: 1040,
+    height: 600,
   },
   "kueche-dachgeschoss-01.jpg": {
     webp: "/images/kueche-dachgeschoss-01.webp",
